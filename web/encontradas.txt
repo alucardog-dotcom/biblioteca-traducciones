@@ -79,3 +79,4 @@ psx|Real Bout Fatal Fury|borre|2026-11-27|en la copia del parche que conservaba 
 psx|Front Mission 3||2026-11-27|en la copia del parche que conservaba un lector. Nos la mandó Anko_07
 psx|Chrono Trigger|Gammasoft / Gandalf|2026-11-27|en la copia del parche que conservaba un lector. Nos la mandó Anko_07
 psx|Brave Fencer Musashi|shamus|2026-11-27|en la copia del parche que conservaba un lector. Nos la mandó Anko_07
+psx|Mega Man X4|Vagrant Traducciones|2026-11-29|en la copia del parche que conservaba un lector. Nos la mandó Anko_07
