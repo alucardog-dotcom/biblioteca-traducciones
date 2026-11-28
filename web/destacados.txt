@@ -9,7 +9,8 @@ nds|Knights in the Nightmare
 3ds|Shin Megami Tensei: Strange Journey Redux
 psp|Persona 2: Eternal Punishment
 xbox360|Tales of Vesperia
-snes|Castlevania: Dracula X
+# 28-11-2026: el usuario pidió poner Tenkuu no Escaflowne (traducción propia) en lugar de Castlevania: Dracula X.
+psx|Tenkuu no Escaflowne
 psvita|Corpse Party: Blood Drive
 # Desde el 12-11-2026: Super Mario 64 fuera.
 -n64|Super Mario 64
