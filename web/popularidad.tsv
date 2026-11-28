@@ -1,9 +1,12 @@
 # Tirón de cada juego (0-100) para elegir las portadas de la web: votos en LaunchBox (lb), reseñas en Steam (st),
 # proyecto de TraduSquare (+ts) y varias traducciones (+Ntrad). Lo hace herramientas\mantenimiento\tiron.py.
 # clave de la ficha	puntos	de dónde salen
-n64|Super Mario 64|Mistergame	100	lb:1701 +3trad
-n64|Super Mario 64|Reonu	100	lb:1701 +3trad
-n64|Super Mario 64|Thircase	100	lb:1701 +3trad
+n64|Super Mario 64|Blade133bo	100	lb:1701 +ts +4trad
+n64|Super Mario 64|Mistergame	100	lb:1701 +4trad
+n64|Super Mario 64|Reonu	100	lb:1701 +4trad
+n64|Super Mario 64|Thircase	100	lb:1701 +4trad
+n64|The Legend of Zelda – Ocarina of Time|Blade133bo	100	lb:1330 +ts +2trad
+nes|Contra|Blade133bo	100	lb:753 +ts +3trad
 nes|Super Mario Bros.|Chilensis	100	lb:1240 +7trad
 nes|Super Mario Bros.|El Omar	100	lb:1240 +7trad
 nes|Super Mario Bros.|Emu4ever	100	lb:1240 +7trad
@@ -27,6 +30,7 @@ snes|The Legend of Zelda: A Link to the Past|CUE	100	lb:1372 +6trad
 snes|The Legend of Zelda: A Link to the Past|Eduard Ereza / Josep Oliver	100	lb:1372 +6trad
 snes|The Legend of Zelda: A Link to the Past|Emunixs / gi0	100	lb:1372 +6trad
 snes|The Legend of Zelda: A Link to the Past|Sayans Traductions	100	lb:1372 +6trad
+n64|The Legend of Zelda: Ocarina of Time|eduardo	99	lb:1330 +2trad
 pc|Left 4 Dead 2|Primera Llamada	99	lb:342 st:828221
 pc|The Witcher 3: Wild Hunt|ondaplana	99	lb:388 st:853114
 nes|Super Mario Bros. 3|DJ Traducciones	98	lb:1107 +6trad
@@ -44,6 +48,8 @@ pc|Undertale|undertale-spanish.com	98	lb:325 st:313374 +5trad
 psx|Castlevania: Symphony of the Night|Asc / Chita	98	lb:1071 +3trad
 psx|Castlevania: Symphony of the Night|BiT ARS0NiST / YuPiKaIe	98	lb:1071 +3trad
 psx|Castlevania: Symphony of the Night|GreenGoblin	98	lb:1071 +3trad
+snes|Mega Man X|Blade133bo	98	lb:614 +ts +9trad
+snes|Super Castlevania IV|Blade133bo	98	lb:594 +ts +7trad
 snes|Chrono Trigger|Eduard Ereza	97	lb:1013 +7trad
 snes|Chrono Trigger|Emulación del Tercer Mundo / Etilico 96	97	lb:1013 +7trad
 snes|Chrono Trigger|Ereza Translations	97	lb:1013 +7trad
@@ -55,14 +61,17 @@ nes|The Legend of Zelda|Chilensis	96	lb:967 +4trad
 nes|The Legend of Zelda|Hyrule Knight	96	lb:967 +4trad
 nes|The Legend of Zelda|TheFireRed	96	lb:967 +4trad
 nes|The Legend of Zelda|jackic	96	lb:967 +4trad
-n64|The Legend of Zelda: Ocarina of Time|eduardo	95	lb:1330
 pc|Schedule I|Beetario	95	lb:19 st:294233 +2trad
 pc|Schedule I|triangulotongo-web	95	lb:19 st:294233 +2trad
+snes|Contra III: The Alien Wars|Blade133bo	95	lb:565 +ts +2trad
 snes|Super Metroid|Eduard Ereza	95	lb:1028 +2trad
 snes|Super Metroid|lichoxxx	95	lb:1028 +2trad
 pc|Resident Evil 4 (2023)|3sper	94	lb:294 st:195077 +3trad
 pc|Resident Evil 4 (2023)|Primera Llamada	94	lb:294 st:195077 +3trad
 pc|The Binding of Isaac: Rebirth|momponare	94	lb:151 st:425431
+nes|Castlevania III: Dracula’s Curse|Blade133bo	93	lb:471 +ts +2trad
+nes|Contra|Chilensis	93	lb:753 +3trad
+nes|Contra|Traducciones Wave	93	lb:753 +3trad
 pc|Project Zomboid (claves de la Build 42)|VL4N	93	lb:108 st:373205
 nes|Castlevania|Chilensis	92	lb:707 +5trad
 nes|Castlevania|DJ Traducciones	92	lb:707 +5trad
@@ -80,8 +89,8 @@ pc|Tale of Immortal|ChrisTVH	92	lb:1 st:190326 +2trad
 pc|Tale of Immortal|Mextorfult	92	lb:1 st:190326 +2trad
 snes|Donkey Kong Country 2: Diddy's Kong Quest|PaladinKnights / Dark Fantasy	92	lb:787 +2trad
 snes|Donkey Kong Country 2: Diddy's Kong Quest|Traducciones Wave	92	lb:787 +2trad
-nes|Contra|Chilensis	91	lb:753 +2trad
-nes|Contra|Traducciones Wave	91	lb:753 +2trad
+n64|Mario Kart 64|Blade133bo	91	lb:1047
+n64|Star Fox 64|Blade133bo	91	lb:551 +ts
 pc|DELTARUNE (capítulo 5)|soykhaler	91	lb:84 st:129574 +6trad
 pc|DELTARUNE (español chileno)|Exesito	91	lb:84 st:129574 +6trad
 pc|DELTARUNE|1Kenner	91	lb:84 st:129574 +6trad
@@ -96,10 +105,12 @@ snes|Super Mario All-Stars|Traducciones Wave	91	lb:717 +2trad
 snes|Super Mario World 2: Yoshi's Island|Karlox	91	lb:720 +2trad
 snes|Super Mario World 2: Yoshi's Island|Toper	91	lb:720 +2trad
 megadrive|Sonic the Hedgehog|Max1323	90	lb:936
-nes|Mega Man 2|PaladinKnights	90	lb:570 +4trad
-nes|Mega Man 2|Tanero	90	lb:570 +4trad
-nes|Mega Man 2|Traducciones Wave	90	lb:570 +4trad
-nes|Mega Man 2|danuffo	90	lb:570 +4trad
+n64|Conker’s Bad Fur Day|Blade133bo	90	lb:495 +ts
+nes|Mega Man 2|Blade133bo	90	lb:570 +5trad
+nes|Mega Man 2|PaladinKnights	90	lb:570 +5trad
+nes|Mega Man 2|Tanero	90	lb:570 +5trad
+nes|Mega Man 2|Traducciones Wave	90	lb:570 +5trad
+nes|Mega Man 2|danuffo	90	lb:570 +5trad
 nes|Super Mario Bros. 2|PaladinKnights	90	lb:708 +2trad
 nes|Super Mario Bros. 2|Traducciones Wave	90	lb:708 +2trad
 nes|Zelda II - The Adventure of Link|Hyrule Knight	90	lb:576 +3trad
@@ -111,20 +122,21 @@ snes|EarthBound|ShadowOne333	90	lb:597 +4trad
 snes|EarthBound|Tanero / Red Maestro	90	lb:597 +4trad
 snes|EarthBound|dpro1992	90	lb:597 +4trad
 snes|EarthBound|josete2k	90	lb:597 +4trad
-snes|Mega Man X|Ereza Translations	90	lb:614 +8trad
-snes|Mega Man X|Ereza Translations / Geno	90	lb:614 +8trad
-snes|Mega Man X|Max1323	90	lb:614 +8trad
-snes|Mega Man X|Sayans Traductions	90	lb:614 +8trad
-snes|Mega Man X|Spctrmxd	90	lb:614 +8trad
-snes|Mega Man X|Tanero	90	lb:614 +8trad
-snes|Mega Man X|Traducciones Wave	90	lb:614 +8trad
-snes|Mega Man X|Windfish	90	lb:614 +8trad
-snes|Super Castlevania IV (versión japonesa)|Traducciones CRT	90	lb:594 +6trad
-snes|Super Castlevania IV|Pkt	90	lb:594 +6trad
-snes|Super Castlevania IV|Tanero	90	lb:594 +6trad
-snes|Super Castlevania IV|Traducciones CRT	90	lb:594 +6trad
-snes|Super Castlevania IV|Traducciones Wave	90	lb:594 +6trad
-snes|Super Castlevania IV|eduardo	90	lb:594 +6trad
+snes|Mega Man X2|Blade133bo	90	lb:320 +ts +5trad
+snes|Mega Man X|Ereza Translations	90	lb:614 +9trad
+snes|Mega Man X|Ereza Translations / Geno	90	lb:614 +9trad
+snes|Mega Man X|Max1323	90	lb:614 +9trad
+snes|Mega Man X|Sayans Traductions	90	lb:614 +9trad
+snes|Mega Man X|Spctrmxd	90	lb:614 +9trad
+snes|Mega Man X|Tanero	90	lb:614 +9trad
+snes|Mega Man X|Traducciones Wave	90	lb:614 +9trad
+snes|Mega Man X|Windfish	90	lb:614 +9trad
+snes|Super Castlevania IV (versión japonesa)|Traducciones CRT	90	lb:594 +7trad
+snes|Super Castlevania IV|Pkt	90	lb:594 +7trad
+snes|Super Castlevania IV|Tanero	90	lb:594 +7trad
+snes|Super Castlevania IV|Traducciones CRT	90	lb:594 +7trad
+snes|Super Castlevania IV|Traducciones Wave	90	lb:594 +7trad
+snes|Super Castlevania IV|eduardo	90	lb:594 +7trad
 snes|Super Mario RPG - Legend of the Seven Stars|Pkt	90	lb:668 +2trad
 snes|Super Mario RPG: Legend of the Seven Stars|josete2k	90	lb:668 +2trad
 megadrive|Disney's Aladdin|Andromeda	89	lb:548 +3trad
@@ -139,6 +151,7 @@ snes|Final Fantasy III|Pkt	89	lb:543 +4trad
 snes|Final Fantasy III|Sayans Traductions	89	lb:543 +4trad
 snes|Final Fantasy III|Traducciones Crackowia (Rod Mérida)	89	lb:543 +4trad
 snes|Final Fantasy III|Traducciones Magno	89	lb:543 +4trad
+snes|Mega Man X3|Blade133bo	89	lb:309 +ts +8trad
 nes|Metroid|DeepQuasar	88	lb:512 +4trad
 nes|Metroid|Ereza Translations	88	lb:512 +4trad
 nes|Metroid|PaladinKnights	88	lb:512 +4trad
@@ -153,21 +166,27 @@ pc|The Elder Scrolls V: Skyrim|Greeny (Clan DLAN)	88	lb:313 st:180949
 snes|Aladdin|Gogito	88	lb:572 +2trad
 snes|Aladdin|SK50 Translate / Da-b	88	lb:572 +2trad
 snes|Super Mario Kart|Albergarri788	88	lb:794
+snes|Teenage Mutant Ninja Turtles IV: Turtles in Time|Blade133bo	88	lb:519 +3trad
+snes|Teenage Mutant Ninja Turtles IV: Turtles in Time|Traducciones Crackowia (Rod Mérida)	88	lb:519 +3trad
+snes|Teenage Mutant Ninja Turtles IV: Turtles in Time|Traducciones Wave	88	lb:519 +3trad
 gamecube|Mario Kart: Double Dash!!|Zorg	87	lb:772
 gb|Super Mario Land|PaladinKnights	87	lb:459 +3trad
 gb|Super Mario Land|Traducciones Wave	87	lb:459 +3trad
 gb|Super Mario Land|Wrackers / Tehsis	87	lb:459 +3trad
 megadrive|Streets of Rage|Traducciones Wave	87	lb:529 +2trad
 megadrive|Streets of Rage|pkt	87	lb:529 +2trad
+n64|The Legend of Zelda: Majora's Mask|Blade133bo	87	lb:760
 nes|Gryzor|DJ Traducciones	87	lb:753
-nes|Mega Man|PaladinKnights	87	lb:484 +4trad
-nes|Mega Man|Tanero	87	lb:484 +4trad
-nes|Mega Man|Traducciones Wave	87	lb:484 +4trad
-nes|Mega Man|danuffo	87	lb:484 +4trad
+nes|Mega Man|Blade133bo	87	lb:484 +5trad
+nes|Mega Man|PaladinKnights	87	lb:484 +5trad
+nes|Mega Man|Tanero	87	lb:484 +5trad
+nes|Mega Man|Traducciones Wave	87	lb:484 +5trad
+nes|Mega Man|danuffo	87	lb:484 +5trad
 pc|Don't Starve|Aivan	87	lb:62 st:97319 +2trad
 pc|Don't Starve|Nohemi	87	lb:62 st:97319 +2trad
 pc|Portal|Sir Ajolote	87	lb:299 st:175564
 pc|Resident Evil 2 (2019)|Primera Llamada	87	lb:137 st:161825
+snes|Contra III: The Alien Wars|Traducciones Wave	87	lb:565 +2trad
 snes|Secret of Mana|Ereza Translations / Geno	87	lb:455 +4trad
 snes|Secret of Mana|Pkt	87	lb:455 +4trad
 snes|Secret of Mana|Sayans Traductions	87	lb:455 +4trad
@@ -190,19 +209,20 @@ pc|Pizza Tower|Pepito Ralsei	86	lb:73 st:66843 +8trad
 pc|Pizza Tower|Raix26	86	lb:73 st:66843 +8trad
 pc|Pizza Tower|daniel random	86	lb:73 st:66843 +8trad
 pc|Plants vs. Zombies (decompilación)|Iandrc	86	lb:203 st:144861
+psx|Mega Man X4|Blade133bo	86	lb:239 +ts +4trad
 psx|Metal Gear Solid – Versión mejorada|GreenGoblin	86	lb:709
+snes|Final Fight 3|Blade133bo	86	lb:279 +ts +2trad
 snes|Star Fox|Chilensis	86	lb:429 +6trad
 snes|Star Fox|Emu4ever	86	lb:429 +6trad
 snes|Star Fox|Muleitor	86	lb:429 +6trad
 snes|Star Fox|Pkt	86	lb:429 +6trad
 snes|Star Fox|Quintana	86	lb:429 +6trad
 snes|Star Fox|Wrackers	86	lb:429 +6trad
-snes|Teenage Mutant Ninja Turtles IV: Turtles in Time|Traducciones Crackowia (Rod Mérida)	86	lb:519 +2trad
-snes|Teenage Mutant Ninja Turtles IV: Turtles in Time|Traducciones Wave	86	lb:519 +2trad
 megadrive|Castlevania: Bloodlines|PaladinKnights	85	lb:473 +2trad
 megadrive|Castlevania: Bloodlines|Traducciones Wave	85	lb:473 +2trad
 nes|Castlevania III - Dracula's Curse|PaladinKnights	85	lb:471 +2trad
 nes|Castlevania III - Dracula's Curse|eduardo_a2j	85	lb:471 +2trad
+nes|Castlevania III: Dracula’s Curse|Traducciones Wave	85	lb:471 +2trad
 nes|Rockman|Chinoman	85	lb:484 +2trad
 nes|Rockman|PaladinKnights	85	lb:484 +2trad
 pc|BattleBit Remastered|C4BR3R4	85	lb:18 st:127689
@@ -222,9 +242,10 @@ nes|DuckTales|Jate	84	lb:369 +3trad
 nes|DuckTales|Traducciones Wave	84	lb:369 +3trad
 nes|Kirby's Adventure|PaladinKnights	84	lb:443 +2trad
 nes|Kirby's Adventure|Tanero	84	lb:443 +2trad
-nes|Mega Man 3|JONNYVILLA2088	84	lb:378 +3trad
-nes|Mega Man 3|PaladinKnights	84	lb:378 +3trad
-nes|Mega Man 3|Traducciones Wave	84	lb:378 +3trad
+nes|Mega Man 3|Blade133bo	84	lb:378 +4trad
+nes|Mega Man 3|JONNYVILLA2088	84	lb:378 +4trad
+nes|Mega Man 3|PaladinKnights	84	lb:378 +4trad
+nes|Mega Man 3|Traducciones Wave	84	lb:378 +4trad
 nes|Ninja Gaiden|DJ Traducciones	84	lb:388 +4trad
 nes|Ninja Gaiden|Julian L.	84	lb:388 +4trad
 nes|Ninja Gaiden|Terwilf	84	lb:388 +4trad
@@ -268,7 +289,6 @@ psx|Parasite Eve|GreenGoblin	83	lb:357 +3trad
 psx|Parasite Eve|NeXaR	83	lb:357 +3trad
 psx|Parasite Eve|Rod Traducciones / Ragnarok / Monicapo	83	lb:357 +3trad
 psx|Silent Hill|HistoryGames	83	lb:554
-snes|Contra III: The Alien Wars|Traducciones Wave	83	lb:565
 snes|Final Fantasy VI|Traducciones Crackowia (Rod Mérida)	83	lb:543
 snes|Super Ghouls 'n Ghosts|Traducciones CRT	83	lb:404 +2trad
 snes|Super Ghouls 'n Ghosts|Traducciones Wave	83	lb:404 +2trad
@@ -301,16 +321,15 @@ snes|Final Fantasy II|Ereza Translations	82	lb:324 +4trad
 snes|Final Fantasy II|PaladinKnights	82	lb:324 +4trad
 snes|Final Fantasy II|Sayans Traductions	82	lb:324 +4trad
 snes|Final Fantasy II|Traducciones Crackowia (Rod Mérida)	82	lb:324 +4trad
-snes|Mega Man X2|Ereza Translations	82	lb:320 +4trad
-snes|Mega Man X2|Max1323	82	lb:320 +4trad
-snes|Mega Man X2|PaladinKnights / NakaO	82	lb:320 +4trad
-snes|Mega Man X2|Spctrmxd	82	lb:320 +4trad
+snes|Mega Man X2|Ereza Translations	82	lb:320 +5trad
+snes|Mega Man X2|Max1323	82	lb:320 +5trad
+snes|Mega Man X2|PaladinKnights / NakaO	82	lb:320 +5trad
+snes|Mega Man X2|Spctrmxd	82	lb:320 +5trad
 snes|Street Fighter II Turbo|Ansay	82	lb:370 +2trad
 snes|Street Fighter II Turbo|Traducciones Wave	82	lb:370 +2trad
 megadrive|Castle of Illusion Starring Mickey Mouse|Traducciones Wave	81	lb:344 +2trad
 megadrive|Castle of Illusion: Starring Mickey Mouse|Jate	81	lb:344 +2trad
 nes|Akumajou Densetsu Legend of Demon Castle|Traducciones Wave	81	lb:471
-nes|Castlevania III: Dracula’s Curse|Traducciones Wave	81	lb:471
 nes|Donkey Kong|PaladinKnights	81	lb:337 +2trad
 nes|Donkey Kong|Traducciones Wave	81	lb:337 +2trad
 nes|Teenage Mutant Ninja Turtles III - The Manhattan Project|Tanero	81	lb:288 +3trad
@@ -322,13 +341,13 @@ snes|Final Fight|Pichatoro	81	lb:302 +4trad
 snes|Final Fight|Traducciones Crackowia (Rod Mérida)	81	lb:302 +4trad
 snes|Final Fight|Traducciones Wave	81	lb:302 +4trad
 snes|Final Fight|spctrmxd	81	lb:302 +4trad
-snes|Mega Man X3|-pepodmc	81	lb:309 +7trad
-snes|Mega Man X3|Ereza Translations	81	lb:309 +7trad
-snes|Mega Man X3|Her-Saki	81	lb:309 +7trad
-snes|Mega Man X3|Portal of Romhack	81	lb:309 +7trad
-snes|Mega Man X3|Tanero	81	lb:309 +7trad
-snes|Mega Man X3|eduardo	81	lb:309 +7trad
-snes|Mega Man X3|peaso.com	81	lb:309 +7trad
+snes|Mega Man X3|-pepodmc	81	lb:309 +8trad
+snes|Mega Man X3|Ereza Translations	81	lb:309 +8trad
+snes|Mega Man X3|Her-Saki	81	lb:309 +8trad
+snes|Mega Man X3|Portal of Romhack	81	lb:309 +8trad
+snes|Mega Man X3|Tanero	81	lb:309 +8trad
+snes|Mega Man X3|eduardo	81	lb:309 +8trad
+snes|Mega Man X3|peaso.com	81	lb:309 +8trad
 snes|Street Fighter II|Sayans Traductions	81	lb:292 +4trad
 snes|Street Fighter II|Tanero / Dark Face	81	lb:292 +4trad
 snes|Street Fighter II|Traducciones Wave	81	lb:292 +4trad
@@ -347,10 +366,11 @@ nes|Adventure Island II|danuffo	80	lb:275 +4trad
 nes|Disney's Chip 'n Dale: Rescue Rangers|Darkchaosblast	80	lb:285 +3trad
 nes|Disney's Chip 'n Dale: Rescue Rangers|Traducciones Wave	80	lb:285 +3trad
 nes|Disney's Chip 'n Dale: Rescue Rangers|koda	80	lb:285 +3trad
-nes|Mega Man 4|Chilensis	80	lb:278 +4trad
-nes|Mega Man 4|DJ Traducciones	80	lb:278 +4trad
-nes|Mega Man 4|SARG	80	lb:278 +4trad
-nes|Mega Man 4|Traducciones Wave	80	lb:278 +4trad
+nes|Mega Man 4|Blade133bo	80	lb:278 +5trad
+nes|Mega Man 4|Chilensis	80	lb:278 +5trad
+nes|Mega Man 4|DJ Traducciones	80	lb:278 +5trad
+nes|Mega Man 4|SARG	80	lb:278 +5trad
+nes|Mega Man 4|Traducciones Wave	80	lb:278 +5trad
 nes|Teenage Mutant Ninja Turtles|DJ Traducciones	80	lb:319 +2trad
 nes|Teenage Mutant Ninja Turtles|Traducciones Wave	80	lb:319 +2trad
 pc|Batman: Arkham Asylum|IG Studios	80	lb:152 st:63387
@@ -359,6 +379,12 @@ pc|Lies of P|Ecos del Doblaje	80	lb:82 st:59638
 pc|Mass Effect Legendary Edition|ondaplana	80	lb:143 st:64493
 pc|Oneshot|Clan DLAN	80	lb:28 st:60059
 pc|The Elder Scrolls IV: Oblivion Remastered|ondaplana	80	lb:63 st:60189
+psx|Mega Man X5|Blade133bo	80	lb:179 +ts +2trad
+psx|Mega Man X6|Blade133bo	80	lb:181 +ts +2trad
+snes|Disney’s Magical Quest Starring Mickey Mouse|Blade133bo	80	lb:241 +ts
+snes|Mega Man 7|Blade133bo	80	lb:266 +3trad
+snes|Mega Man 7|Shinichi999	80	lb:266 +3trad
+snes|Mega Man 7|Tenchu	80	lb:266 +3trad
 snes|Mega Man VII|DCD Soft	80	lb:266 +4trad
 snes|Mega Man VII|Sayans Traductions	80	lb:266 +4trad
 snes|Mega Man VII|Sinister / Kamikaze1	80	lb:266 +4trad
@@ -383,16 +409,18 @@ nes|Kung Fu|Manuel Riguera	79	lb:250 +4trad
 nes|Kung Fu|Pikachumanson	79	lb:250 +4trad
 nes|Kung Fu|RC Traducciones	79	lb:250 +4trad
 nes|Kung Fu|Traducciones Wave	79	lb:250 +4trad
-nes|Mega Man 5|Chilensis	79	lb:264 +5trad
-nes|Mega Man 5|DJ Traducciones	79	lb:264 +5trad
-nes|Mega Man 5|SARG	79	lb:264 +5trad
-nes|Mega Man 5|StalkerMaestro	79	lb:264 +5trad
-nes|Mega Man 5|Traducciones Wave	79	lb:264 +5trad
-nes|Mega Man 6|DJ Traducciones	79	lb:264 +5trad
-nes|Mega Man 6|La Web de Dark-N	79	lb:264 +5trad
-nes|Mega Man 6|SARG	79	lb:264 +5trad
-nes|Mega Man 6|SotoXlX	79	lb:264 +5trad
-nes|Mega Man 6|Traducciones Wave	79	lb:264 +5trad
+nes|Mega Man 5|Blade133bo	79	lb:264 +6trad
+nes|Mega Man 5|Chilensis	79	lb:264 +6trad
+nes|Mega Man 5|DJ Traducciones	79	lb:264 +6trad
+nes|Mega Man 5|SARG	79	lb:264 +6trad
+nes|Mega Man 5|StalkerMaestro	79	lb:264 +6trad
+nes|Mega Man 5|Traducciones Wave	79	lb:264 +6trad
+nes|Mega Man 6|Blade133bo	79	lb:264 +6trad
+nes|Mega Man 6|DJ Traducciones	79	lb:264 +6trad
+nes|Mega Man 6|La Web de Dark-N	79	lb:264 +6trad
+nes|Mega Man 6|SARG	79	lb:264 +6trad
+nes|Mega Man 6|SotoXlX	79	lb:264 +6trad
+nes|Mega Man 6|Traducciones Wave	79	lb:264 +6trad
 nes|Ninja Gaiden II: The Dark Sword of Chaos|DJ Traducciones	79	lb:255 +3trad
 nes|Ninja Gaiden II: The Dark Sword of Chaos|Terwilf	79	lb:255 +3trad
 nes|Ninja Gaiden II: The Dark Sword of Chaos|Traducciones Wave	79	lb:255 +3trad
@@ -412,6 +440,7 @@ pc|The Wolf Among Us (traducción mejorada)|darkpadawan (Clan DLAN)	79	lb:91 st:
 pc|The Wolf Among Us|Liono 07	79	lb:91 st:32652 +2trad
 pc|Torchlight II (Trans Torchlight 2 Spanish)|Autor no indicado (foro de Runic Games); difundido por ibermarc	79	lb:97 st:33328 +2trad
 pc|Torchlight II|cloudsefi, LDTIME, DavidBrocho y kajoona	79	lb:97 st:33328 +2trad
+psx|Mega Man 8|Blade133bo	79	lb:156 +ts +2trad
 dreamcast|Crazy Taxi|Yursoft	78	lb:383
 gba|Castlevania: Aria of Sorrow|SpctrmXD	78	lb:383
 gb|Pokimon Rosa|CharnegoTranslations	78	lb:362
@@ -442,9 +471,9 @@ pc|Persona 3 Reload|Artur16211	78	lb:34 st:45976
 pc|Silent Hill 2 (2024)|Primera Llamada	78	lb:109 st:45163
 pc|The Long Drive|Charly Game Over	78	lb:11 st:50690
 pc|Volcano Princess|imnutcracker	78	lb:3 st:45414
-psx|Mega Man X4|ElRetroDan	78	lb:239 +3trad
-psx|Mega Man X4|Estudio Cases	78	lb:239 +3trad
-psx|Mega Man X4|Vagrant Traducciones	78	lb:239 +3trad
+psx|Mega Man X4|ElRetroDan	78	lb:239 +4trad
+psx|Mega Man X4|Estudio Cases	78	lb:239 +4trad
+psx|Mega Man X4|Vagrant Traducciones	78	lb:239 +4trad
 psx|Resident Evil 3: Nemesis|HistoryGames	78	lb:382
 psx|Vagrant Story|SK50 Translate	78	lb:240 +3trad
 psx|Vagrant Story|Vagrant Traducciones	78	lb:240 +3trad
@@ -459,8 +488,7 @@ snes|Final Fight 2|Emu4ever	78	lb:239 +4trad
 snes|Final Fight 2|RMGlitch	78	lb:239 +4trad
 snes|Final Fight 2|Traducciones Crackowia (Rod Mérida)	78	lb:239 +4trad
 snes|Final Fight 2|spctrmxd	78	lb:239 +4trad
-snes|Mega Man 7|Shinichi999	78	lb:266 +2trad
-snes|Mega Man 7|Tenchu	78	lb:266 +2trad
+snes|Final Fight 3|Tanero	78	lb:279 +2trad
 snes|Mortal Kombat II|Huevermo	78	lb:271 +2trad
 snes|Mortal Kombat II|Roms	78	lb:271 +2trad
 snes|Street Fighter II Turbo - Hyper Fighting|Chilensis	78	lb:370
@@ -544,6 +572,7 @@ pc|VA-11 Hall-A: Cyberpunk Bartender Action|Clan DLAN; guía de Søach	76	lb:20 
 pc|Wandering Sword|shadowman1	76	lb:3 st:37910
 pc|Warm Snow|shadowman1	76	lb:6 st:35380
 pc|Wolfenstein II: The New Colossus|Fur3r	76	lb:111 st:35738
+psp|Final Fantasy Tactics: The War of the Lions|Blade133bo	76	lb:172 +ts
 psx|Breath of Fire III|Vagrant Traducciones	76	lb:232 +2trad
 psx|Breath of Fire III|Vegetal Translations	76	lb:232 +2trad
 snes|Batman Returns|Traducciones Wave	76	lb:316
@@ -657,7 +686,6 @@ pc|Pathfinder: Kingmaker|Clan DLAN (publica darkpadawan)	74	lb:45 st:28282
 pc|Star Wars: Knights of the Old Republic|Clan DLAN	74	lb:136 st:28685
 ps2|Resident Evil 4|Estudio Cases	74	lb:281
 snes|Breath of Fire|Vegetal Translations	74	lb:268
-snes|Final Fight 3|Tanero	74	lb:279
 snes|Harvest Moon|(Slang	74	lb:170 +3trad
 snes|Harvest Moon|Tanero	74	lb:170 +3trad
 snes|Harvest Moon|Tanero / Red Maestro	74	lb:170 +3trad
@@ -703,6 +731,8 @@ pc|Sonic Adventure 2 - Spanish Adventure 2 (castellano)|Ecos del Doblaje / SalNo
 pc|Sultan's Game|Jastro	73	st:25352
 pc|SurrounDead|OTAMAH	73	lb:5 st:25277
 pc|The Elder Scrolls III: Morrowind Game of the Year Edition|Runspect (Clan DLAN); guía de Wartinald	73	lb:63 st:22475
+psx|Mega Man Legends|Blade133bo	73	lb:183 +2trad
+psx|Mega Man Legends|Vagrant Traducciones	73	lb:183 +2trad
 psx|Suikoden|Sayans Traductions	73	lb:195 +2trad
 psx|Suikoden|Vagrant Traducciones	73	lb:195 +2trad
 psx|Tomb Raider|SK50 Translate / Kairon	73	lb:264
@@ -729,6 +759,7 @@ megadrive|Ghouls 'n Ghosts|Traducciones Wave	72	lb:238
 megadrive|Phantasy Star IV: The End of the Millenium|Sayans Traductions	72	lb:231
 megadrive|Road Rash|-pepodmc	72	lb:171 +2trad
 megadrive|Road Rash|Traducciones Wave	72	lb:171 +2trad
+n64|Castlevania - Legacy of Darkness|Blade133bo	72	lb:233
 nds|Pokémon Edición Oro HeartGold (japonesa)|Sergititob	72	lb:246
 nds|Pokémon: HeartGold Version|Shinichi999	72	lb:246
 nds|Pokémon: SoulSilver Version|Shinichi999	72	lb:233
@@ -768,6 +799,8 @@ pc|Solasta: Crown of the Magister (traducciones automáticas)|eku2703	72	lb:14 s
 pc|Solasta|shadowman1	72	st:20015
 pc|Ultimate Marvel vs. Capcom 3|Primera Llamada	72	lb:235 st:6642
 ps2|Def Jam: Fight for NY|ZARF (MODZARF)	72	lb:232
+psx|Mega Man X5|Vagrant Traducciones	72	lb:179 +2trad
+psx|Mega Man X6|Vagrant Traducciones	72	lb:181 +2trad
 psx|Spider-Man|Wataro	72	lb:235
 psx|Spiderman|PeterDelta	72	lb:235
 snes|Arkanoid - Doh It Again|Chilensis	72	lb:155 +4trad
@@ -842,6 +875,7 @@ pc|WITCH ON THE HOLY NIGHT|Taikutsu Translations	71	lb:3 st:7516 +3trad
 pc|Witch on the Holy Night|Sotix9	71	lb:3 st:7516 +3trad
 pc|Witch on the Holy Night|Taikutsu Translations (TaikutsuTL)	71	lb:3 st:7516 +3trad
 pc|Witchfire|OscarSn	71	lb:17 st:17569
+psx|Mega Man 8|Vagrant Traducciones	71	lb:156 +2trad
 psx|Tekken|Mat ountio	71	lb:213
 snes|3 Ninjas Kick Back|Traducciones Wave	71	lb:223
 snes|Alien vs. Predator|Traducciones Wave	71	lb:163 +2trad
@@ -998,7 +1032,6 @@ pc|Yakuza 5 Remastered|NMUI	69	lb:42 st:6273 +3trad
 pc|Yet Another Zombie Survivors|shadowman1	69	lb:14 st:14770
 psx|Apocalypse|Asc	69	lb:144 +2trad
 psx|Apocalypse|PeterDelta	69	lb:144 +2trad
-psx|Mega Man Legends|Vagrant Traducciones	69	lb:183
 psx|Megaman Legends|	69	lb:183
 psx|Rayman|PeterDelta	69	lb:194
 saturn|Panzer Dragoon|Zurin y Los SaturninoS	69	lb:191
@@ -1007,6 +1040,8 @@ snes|Juusou Kihei Valken|jackic	69	lb:190
 snes|Knights of The Round|Traducciones Wave	69	lb:144 +2trad
 snes|Knights of the Round|Max1323	69	lb:144 +2trad
 snes|Lufia|Sayans Traductions	69	lb:189
+snes|Rockman & Forte|Aeon Genesis	69	lb:136 +2trad
+snes|Rockman & Forte|Blade133bo	69	lb:136 +2trad
 snes|Seiken Densetsu 3|Traducciones Magno	69	lb:190
 snes|Spider-Man and Venom: Maximum Carnage|Sayans Traductions	69	lb:184
 snes|The King of Dragons|Max1323	69	lb:139 +2trad
@@ -1016,6 +1051,8 @@ snes|Uniracers|Sinister	69	lb:140 +2trad
 dreamcast|Street Fighter III: 3rd Strike|ASC / a4tech	68	lb:181
 gamecube|The Legend of Zelda: Twilight Princess|Zorg	68	lb:173
 gbc|Super Mario Bros. Deluxe|PalKnight	68	lb:176
+gb|Mega Man: Dr. Wily's Revenge|Blade133bo	68	lb:132 +2trad
+gb|Mega Man: Dr. Wily's Revenge|Traducciones Wave	68	lb:132 +2trad
 mastersystem|Phantasy Star|Lukas	68	lb:181
 mastersystem|Sonic the Hedgehog 2|Traducciones Wave	68	lb:169
 megadrive|After Burner II|Traducciones Wave	68	lb:174
@@ -1079,8 +1116,6 @@ pc|Yakuza 6: The Song of Life|NMUI00	68	lb:37 st:7079 +2trad
 psx|Ace Combat 2|FJVERALV (Fveralv)	68	lb:169
 psx|Final Fantasy Origins|CUE	68	lb:127 +2trad
 psx|Final Fantasy Origins|Fortaleza Romhack	68	lb:127 +2trad
-psx|Mega Man X5|Vagrant Traducciones	68	lb:179
-psx|Mega Man X6|Vagrant Traducciones	68	lb:181
 psx|Valkyrie Profile|JinK	68	lb:133 +2trad
 psx|Valkyrie Profile|Skybladecloud	68	lb:133 +2trad
 saturn|Castlevania: Symphony of the Night|Darklink09	68	lb:174
@@ -1157,7 +1192,6 @@ pc|Yakuza 4 Remastered|FarolitoProductions	67	lb:35 st:5715 +2trad
 pc|Yakuza 4 Remastered|Traductor anónimo del foro en español de Steam; guía de Miguel Corleone (LaMafiadelVicio)	67	lb:35 st:5715 +2trad
 psp|Final Fantasy Anniversary Edition|Skybladecloud	67	lb:157
 psx|Marvel vs. Capcom: Clash of Super Heroes|BnD Translations / gaki_deka	67	lb:158
-psx|Mega Man 8|Vagrant Traducciones	67	lb:156
 psx|Vandal Hearts|Alesssro	67	lb:116 +2trad
 psx|Vandal Hearts|Deltino	67	lb:116 +2trad
 snes|Dragon Ball Z: Hyper Dimension|Abokys	67	lb:121 +2trad
@@ -1273,6 +1307,8 @@ gb|Adventure Island|Traducciones Wave	65	lb:106 +2trad
 gb|Final Fantasy Adventure|Paladin Knights	65	lb:142
 gb|Kid Icarus: Of Myths and Monsters|CUE	65	lb:101 +2trad
 gb|Kid Icarus: Of Myths and Monsters|Traducciones Wave	65	lb:101 +2trad
+gb|Mega Man V|Blade133bo	65	lb:104 +2trad
+gb|Mega Man V|Lukas	65	lb:104 +2trad
 gb|Ninja Gaiden Shadow|DJTraducciones	65	lb:106 +2trad
 gb|Ninja Gaiden Shadow|Traducciones Wave	65	lb:106 +2trad
 mastersystem|Action Fighter|Traducciones Wave	65	lb:144
@@ -1383,7 +1419,6 @@ snes|Dragon Ball Z: Super Saiya Densetsu|Abokys	65	lb:86 +4trad
 snes|Dragon Ball Z: Super Saiya Densetsu|Sayans Traductions	65	lb:86 +4trad
 snes|Dragon Ball Z: Super Saiya Densetsu|Traducciones CRT	65	lb:86 +4trad
 snes|Ninja Gaiden Trilogy|JONNYVILLA2088	65	lb:140
-snes|Rockman & Forte|Aeon Genesis	65	lb:136
 snes|Sparkster|Traducciones Wave	65	lb:143
 snes|Super Tennis|Traducciones CRT	65	lb:141
 snes|Tales of Phantasia|Kyoedit	65	lb:104 +2trad
@@ -1400,7 +1435,8 @@ gbc|Mega Man World GBC|Traducciones Wave	64	lb:132
 gbc|Wario Land II|Traducciones Wave	64	lb:128
 gb|Castlevania Legends|Traducciones Wave	64	lb:125
 gb|Donkey Kong Land|Traducciones Wave	64	lb:132
-gb|Mega Man: Dr. Wily's Revenge|Traducciones Wave	64	lb:132
+gb|Mega Man II|Blade133bo	64	lb:97 +2trad
+gb|Mega Man II|Traducciones Wave	64	lb:97 +2trad
 gb|Operation C|Traducciones Wave	64	lb:128
 gb|Teenage Mutant Ninja Turtles: Fall of the Foot Clan|Traducciones Wave	64	lb:131
 mastersystem|Disney's Aladdin|Traducciones Wave	64	lb:127
@@ -1520,6 +1556,10 @@ gb|Balloon Kid|Lukas	63	lb:91 +2trad
 gb|Balloon Kid|Traducciones Wave	63	lb:91 +2trad
 gb|DuckTales|CUE	63	lb:88 +2trad
 gb|DuckTales|Traducciones Wave	63	lb:88 +2trad
+gb|Mega Man III|Blade133bo	63	lb:90 +2trad
+gb|Mega Man III|Traducciones Wave	63	lb:90 +2trad
+gb|Mega Man IV|Blade133bo	63	lb:90 +2trad
+gb|Mega Man IV|Lukas	63	lb:90 +2trad
 gb|Mole Mania|Lukas	63	lb:86 +2trad
 gb|Mole Mania|Maeson	63	lb:86 +2trad
 mastersystem|Aerial Assault|Traducciones Wave	63	lb:117
@@ -1633,6 +1673,7 @@ snes|Super Adventure Island II|Traducciones Wave	63	lb:117
 snes|Super Off Road|Traducciones Wave	63	lb:117
 snes|The Lost Vikings II|TjVatio	63	lb:116
 snes|Venom - Spider-Man: Separation Anxiety|Traducciones Wave	63	lb:121
+gamecube|Mega Man Anniversary Collection|Blade133bo	62	lb:61 +ts
 gamecube|Sonic Riders|murasakiaudiovisual	62	lb:112
 gba|Dragon Ball Z: The Legacy of Goku II|Estudio Cases	62	lb:110
 gba|Sword of Mana|Lukas	62	lb:112
@@ -1794,7 +1835,6 @@ gb|Adventure Island II: Aliens in Paradise|Traducciones Wave	61	lb:103
 gb|Double Dragon|Traducciones Wave	61	lb:101
 gb|Mario's Picross|Max1323	61	lb:105
 gb|Mega Man 5|Traducciones Wave	61	lb:104
-gb|Mega Man V|Lukas	61	lb:104
 gb|Shadow Warriors|Tanero	61	lb:106
 gb|Teenage Mutant Ninja Turtles II: Back From the Sewers|Traducciones Wave	61	lb:99
 gb|Tennis|Lukas	61	lb:64 +3trad
@@ -1948,7 +1988,6 @@ gb|Final Fantasy Legend|Lukas	60	lb:92
 gb|Kid Dracula|Traducciones Wave	60	lb:98
 gb|Killer Instinct|Tanero	60	lb:67 +2trad
 gb|Killer Instinct|Traducciones Wave	60	lb:67 +2trad
-gb|Mega Man II|Traducciones Wave	60	lb:97
 gb|Motocross Maniacs|Traducciones Wave	60	lb:93
 gb|Solomon's Club|Lukas	60	lb:70 +2trad
 gb|Solomon's Club|Traducciones Wave	60	lb:70 +2trad
@@ -2141,8 +2180,6 @@ gb|Bonk's Adventure|Traducciones Wave	59	lb:87
 gb|Final Fantasy Legend II|Tanero	59	lb:87
 gb|Kirby's Star Stacker|Traducciones Wave	59	lb:88
 gb|Mega Man 4|Traducciones Wave	59	lb:90
-gb|Mega Man III|Traducciones Wave	59	lb:90
-gb|Mega Man IV|Lukas	59	lb:90
 gb|Mortal Kombat|Traducciones Wave	59	lb:86
 gb|Nemesis II - The Return of the Hero|Traducciones Wave	59	lb:86
 gb|Teenage Mutant Ninja Turtles III: Radical Rescue|Traducciones Wave	59	lb:88
@@ -5068,6 +5105,8 @@ dos|The Legacy: Realm of Terror|Vorvek	40	lb:20
 gamegear|Crayon Shin-Chan: Taiketsu! Quantum Panic!!|Jate	40	lb:20
 gamegear|Magical Taruruuto-kun|Traducciones Wave	40	lb:20
 gamegear|Wolfchild|Traducciones Wave	40	lb:20
+gbc|Mega Man World 5 DX|Blade133bo	40	lb:15 +2trad
+gbc|Mega Man World 5 DX|Traducciones Wave	40	lb:15 +2trad
 gb|Amida|FullMoon	40	lb:20
 gb|Battle Pingpong|Traducciones Wave	40	lb:20
 gb|Blodia|FullMoon	40	lb:20
@@ -5353,7 +5392,6 @@ gamegear|Shanghai II|Traducciones Wave	36	lb:15
 gamegear|Shikinjou|Traducciones Wave	36	lb:15
 gamegear|Yogi Bear in Yogi Bear's Goldrush|Traducciones Wave	36	lb:14
 gbc|Hollywood Pinball|Traducciones Wave	36	lb:14
-gbc|Mega Man World 5 DX|Traducciones Wave	36	lb:15
 gbc|Tintin - Prisoners of The Sun|Traducciones Wave	36	lb:15
 gb|Dirty Racing|Traducciones Wave	36	lb:15
 gb|Dragon Slayer I|_-Caleb-_	36	lb:14
@@ -5565,6 +5603,7 @@ nes|SD Gundam: Gachapon Senshi 3 - Eiyuu Senki|Max1323	33	lb:11
 nes|Silver Eagle|Traducciones Wave	33	lb:11
 nes|Super Fighter III|Traducciones Wave	33	lb:11
 nes|Super Robin Hood|Traducciones Wave	33	lb:11
+ps2|Dai-2-Ji Super Robot Taisen Alpha|alexen64bits	33	lb:11
 ps4|Yakuza Kiwami 2|Farolito (port)	33	lb:11
 psp|Zettai Zetsumei Toshi 3: Kowareyuku Machi to Kanojo no Uta|johanderohan (Parches en Castellano)	33	lb:11
 psx|Bealphareth|JinK	33	lb:11
@@ -5868,6 +5907,7 @@ pc|Warlords Battlecry 2|Clan DLAN	24	lb:5
 ps4|Yakuza 5 Remastered|Farolito	24	lb:5
 psp|Kidō Senshi Gundam AGE: Universe Accel|PeronchoCraft	24	lb:5
 psp|Toradora! Portable!|SamBKs	24	lb:5
+psvita|Deception IV: The Nightmare Princess|alexen64bits	24	lb:5
 psx|Tenkuu no Escaflowne|Biblioteca de traducciones	24	lb:5
 sg1000|Yie Ar Kung-Fu|Traducciones Wave	24	lb:5
 xbox360|DeathSpank: Thongs of Virtue|Gromber (port de la traducción de PC de SunkDeviful, Clan DLAN)	24	lb:5
@@ -6176,6 +6216,7 @@ pc|iD|cireja	9	lb:1
 ps2|Strawberry Panic! Girls' School in Fullbloom|innovStudio (Saya-ya)	9	lb:1
 ps4|Date A Live: Rio Reincarnation|DAL_FANSUB (christ-gm); parche de PS4 de Miguel Miguelito ("Shy projects", astaroth19)	9	lb:1
 ps4|Yo-kai Watch 4++|REY3DS (Project Make a Dream)	9	lb:1
+psp|Danball Senki W|PeronchoCraft	9	lb:1
 psvita|Attack on Titan 2|Carlanga	9	lb:1
 psvita|Time Travelers|alexen64bits	9	lb:1
 psx|Iwatobi Penguin Rocky x Hopper 2: Tantei Monogatari|FuchikomaRed	9	lb:1
