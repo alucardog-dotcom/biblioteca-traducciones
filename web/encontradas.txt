@@ -81,3 +81,4 @@ psx|Chrono Trigger|Gammasoft / Gandalf|2026-11-27|en la copia del parche que con
 psx|Brave Fencer Musashi|shamus|2026-11-27|en la copia del parche que conservaba un lector. Nos la mandó Anko_07
 psx|Mega Man X4|Vagrant Traducciones|2026-11-29|en la copia del parche que conservaba un lector. Nos la mandó Anko_07
 snes|Dragon: The Bruce Lee Story|Tanero / Akk|2026-11-29|en la copia del parche que conservaba un lector. Nos la mandó Anko_07
+snes|Dragon Ball Z: Hyper Dimension|Emunixs / Phoenixs|2026-11-29|en la copia del parche que conservaba un lector. Nos la mandó Anko_07
