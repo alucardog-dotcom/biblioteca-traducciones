@@ -12,7 +12,7 @@ const A_MANO = new Set([...PC, ...MODERNAS]);
 const TIENDA = {steam: 'Steam', gog: 'GOG', epic: 'Epic Games'};
 const F = {sistema:0, juego:1, orig:2, grupo:3, version:4, fecha:5, estado:6, fmt:7, rom:8, crc:9, sha1:10, url:11, fuente:12, notas:13};
 const FUENTE = {wave: 'Traducciones Wave', rhdn2021: 'la copia de romhacking.net (2021) en archive.org', github: 'GitHub',
-                ra: 'la copia de parches de RetroAchievements en GitHub'};
+                ra: 'la copia de parches de RetroAchievements en GitHub', archivo: 'la copia que guarda archive.org de su web'};
 const VISTAS = {inicio: 'Inicio', mios: 'Mis juegos', todas: 'Descubrir', explorar: 'Explorar', hechas: 'Traducidos', descargas: 'Descargas', ajustes: 'Ajustes',
   grupos: 'Grupos de traducción', doblajes: 'Doblajes al español', encamino: 'Traducciones en camino', perdidas: 'Traducciones perdidas'};
 // Las secciones que cuelgan de Explorar: un grupo, un sistema, una saga o tema y las colecciones.
