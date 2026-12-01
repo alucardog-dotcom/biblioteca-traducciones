@@ -4,9 +4,6 @@ psvita|Chaos Rings III|Joseas|2026-11-12
 snes|Mystic Ark|Migue84|2026-11-13
 3ds|Inazuma Eleven 1·2·3!! Endō Mamoru Densetsu|luishidalgoa|2026-11-15
 gb|Kid Dracula|Traducciones Wave|2026-11-15
-gba|Pokemon Ghost Grey|SeCaVa|2026-11-15
-gba|Pokemon Unbound|SeCaVa|2026-11-15
-gba|Pokémon Odyssey|SeCaVa|2026-11-15
 megadrive|It Came From The Desert|Traducciones Wave|2026-11-15
 nes|Karnov|Traducciones Wave|2026-11-15
 nes|Terminator 2: Judgment Day|Traducciones Wave|2026-11-15
@@ -14,14 +11,12 @@ pc|Danganronpa V3: Killing Harmony|ManuelCMS|2026-11-15
 pc|Digimon RPG Online (español latino)|Rhethos|2026-11-15
 pc|Dressmaker|MasterwinPro|2026-11-15
 pc|Fatal Frame: Maiden of Black Water|darkxex, Angel Xex, Jonaand y Vagrant|2026-11-15
-pc|Girls' Frontline 2: Exilium (cliente chino)|jhon1466|2026-11-15
 pc|GNOSIA (parcheador multilingüe con español)|leonardoreali|2026-11-15
 pc|Heroes of Might and Magic III (traducción para VCMI)|vcmi-mods (comunidad VCMI)|2026-11-15
 pc|Little Goody Two Shoes|Iro (IrodoriCiel)|2026-11-15
 pc|Pizza Tower (Traducción Definitiva)|mrpasmado|2026-11-15
 pc|Resident Evil 4 (2023)|3sper|2026-11-15
 pc|Star Citizen|SC en Español|2026-11-15
-pc|Star Citizen (ES Plus)|LetalDark|2026-11-15
 pc|Stationeers|LetalDark|2026-11-15
 pc|The Jackbox Party Pack 2|Jackbox en español|2026-11-15
 snes|Captain Tsubasa IV: Pro no Rival-tachi PLUS|vhernandezm|2026-11-15
@@ -39,7 +34,6 @@ psp|Persona 2: Eternal Punishment|alexen64bits|2026-11-25
 3ds|MonHun Nikki: Poka Poka Airou Mura DX|ramiro634|2026-11-27
 psp|Shin Megami Tensei: Persona|Jayssie|2026-11-27
 megadrive|Mazin Saga: Mutant Fighter|FuchikomaRed|2026-11-27
-nds|Knights in the Nightmare|Alesssro|2026-11-27
 nds|Dramatic Dungeon: Sakura Taisen – Kimi Aru ga Tame|alexen64bits|2026-11-28
 gba|Fire Emblem: hack de parejas del mismo género|alexen64bits|2026-11-28
 ps2|Tales of Rebirth|JinK|2026-11-28
@@ -48,3 +42,26 @@ psx|Athena: Awakening from the Ordinary Life|Biblioteca de traducciones|2026-11-
 psx|Tenkuu no Escaflowne|Biblioteca de traducciones|2026-12-01
 pc|Kingdoms of the Dump|shadowman1|2026-12-01
 dos|Callahan's Crosstime Saloon|muermo|2026-12-01
+gba|Pokemon Emerald Rogue EX|SeCaVa|2026-12-01
+gba|Pokemon Ghost Grey|SeCaVa|2026-12-01
+gba|Pokemon Radical Red|SeCaVa|2026-12-01
+gba|Pokemon Unbound|SeCaVa|2026-12-01
+gba|Pokémon Odyssey|SeCaVa|2026-12-01
+pc|Baldi's Basics Plus|MangosoGB|2026-12-01
+pc|Girls' Frontline 2: Exilium (cliente chino)|jhon1466|2026-12-01
+pc|Kingdom of Marionettes 2.0|Jose76Tron|2026-12-01
+pc|Limbus Company|Dreams Office (Limbus Company Spanish Translation Team)|2026-12-01
+pc|Marathon 2: Durandal (español latino)|exequielpagliari (Marathon Latino)|2026-12-01
+pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-01
+pc|Star Citizen (ES Plus)|LetalDark|2026-12-01
+pc|The Elder Scrolls IV: Oblivion Remastered|ondaplana|2026-12-01
+pc|Yakuza 6: The Song of Life|NMUI00|2026-12-01
+psx|Yarudora Series Vol. 3: Sampaguita|FuchikomaRed|2026-12-01
+pc|Barony|bringol|2026-12-01
+pc|The Jackbox Party Pack 11|Jackbox en español|2026-12-01
+pc|The Jackbox Party Pack 3|Jackbox en español|2026-12-01
+pc|The Jackbox Party Pack 8|Jackbox en español|2026-12-01
+switch|The Jackbox Party Pack 11|Jackbox en español|2026-12-01
+switch|The Jackbox Party Pack 3|Jackbox en español|2026-12-01
+switch|The Jackbox Party Pack 8|Jackbox en español|2026-12-01
+nds|Knights in the Nightmare|Alesssro|2026-12-01
