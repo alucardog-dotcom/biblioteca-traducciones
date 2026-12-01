@@ -2121,6 +2121,8 @@ pc|Xenonauts|Clan DLAN	60	lb:20 st:3828
 pc|Your Turn To Die (Kimi ga Shine)|SakyelConnor	60	lb:5 st:4228
 pc|eden*|Sharin-Sub	60	lb:4 st:4147
 psp|Final Fantasy II|Ortew	60	lb:92
+psx|Blade|BnD Translations / Gusp	60	lb:70 +2trad
+psx|Blade|PeterDelta	60	lb:70 +2trad
 psx|Final Fantasy VI|Pablito's	60	lb:67 +2trad
 psx|Final Fantasy VI|Sayans Traductions	60	lb:67 +2trad
 psx|Rival Schools: United by Fate (CD2)|BnD Translations / Gusp	60	lb:98
@@ -2825,7 +2827,6 @@ pc|Trails of Cold Steel IV|locoroco96	56	st:2291
 pc|Unavowed|walas74	56	lb:20 st:2330
 pc|Wandersong|JuanchiProaso	56	lb:5 st:2195
 ps2|Grandia III|JinK	56	lb:71
-psx|Blade|BnD Translations / Gusp	56	lb:70
 psx|Dragon Ball Z: Idainaru Dragon Ball Densetsu|ramiro634	56	lb:67
 psx|Super Puzzle Fighter II Turbo|BnD Translations / Stoker	56	lb:70
 snes|Bebe's Kids|semco	56	lb:69
@@ -3904,6 +3905,7 @@ pc|Ultima Underworld II|SkaZZ	50	lb:44
 pc|Ultima VI: The False Prophet (Exult)|FlaubertNHR	50	lb:44
 pc|Ys Seven|Aion	50	lb:21 st:943
 ps2|Fullmetal Alchemist and the Broken Angel|alexen64bits	50	lb:45
+ps2|Shining Force Neo|PeronchoCraft	50	lb:44
 ps3|NieR Gestalt|DeadByDawn (port de la traducción de Xbox 360 del equipo de EOL)	50	lb:45
 psp|Corpse Party: Blood Covered Repeated Fear|JoseKenshin Traducciones	50	lb:43
 psx|Countdown Vampires|Mr.Nobody	50	lb:44
@@ -4100,6 +4102,7 @@ pc|Starmancer|Marcuzzmg	49	st:896
 pc|Strangeland|malariax	49	lb:6 st:854
 pc|Super Neptunia RPG|CepitaUva	49	lb:6 st:874
 pc|Superdimension Neptune VS Sega Hard Girls|CepitaUva	49	lb:7 st:880
+pc|The Black Grimoire: Cursebreaker|Cayupi	49	st:914
 pc|The Murder of Sonic the Hedgehog|Sonic Sunset; guía de .::CONTe::.	49	lb:41
 pc|Vasilisa and Baba Yaga|ORider	49	st:882
 pc|Xanadu Next|Aion	49	lb:9 st:897
@@ -4109,6 +4112,7 @@ ps2|Killer7|losjacksonfiveCPU	49	lb:42
 ps2|Phantasy Star Universe|Bytechip	49	lb:39
 ps2|Raw Danger!|	49	lb:39
 ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits	49	lb:41
+psp|Brave Story: New Traveler|Biblioteca de traducciones	49	lb:42
 psx|Arc the Lad II|JinK	49	lb:39
 psx|Clock Tower: The First Fear|arcraith	49	lb:42
 psx|Mizzurna Falls|Mr.Nobody	49	lb:40
@@ -5515,6 +5519,7 @@ pc|Polda 3|ORider	35	st:124
 pc|Quest for Infamy y Mage's Initiation|microweb	35	st:124
 pc|Space Impossible|paulvilla	35	st:124
 pc|The Last Crown: Midnight Horror|raulpuro	35	lb:4 st:129
+pc|The Supper New Blood|ORider	35	st:125
 pc|Varlet|locoroco96	35	st:125
 ps2|Atelier Marie + Elie: The Alchemists of Salburg 1 & 2|Atelier Traduction	35	lb:13
 psx|Bastard!! Utsuro Naru Kamigami no Utsuwa|FuchikomaRed	35	lb:13
@@ -5764,6 +5769,7 @@ psx|King of Crusher|Mr.Nobody	29	lb:8
 psx|Lightning Legend: Daigo no Daibōken|FuchikomaRed	29	lb:8
 psx|Planet Laika|Mr.Nobody	29	lb:8
 psx|Ultima Underworld: The Stygian Abyss|johanderohan (Parches en Castellano)	29	lb:8
+saturn|Cyber Doll|RetroCastellanoES	29	lb:8
 scummvm|Pajama Sam 2: Thunder and Lightning aren't so Frightening|pakolmo	29	lb:8
 scummvm|Pepper's Adventures in Time|pakolmo	29	lb:8
 scummvm|Spy Fox in "Dry Cereal"|pakolmo	29	lb:8
@@ -5835,6 +5841,7 @@ msx1|Champion Ice Hockey|Traducciones Wave	26	lb:6
 msx1|Scion|Traducciones Wave	26	lb:6
 msx1|Star Soldier|Traducciones Wave	26	lb:6
 nds|Science Papa|Zacklolgerori Traducciones	26	lb:6
+nds|Taiko no Tatsujin DS: Dororon! Yookai Daikessen|PeronchoCraft	26	lb:6
 nes|BlobQuest|Traducciones Wave	26	lb:6
 nes|Peepar Time|Traducciones Wave	26	lb:6
 nes|Sakigake!! Otokojuku: Shippuu Ichi Gou Sei|Max1323	26	lb:6
@@ -6212,6 +6219,7 @@ pc|Rama|pakolmo	9	lb:1
 pc|Scooby-Doo Mystery|cireja	9	lb:1
 pc|Space Quest 0: Replicated|Maquiante2491	9	lb:1
 pc|Space Quest: Incinerations|Maquiante2491	9	lb:1
+pc|The Ballads of Reemus|ORider	9	lb:1
 pc|The Legend of Crystal Valley|Avelino1942	9	lb:1
 pc|The Melody of Grisaia|Sharin-Sub	9	lb:1
 pc|The Quivering|pakolmo	9	lb:1

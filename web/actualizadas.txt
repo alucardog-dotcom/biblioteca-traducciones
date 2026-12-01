@@ -46,3 +46,4 @@ ps2|Tales of Rebirth|JinK|2026-11-28
 ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-11-29
 psx|Athena: Awakening from the Ordinary Life|Biblioteca de traducciones|2026-11-29
 psx|Tenkuu no Escaflowne|Biblioteca de traducciones|2026-12-01
+pc|Kingdoms of the Dump|shadowman1|2026-12-01
