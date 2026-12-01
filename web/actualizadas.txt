@@ -65,3 +65,12 @@ switch|The Jackbox Party Pack 11|Jackbox en español|2026-12-01
 switch|The Jackbox Party Pack 3|Jackbox en español|2026-12-01
 switch|The Jackbox Party Pack 8|Jackbox en español|2026-12-01
 nds|Knights in the Nightmare|Alesssro|2026-12-01
+psvita|Ray Gigant|Joseas|2026-12-01
+gba|Pokemon Lazarus|SeCaVa|2026-12-01
+snes|Rokudenashi Blues: Taiketsu! Tokyo Shitennou|Maeda Taison|2026-12-01
+pc|Emily is Away y Emily is Away <3|jonaslouras|2026-12-01
+pc|Apollo Justice: Ace Attorney Trilogy|TeruyaKVK|2026-12-01
+pc|Baldur's Gate 3|ondaplana|2026-12-01
+pc|Diamon Jones: El Ojo del Dragón|muermo|2026-12-01
+pc|The Adventures of Fatman: Toxic Revenge (SE)|cireja|2026-12-01
+windows|Polda 2|pakolmo y muermo|2026-12-01
