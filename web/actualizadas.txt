@@ -42,9 +42,6 @@ pc|Kingdoms of the Dump|shadowman1|2026-12-01
 dos|Callahan's Crosstime Saloon|muermo|2026-12-01
 gba|Pokemon Emerald Rogue EX|SeCaVa|2026-12-01
 gba|Pokemon Ghost Grey|SeCaVa|2026-12-01
-gba|Pokemon Radical Red|SeCaVa|2026-12-01
-gba|Pokemon Unbound|SeCaVa|2026-12-01
-gba|Pokémon Odyssey|SeCaVa|2026-12-01
 pc|Baldi's Basics Plus|MangosoGB|2026-12-01
 pc|Girls' Frontline 2: Exilium (cliente chino)|jhon1466|2026-12-01
 pc|Kingdom of Marionettes 2.0|Jose76Tron|2026-12-01
@@ -62,7 +59,6 @@ pc|The Jackbox Party Pack 8|Jackbox en español|2026-12-01
 switch|The Jackbox Party Pack 11|Jackbox en español|2026-12-01
 switch|The Jackbox Party Pack 3|Jackbox en español|2026-12-01
 switch|The Jackbox Party Pack 8|Jackbox en español|2026-12-01
-nds|Knights in the Nightmare|Alesssro|2026-12-01
 psvita|Ray Gigant|Joseas|2026-12-01
 gba|Pokemon Lazarus|SeCaVa|2026-12-01
 snes|Rokudenashi Blues: Taiketsu! Tokyo Shitennou|Maeda Taison|2026-12-01
@@ -78,3 +74,11 @@ ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexe
 ps2|Fullmetal Alchemist 2: Curse of the Crimson Elixir|alexen64bits|2026-12-02
 gba|Fire Emblem: hack de parejas del mismo género|alexen64bits|2026-12-02
 ps2|Fullmetal Alchemist and the Broken Angel|alexen64bits|2026-12-02
+3ds|Lost Heroes 2: Premium Edition|Gyasuke & Wakabayashy Workshop|2026-12-03
+gba|Castlevania: Harmony of Dissonance|alexarroyoduque|2026-12-03
+gba|Pokemon Radical Red|SeCaVa|2026-12-03
+gba|Pokemon Unbound|SeCaVa|2026-12-03
+gba|Pokémon Odyssey|SeCaVa|2026-12-03
+nds|Knights in the Nightmare|Alesssro|2026-12-03
+pc|Rayman Origins|AlexLimitedGames y El Gronux (Chao Dubs, PlumWing Studios)|2026-12-03
+ps2|Namco x Capcom|Alesssro|2026-12-03
