@@ -35,9 +35,7 @@ psp|Persona 2: Eternal Punishment|alexen64bits|2026-11-25
 psp|Shin Megami Tensei: Persona|Jayssie|2026-11-27
 megadrive|Mazin Saga: Mutant Fighter|FuchikomaRed|2026-11-27
 nds|Dramatic Dungeon: Sakura Taisen – Kimi Aru ga Tame|alexen64bits|2026-11-28
-gba|Fire Emblem: hack de parejas del mismo género|alexen64bits|2026-11-28
 ps2|Tales of Rebirth|JinK|2026-11-28
-ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-11-29
 psx|Athena: Awakening from the Ordinary Life|Biblioteca de traducciones|2026-11-29
 psx|Tenkuu no Escaflowne|Biblioteca de traducciones|2026-12-01
 pc|Kingdoms of the Dump|shadowman1|2026-12-01
@@ -74,3 +72,9 @@ pc|Baldur's Gate 3|ondaplana|2026-12-01
 pc|Diamon Jones: El Ojo del Dragón|muermo|2026-12-01
 pc|The Adventures of Fatman: Toxic Revenge (SE)|cireja|2026-12-01
 windows|Polda 2|pakolmo y muermo|2026-12-01
+psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-02
+ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-02
+3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-02
+ps2|Fullmetal Alchemist 2: Curse of the Crimson Elixir|alexen64bits|2026-12-02
+gba|Fire Emblem: hack de parejas del mismo género|alexen64bits|2026-12-02
+ps2|Fullmetal Alchemist and the Broken Angel|alexen64bits|2026-12-02
