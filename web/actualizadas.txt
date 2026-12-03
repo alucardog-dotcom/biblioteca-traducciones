@@ -47,7 +47,6 @@ pc|Girls' Frontline 2: Exilium (cliente chino)|jhon1466|2026-12-01
 pc|Kingdom of Marionettes 2.0|Jose76Tron|2026-12-01
 pc|Limbus Company|Dreams Office (Limbus Company Spanish Translation Team)|2026-12-01
 pc|Marathon 2: Durandal (español latino)|exequielpagliari (Marathon Latino)|2026-12-01
-pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-01
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-01
 pc|The Elder Scrolls IV: Oblivion Remastered|ondaplana|2026-12-01
 pc|Yakuza 6: The Song of Life|NMUI00|2026-12-01
@@ -82,3 +81,4 @@ gba|Pokémon Odyssey|SeCaVa|2026-12-03
 nds|Knights in the Nightmare|Alesssro|2026-12-03
 pc|Rayman Origins|AlexLimitedGames y El Gronux (Chao Dubs, PlumWing Studios)|2026-12-03
 ps2|Namco x Capcom|Alesssro|2026-12-03
+pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-03
