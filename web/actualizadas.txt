@@ -85,3 +85,4 @@ gba|Pokémon SoulGold|SeCaVa|2026-12-04
 ps2|Dragon Quest V: La prometida celestial|alexen64bits|2026-12-04
 ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-04
 scummvm|Phantasmagoria|Pakolmo, Asperet, walas74, Marta García, Mike Melanson, Microweb y Cireja|2026-12-04
+scummvm|Phantasmagoria: A Puzzle of Flesh|Pakolmo, Kelmer, Asperet, walas74, Marta García, Tamara Morales y Cireja|2026-12-05
