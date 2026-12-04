@@ -308,6 +308,9 @@ html:not(.adultos):not(.mayor18) body.a18 .aviso18 { display: grid; }
 .novedades-p .ver-nov { margin-top: 4px; }
 .novedades-p.solo-trad .tarjeta[data-dob], .novedades-p.solo-dob .tarjeta:not([data-dob]) { display: none; }
 .novedades-p.solo-trad .letra:not(:has(.tarjeta:not([data-dob]))), .novedades-p.solo-dob .letra:not(:has(.tarjeta[data-dob])) { display: none; }
+/* «Traducciones» y «Doblajes» enseñan solo lo nuevo; «Actualizaciones», solo lo puesto al día (data-act, 04-12-2026) */
+.novedades-p.solo-trad .tarjeta[data-act], .novedades-p.solo-dob .tarjeta[data-act], .novedades-p.solo-act .tarjeta:not([data-act]) { display: none; }
+.novedades-p.solo-trad .letra:not(:has(.tarjeta:not([data-dob]):not([data-act]))), .novedades-p.solo-dob .letra:not(:has(.tarjeta[data-dob]:not([data-act]))), .novedades-p.solo-act .letra:not(:has(.tarjeta[data-act])) { display: none; }
 @media (max-width: 480px) { .heroe .buscador .btn { flex: 1 1 100%; } }
 
 /* El mosaico de portadas de la portada (destacados() en tools/web.py) y la nota sobre las variantes del español */

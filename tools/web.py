@@ -1105,8 +1105,10 @@ def tarjetas_novedades(dias, raiz, sysn, k=None, con_fecha=True):
             else:
                 pie = f'<span class="m alta">Añadido el {fecha_corta(fecha)}</span>' if con_fecha else ''
             tarjeta = tarjeta_juego(g, raiz, sysn, True, fila=f, pie=pie)
-            # data-dob: el selector de /novedades/ separa los doblajes de las traducciones.
-            items.append(tarjeta.replace('<li class="tarjeta"', '<li class="tarjeta" data-dob="1"', 1) if doblaje(f) else tarjeta)
+            # data-dob y data-act: el selector de /novedades/ separa los doblajes de las traducciones, y las puestas al
+            # día de las que han entrado nuevas (04-12-2026).
+            marcas = (' data-dob="1"' if doblaje(f) else '') + (' data-act="1"' if f.get('act') else '')
+            items.append(tarjeta.replace('<li class="tarjeta"', '<li class="tarjeta"' + marcas, 1) if marcas else tarjeta)
             if k and len(items) == k:
                 return items
     return items
@@ -1663,11 +1665,23 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
     # a mano de la portada (web/portada_novedades.txt).
     fuera_nov = fuera_de_novedades_portada()
     dias = [(d, [f for f in fs if (f['sistema'], sin_acentos(f['juego']).lower()) not in fuera_nov]) for d, fs in dias]
+    # Desde el 04-12-2026 las puestas al día («Actualizado», web/actualizadas.txt) van en su propio bloque, «Últimas
+    # actualizaciones», justo debajo: «Últimas traducciones» y «Últimos doblajes» solo enseñan lo que ha entrado nuevo.
+    dias_act = [(d, fs) for d, fs in ((d, [f for f in fs if f.get('act')]) for d, fs in dias) if fs]
+    dias = [(d, fs) for d, fs in ((d, [f for f in fs if not f.get('act')]) for d, fs in dias) if fs]
     if dias:
         bloque_nov = f'''<section class="bloque novedades">
     <div class="cab"><h2>Últimas traducciones</h2><p class="suave"><a href="novedades/?solo=traducciones">Todas las novedades</a> · <a href="novedades.xml">Canal RSS</a></p></div>
     <p class="texto suave">Las últimas traducciones que han entrado en el catálogo. Cada tarjeta lleva a la ficha del juego y de ahí a la traducción.</p>
     <ul class="tarjetas">{''.join(tarjetas_novedades(solo_de(dias, False), raiz, sysn, 12))}</ul>
+  </section>'''
+        act_t = tarjetas_novedades(dias_act, raiz, sysn, 12)
+        if act_t:
+            bloque_nov += f'''
+  <section class="bloque novedades actualizaciones">
+    <div class="cab"><h2>Últimas actualizaciones</h2><p class="suave"><a href="novedades/?solo=actualizaciones">Todas las actualizaciones</a></p></div>
+    <p class="texto suave">Traducciones que ya estaban en el catálogo y sus autores han puesto al día con una versión nueva. Si ya tenías alguna, conviene bajarla otra vez.</p>
+    <ul class="tarjetas">{''.join(act_t)}</ul>
   </section>'''
     else:
         bloque_nov = f'''<section class="bloque novedades">
@@ -1856,8 +1870,9 @@ def pagina_novedades(dias, filas, sysn, base):
     <button type="button" class="chip" data-solo="" aria-pressed="true">Todo</button>
     <button type="button" class="chip" data-solo="traducciones" aria-pressed="false">Traducciones</button>
     <button type="button" class="chip" data-solo="doblajes" aria-pressed="false">Doblajes</button>
+    <button type="button" class="chip" data-solo="actualizaciones" aria-pressed="false">Actualizaciones</button>
   </div>
-  <script>(function(){var m=document.querySelector('main.novedades-p'),bs=m.querySelectorAll('.ver-nov button');function ver(s,h){if(s!=='traducciones'&&s!=='doblajes')s='';m.classList.toggle('solo-trad',s==='traducciones');m.classList.toggle('solo-dob',s==='doblajes');bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.solo===s?'true':'false')});if(h){var u=new URL(location.href);if(s)u.searchParams.set('solo',s);else u.searchParams.delete('solo');history.replaceState(null,'',u)}}bs.forEach(function(b){b.addEventListener('click',function(){ver(b.dataset.solo,true)})});ver(new URLSearchParams(location.search).get('solo')||'',false)})();</script>'''
+  <script>(function(){var m=document.querySelector('main.novedades-p'),bs=m.querySelectorAll('.ver-nov button');function ver(s,h){if(s!=='traducciones'&&s!=='doblajes'&&s!=='actualizaciones')s='';m.classList.toggle('solo-trad',s==='traducciones');m.classList.toggle('solo-dob',s==='doblajes');m.classList.toggle('solo-act',s==='actualizaciones');bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.solo===s?'true':'false')});if(h){var u=new URL(location.href);if(s)u.searchParams.set('solo',s);else u.searchParams.delete('solo');history.replaceState(null,'',u)}}bs.forEach(function(b){b.addEventListener('click',function(){ver(b.dataset.solo,true)})});ver(new URLSearchParams(location.search).get('solo')||'',false)})();</script>'''
     else:
         bloques = f'<section class="bloque"><h2>Últimas traducciones</h2>{recientes(filas, raiz, sysn, 60, True)}</section>'
         intro = 'Las últimas traducciones publicadas, por su fecha.'
