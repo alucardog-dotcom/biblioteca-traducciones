@@ -612,10 +612,21 @@ def seccion_en_espanol(gr, raiz):
     titulo = gr['titulo']
     capturas = ''.join(f'<a href="{e(raiz)}capturas_es/{e(sub)}/{e(f)}" target="_blank" rel="noopener"><img loading="lazy" '
                        f'src="{e(raiz)}capturas_es/{e(sub)}/{e(f)}" alt="Captura de {e(titulo)} en español"></a>' for f in imgs)
+    # Si las capturas son del autor de la traducción y no nuestras, la carpeta lleva un autor.txt: su nombre y, en la
+    # segunda línea, la página de donde salen (04-12-2026, las de alexen64bits).
+    pie = 'Capturas del juego con la traducción puesta, sacadas en un emulador.'
+    ruta_autor = os.path.join(carpeta, 'autor.txt')
+    if os.path.isfile(ruta_autor):
+        with open(ruta_autor, encoding='utf-8') as f:
+            lineas = [x.strip() for x in f.read().splitlines() if x.strip()]
+        if lineas:
+            pie = f'Capturas de la traducción de {e(lineas[0])}, de '
+            pie += (f'<a href="{e(lineas[1])}" target="_blank" rel="noopener">su web</a>.'
+                    if len(lineas) > 1 and lineas[1].startswith('https://') else 'su web.')
     return f'''<section class="bloque en-espanol">
     <h2>Así se ve en español</h2>
     <div class="capturas">{capturas}</div>
-    <p class="suave">Capturas del juego con la traducción puesta, sacadas en un emulador.</p>
+    <p class="suave">{pie}</p>
   </section>'''
 
 
