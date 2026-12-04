@@ -20,7 +20,7 @@ const DE_EXPLORAR = /^(grupo|sistema|sel):|^(grupos|doblajes|encamino|perdidas)$
 // Las secciones con rejilla de juegos (donde se busca y se filtra).
 const esRejilla = v => ['mios', 'todas', 'hechas', 'doblajes', 'encamino', 'perdidas'].includes(v) || /^(lista|grupo|sistema|sel):/.test(v);
 
-let filas = [], grupos = [], porClave = new Map(), porJuego = new Map(), centro = {sistemas: {}, filas: {}}, traducidos = {}, tes = new Map();
+let filas = [], grupos = [], porClave = new Map(), porJuego = new Map(), centro = {sistemas: {}, filas: {}}, traducidos = {}, aplicadas = {}, tes = new Map();
 let juegos = [], pares = [], paresPorFila = new Map();
 let vista = 'inicio', limit = 60, lista = [];
 let filtro = {sys: '', directa: false, completa: false, sinia: false, steam: false, latino: false, catalan: false, doblaje: false, logros: false, voces: ''};
@@ -98,6 +98,7 @@ function simil(a, b) {
 function cargarDatos(d) {
   centro = d.centro || {sistemas: {}, filas: {}};
   traducidos = d.traducidos || {};
+  aplicadas = d.aplicadas || {};
   filas = d.filas.map((a, i) => {
     const key = a[F.sistema] + '|' + a[F.juego] + '|' + a[F.grupo];
     const x = centro.filas[key] || {};
@@ -296,6 +297,20 @@ const esItch = r => /itch\.io/i.test([r.a[F.url], r.a[F.fuente], r.x.pj || ''].j
 // Un traducido con la extensión de su sistema (.gg) sale con ese sistema aunque el original (.bin) no lo diga.
 const salidaDe = (r, g) => traducidos[r.key] || (g && (tes.get(g.s + '|' + g.n + ' [T-Es]') || tes.get(r.s + '|' + g.n + ' [T-Es]'))) || '';
 const hecha = (r, g) => !!salidaDe(r, g);
+// ¿Ha llegado al catálogo una versión nueva de una traducción que aplicó el programa? (04-12-2026) Lo aplicado
+// desde entonces lleva apuntada su versión (aplicadas, de traducidos.tsv): cuenta si la de la ficha es otra. Lo
+// de antes no la tiene: cuenta si la fecha de la ficha es posterior al día en que se aplicó. Devuelve la versión
+// aplicada ('' si no se sabe) o null si no hay nada nuevo.
+const normVer = v => String(v || '').trim().replace(/^v(er(si[oó]n)?)?\.?\s*/i, '').toLowerCase();
+function versionAnterior(r) {
+  const ap = aplicadas[r.key];
+  if (!ap || !traducidos[r.key]) return null;
+  const [cuando, v] = ap, ahora = r.a[F.version], fecha = r.a[F.fecha];
+  if (v !== null && v !== undefined && normVer(v)) return normVer(ahora) && normVer(ahora) !== normVer(v) ? v : null;
+  const dia = cuando ? new Date(cuando * 1000).toISOString().slice(0, 10) : '';
+  return dia && /^\d{4}-\d{2}-\d{2}/.test(fecha) && fecha.slice(0, 10) > dia ? (v || '') : null;
+}
+const conVersionNueva = () => Object.keys(traducidos).map(k => porClave.get(k)).filter(r => r && r.gr && versionAnterior(r) !== null);
 const mejorPar = r => (paresPorFila.get(r.key) || [])[0] || null;
 const ORDEN = {exacto: 0, posible: 1, otra: 2};
 
@@ -582,6 +597,7 @@ function badges(r, p) {
   const b = [];
   if (p) b.push(p.tipo === 'exacto' ? '<span class="badge ok">Tu versión vale</span>'
     : p.tipo === 'posible' ? '<span class="badge warn">Sin comprobar</span>' : '<span class="badge bad">Pide otra versión</span>');
+  if (versionAnterior(r) !== null) b.push('<span class="badge acc" title="Su autor ha sacado una versión nueva desde que la aplicaste">Versión nueva</span>');
   if (A_MANO.has(r.s)) b.push('<span class="badge">Instalación manual</span>');
   else if (directa(r)) b.push('<span class="badge acc">Un clic</span>');
   if (esIA(r)) b.push('<span class="badge warn">IA</span>');
@@ -603,6 +619,7 @@ function etiquetas(r) {
 
 function boton(r, p) {
   const g = p && p.g;
+  if (hecha(r, g) && traducidos[r.key] && versionAnterior(r) !== null) return `<button class="btn primary" data-act="ficha">Ver la versión nueva</button>`;
   if (hecha(r, g)) return `<button class="btn primary" data-act="jugar">Jugar</button>`;
   if (!p || p.tipo === 'otra' || A_MANO.has(r.s)) return `<button class="btn" data-act="ficha">Ver ficha</button>`;
   return directa(r) ? `<button class="btn primary" data-act="traducir">Traducir</button>` : `<button class="btn" data-act="ficha">Conseguir parche</button>`;
@@ -706,6 +723,7 @@ function pintarInicio() {
     </section>
     ${fila('Listas para tus juegos', listas, 'mios')}
     ${fila('Tus favoritos', itemsDe('lista:fav'), 'lista:fav')}
+    ${fila('Con versión nueva', conVersionNueva().map(r => ({gr: r.gr, r, p: mejorPar(r)})), '')}
     ${fila('Ya traducidos', hechas, 'hechas')}
     ${fila('Novedades del catálogo', nuevas, 'todas')}
     ${!juegos.length && !escaneando ? `<p class="empty">No hay juegos tuyos todavía. Pon tus ROMs en <code>${esc((ajustes.carpetas || [])[0] || 'C:\\Juegos')}</code> (mejor en una subcarpeta por sistema, como <code>snes</code> o <code>psx</code>) y pulsa <b>Buscar mis juegos</b>.</p>` : ''}`;
@@ -1108,8 +1126,12 @@ function abrirFicha(r, p) {
   const puede = elegido && elegido.tipo !== 'otra' && !A_MANO.has(r.s);
   const salida = salidaDe(r, elegido && elegido.g);
   html += '<div class="f-actions">';
-  if (salida) html += '<button class="btn primary" data-act="jugar">Jugar</button><button class="btn" data-act="carpeta">Ver en la carpeta</button>';
-  if (puede && d0) html += `<button class="btn${salida ? '' : ' primary'}" data-act="traducir">${salida ? 'Volver a traducir' : 'Traducir'}</button>`;
+  const anterior = salida && traducidos[r.key] ? versionAnterior(r) : null;
+  if (salida) html += `<button class="btn${anterior !== null && puede && d0 ? '' : ' primary'}" data-act="jugar">Jugar</button><button class="btn" data-act="carpeta">Ver en la carpeta</button>`;
+  if (anterior !== null) {
+    html = html.replace('<div class="f-actions">', `<p class="f-note">Hay una versión nueva de esta traducción${a[F.version] ? `: la ${esc(versionDe(r))}` : ''}${anterior ? ` (tú aplicaste la ${esc('v' + anterior.replace(/^v\s*/i, ''))})` : ''}. ${puede && d0 ? 'Pulsa <b>Aplicar la versión nueva</b>: se crea otro juego traducido y el que ya tienes no se toca.' : 'Bájala de su página y aplícala a tu juego original.'}</p><div class="f-actions">`);
+  }
+  if (puede && d0) html += `<button class="btn${salida && anterior === null ? '' : ' primary'}" data-act="traducir">${anterior !== null ? 'Aplicar la versión nueva' : salida ? 'Volver a traducir' : 'Traducir'}</button>`;
   if (puede) html += `<button class="btn" data-act="esperar">${a[F.url] ? 'Abrir página' : 'Buscar en Google'} y esperar la descarga</button>`;
   if (webSegura(a[F.url])) html += `<a class="btn" href="${esc(a[F.url])}" target="_blank" rel="noopener">${r.m.perdida ? 'Abrir página archivada' : 'Abrir página'}</a>`;
   // Sin página, el botón de esperar ya busca en Google.
@@ -1373,6 +1395,7 @@ async function sondear() {
       if (antes.get(t.id) !== t.estado) cambio = true;
       if (t.estado === 'hecho' && antes.get(t.id) && antes.get(t.id) !== 'hecho') {
         traducidos[t.clave] = t.final;
+        { const rr = porClave.get(t.clave); aplicadas[t.clave] = [Math.floor(Date.now() / 1000), rr ? rr.a[F.version] : '']; }
         hechoNuevo = true;
         const r = porClave.get(t.clave);
         aviso((r ? r.a[F.juego] : 'El juego') + ' ya está en español.', 'ok');
@@ -1435,8 +1458,21 @@ async function recargarCatalogo() {
   return `Catálogo actualizado${mas > 0 ? `: ${mas} ${mas === 1 ? 'traducción nueva' : 'traducciones nuevas'}` : ''}.`;
 }
 T.event.listen('catalogo', async () => {
-  try { aviso(await recargarCatalogo(), 'ok'); } catch (e) { aviso(e.message, 'bad'); }
+  try { aviso(await recargarCatalogo(), 'ok'); avisarVersionesNuevas(); } catch (e) { aviso(e.message, 'bad'); }
 });
+
+// Traducciones ya aplicadas con versión nueva en el catálogo: un aviso al arrancar o al llegar un catálogo nuevo,
+// solo si la lista ha cambiado desde el último aviso (que no salga cada vez que se abre el programa).
+function avisarVersionesNuevas() {
+  const rs = conVersionNueva();
+  const firma = rs.map(r => r.key + '=' + r.a[F.version] + r.a[F.fecha]).sort().join('\n');
+  let antes = '';
+  try { antes = localStorage.getItem('aviso-versiones') || ''; localStorage.setItem('aviso-versiones', firma); } catch (e) { }
+  if (!rs.length || firma === antes) return;
+  const nombres = rs.slice(0, 3).map(r => r.gr.titulo).join(', ') + (rs.length > 3 ? ` y ${rs.length - 3} más` : '');
+  aviso(rs.length === 1 ? `Hay una versión nueva de la traducción de ${nombres}. Está en Inicio, en «Con versión nueva».`
+    : `Hay versiones nuevas de ${rs.length} traducciones que ya aplicaste: ${nombres}. Están en Inicio, en «Con versión nueva».`, 'ok');
+}
 
 // Hay una versión más nueva en GitHub: sale un botón abajo a la izquierda para ir a descargarla.
 function versionNueva(v) {
@@ -1457,7 +1493,7 @@ async function buscarActualizaciones() {
   let texto, tipo = 'ok';
   try {
     const r = await api('buscar_actualizaciones');
-    if (r.catalogo === 'nuevo') texto = await recargarCatalogo();
+    if (r.catalogo === 'nuevo') { texto = await recargarCatalogo(); avisarVersionesNuevas(); }
     else if (r.catalogo && r.catalogo.error) { texto = `No se ha podido comprobar el catálogo: ${r.catalogo.error}`; tipo = 'bad'; }
     else texto = 'El catálogo está al día.';
     if (versionNueva(r.version)) texto += ` Hay una versión nueva del programa, la ${r.version.version}: descárgala con el botón de abajo a la izquierda.`;
@@ -1481,6 +1517,7 @@ async function buscarActualizaciones() {
     aviso(e.message, 'bad');
   }
   if (ajustes.nuevo) bienvenida();
+  else avisarVersionesNuevas();
   sondear();
   recordarZoom();
   // ¿Hay una versión más nueva en GitHub? Sale un botón abajo a la izquierda para ir a descargarla.

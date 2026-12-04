@@ -92,7 +92,12 @@ impl Datos {
     }
 
     pub fn json(&self, r: &Rutas) -> String {
-        format!(r#"{},"traducidos":{}}}"#, self.base, serde_json::to_string(&traducidos(r)).unwrap_or_default())
+        format!(
+            r#"{},"traducidos":{},"aplicadas":{}}}"#,
+            self.base,
+            serde_json::to_string(&traducidos(r)).unwrap_or_default(),
+            serde_json::to_string(&aplicadas(r)).unwrap_or_default()
+        )
     }
 
     /// Lo que guarda centro_datos.json de una ficha: portada (p, ps, pt) y descargas (d).
@@ -111,6 +116,24 @@ fn traducidos(r: &Rutas) -> BTreeMap<String, String> {
                 if Path::new(p).is_file() {
                     out.insert(c.to_string(), p.to_string());
                 }
+            }
+        }
+    }
+    out
+}
+
+/// Cuándo se aplicó cada traducción que sigue en su sitio y con qué versión de la ficha: clave ->
+/// [segundos desde 1970, versión]. La versión es null en lo traducido antes del 04-12-2026, que no la
+/// apuntaba; la ventana compara entonces la fecha de la ficha con el día en que se aplicó. Si una ficha se
+/// aplicó varias veces, cuenta la última.
+fn aplicadas(r: &Rutas) -> BTreeMap<String, Value> {
+    let mut out = BTreeMap::new();
+    if let Ok(t) = leer_texto(&r.traducidos) {
+        for l in t.lines() {
+            let f: Vec<&str> = l.split('\t').collect();
+            if f.len() >= 2 && Path::new(f[1]).is_file() {
+                let cuando: u64 = f.get(2).and_then(|s| s.trim().parse().ok()).unwrap_or(0);
+                out.insert(f[0].to_string(), serde_json::json!([cuando, f.get(3).map(|v| v.trim())]));
             }
         }
     }
@@ -156,6 +179,23 @@ pub fn marcador_enlace(p: &Path, len: u64) -> bool {
 #[cfg(test)]
 mod pruebas {
     use super::*;
+
+    #[test]
+    fn apunta_version_y_fecha_de_lo_aplicado() {
+        let d = crate::motor::pruebas::carpeta("datos-aplicadas");
+        let (a, b) = (d.join("A [T-Es].gba"), d.join("B [T-Es].gba"));
+        fs::write(&a, b"a").unwrap();
+        fs::write(&b, b"b").unwrap();
+        let r = Rutas::de(&d, &d);
+        fs::write(&r.traducidos, format!("gba|A|G\t{}\t100\ngba|B|G\t{}\t200\t1.2\ngba|C|G\tno-existe\t300\t1.0\ngba|A|G\t{}\t400\t2.0\n",
+            a.display(), b.display(), a.display())).unwrap();
+        let ap = aplicadas(&r);
+        assert_eq!(ap["gba|A|G"], serde_json::json!([400, "2.0"]));
+        assert_eq!(ap["gba|B|G"], serde_json::json!([200, "1.2"]));
+        assert!(!ap.contains_key("gba|C|G"));
+        fs::write(&r.traducidos, format!("gba|A|G\t{}\t100\n", a.display())).unwrap();
+        assert_eq!(aplicadas(&r)["gba|A|G"], serde_json::json!([100, null]));
+    }
 
     #[test]
     fn cambia_solo_la_ruta_vieja() {

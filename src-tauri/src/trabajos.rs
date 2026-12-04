@@ -256,7 +256,9 @@ pub fn ejecutar(r: &Rutas, a: &Ajustes, cola: &Cola, t: Tarea) -> &'static str {
                 Ok(Ok(fin)) => {
                     let fin = fin.display().to_string();
                     if let Ok(mut f) = fs::OpenOptions::new().create(true).append(true).open(&r.traducidos) {
-                        let _ = writeln!(f, "{clave}\t{fin}\t{}", ahora());
+                        // Con la versión de la ficha, para avisar cuando el catálogo traiga otra (04-12-2026).
+                        let version = spec["version"].as_str().unwrap_or("").replace(['\t', '\n', '\r'], " ");
+                        let _ = writeln!(f, "{clave}\t{fin}\t{}\t{version}", ahora());
                     }
                     t.estado("hecho", "Traducido.", &fin);
                 }
