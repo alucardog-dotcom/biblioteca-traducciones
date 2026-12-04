@@ -299,6 +299,22 @@ def actualizadas():
     return out
 
 
+def misma_ficha():
+    """Fichas a las que se les han corregido los créditos (cambia el grupo, y con él la clave) sin que sus autores hayan
+    sacado una versión nueva (web/misma_ficha.txt): cada línea es sistema|juego|grupo nuevo, con juego y grupo tal como
+    están en el catálogo. Siguen siendo la misma ficha, así que no salen en las novedades ni como nuevas ni como
+    «Actualizado» (05-12-2026, Phantasmagoria 1 y 2 de pakolmo). Devuelve el conjunto de claves."""
+    ruta = os.path.join(WEB, 'misma_ficha.txt')
+    if not os.path.isfile(ruta):
+        return set()
+    out = set()
+    for l in open(ruta, encoding='utf-8'):
+        partes = [p.strip() for p in l.strip().split('|')]
+        if len(partes) == 3 and not partes[0].startswith('#'):
+            out.add(clave_fila({'sistema': partes[0], 'juego': partes[1], 'grupo': partes[2]}))
+    return out
+
+
 def encontradas():
     """Traducciones perdidas o que nadie tenía a mano y han vuelto a aparecer (web/encontradas.txt): cada línea es
     sistema|juego|grupo|AAAA-MM-DD|de dónde salió, con juego y grupo tal como están en el catálogo. Salen arriba en
@@ -1025,7 +1041,7 @@ def fechas_alta():
         if len(commits) < 2:
             return {}
         altas, conocidas, previas = {}, set(), set()
-        puestas = actualizadas()
+        puestas = set(actualizadas()) | misma_ficha()
         for i, (sha, fecha) in enumerate(reversed(commits)):  # del más antiguo al más nuevo
             claves = {clave_fila(f) for f in csv.DictReader(io.StringIO(git('show', f'{sha}:{ruta}').decode('utf-8-sig')))}
             base = i == 0 or fecha < NOVEDADES_DESDE
@@ -1040,9 +1056,9 @@ def fechas_alta():
                     autores = set(gru.split())
                     antes = next((k for k in idas if k.startswith(f'{sis}|{jue}|') and set(k.split('|', 2)[2].split()) <= autores), None)
                     if antes is None and c in puestas:
-                        # Una ficha puesta al día (web/actualizadas.txt) a la que se le corrigen los créditos, también
-                        # quitando a alguien, sigue siendo la misma: sale como «Actualizado», no como nueva (04-12-2026,
-                        # Phantasmagoria de pakolmo).
+                        # Una ficha a la que se le corrigen los créditos, también quitando a alguien, sigue siendo la
+                        # misma: si tiene versión nueva (web/actualizadas.txt) sale como «Actualizado», y si no
+                        # (web/misma_ficha.txt), no sale en las novedades (04/05-12-2026, Phantasmagoria de pakolmo).
                         antes = next((k for k in idas if k.startswith(f'{sis}|{jue}|')), None)
                     if antes is None:
                         altas[c] = fecha
@@ -2827,6 +2843,8 @@ def main():
             f['alta'], f['act'] = act[clave_fila(f)], True
     for c in sorted(set(act) - {clave_fila(f) for f in filas}):
         print(f'AVISO: {c} (web/actualizadas.txt) no es de ninguna traducción del catálogo')
+    for c in sorted(misma_ficha() - {clave_fila(f) for f in filas}):
+        print(f'AVISO: {c} (web/misma_ficha.txt) no es de ninguna traducción del catálogo')
     dias, dias_publicas = novedades(filas), novedades(filas, sin_adultos=True)
 
     if os.path.isdir(salida):

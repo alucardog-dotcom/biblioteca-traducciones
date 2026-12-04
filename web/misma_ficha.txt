@@ -1,0 +1,5 @@
+# Fichas con los créditos corregidos (cambia el grupo) sin versión nueva: siguen siendo la misma ficha y no salen
+# en las novedades ni como nuevas ni como «Actualizado». Cada línea: sistema|juego|grupo nuevo, tal como está en el
+# catálogo. Si además hay versión nueva, va en actualizadas.txt.
+scummvm|Phantasmagoria|Pakolmo, Asperet, walas74, Marta García, Mike Melanson, Microweb y Cireja
+scummvm|Phantasmagoria: A Puzzle of Flesh|Pakolmo, Kelmer, Asperet, walas74, Marta García, Tamara Morales y Cireja
