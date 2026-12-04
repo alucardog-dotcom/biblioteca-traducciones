@@ -68,7 +68,6 @@ pc|Diamon Jones: El Ojo del Dragón|muermo|2026-12-01
 pc|The Adventures of Fatman: Toxic Revenge (SE)|cireja|2026-12-01
 windows|Polda 2|pakolmo y muermo|2026-12-01
 psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-02
-ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-02
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-02
 ps2|Fullmetal Alchemist 2: Curse of the Crimson Elixir|alexen64bits|2026-12-02
 gba|Fire Emblem: hack de parejas del mismo género|alexen64bits|2026-12-02
@@ -83,3 +82,5 @@ ps2|Namco x Capcom|Alesssro|2026-12-03
 pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-03
 gba|Pokemon Unbound|SeCaVa|2026-12-04
 gba|Pokémon SoulGold|SeCaVa|2026-12-04
+ps2|Dragon Quest V: La prometida celestial|alexen64bits|2026-12-04
+ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-04
