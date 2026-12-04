@@ -1025,6 +1025,7 @@ def fechas_alta():
         if len(commits) < 2:
             return {}
         altas, conocidas, previas = {}, set(), set()
+        puestas = actualizadas()
         for i, (sha, fecha) in enumerate(reversed(commits)):  # del más antiguo al más nuevo
             claves = {clave_fila(f) for f in csv.DictReader(io.StringIO(git('show', f'{sha}:{ruta}').decode('utf-8-sig')))}
             base = i == 0 or fecha < NOVEDADES_DESDE
@@ -1038,6 +1039,11 @@ def fechas_alta():
                     sis, jue, gru = c.split('|', 2)
                     autores = set(gru.split())
                     antes = next((k for k in idas if k.startswith(f'{sis}|{jue}|') and set(k.split('|', 2)[2].split()) <= autores), None)
+                    if antes is None and c in puestas:
+                        # Una ficha puesta al día (web/actualizadas.txt) a la que se le corrigen los créditos, también
+                        # quitando a alguien, sigue siendo la misma: sale como «Actualizado», no como nueva (04-12-2026,
+                        # Phantasmagoria de pakolmo).
+                        antes = next((k for k in idas if k.startswith(f'{sis}|{jue}|')), None)
                     if antes is None:
                         altas[c] = fecha
                     elif antes in altas:
