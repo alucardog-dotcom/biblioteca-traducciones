@@ -29,7 +29,6 @@ ps2|Rurouni Kenshin: Enjou! Kyoto Rinne|alexen64bits|2026-11-19
 3ds|Phoenix Wright: Ace Attorney Trilogy|alexen64bits|2026-11-21
 psx|Devilman|alexen64bits|2026-11-21
 psvita|Time Travelers|alexen64bits|2026-11-25
-psp|Persona 2: Eternal Punishment|alexen64bits|2026-11-25
 3ds|Shin Megami Tensei: Strange Journey Redux|alexen64bits|2026-11-27
 3ds|MonHun Nikki: Poka Poka Airou Mura DX|ramiro634|2026-11-27
 psp|Shin Megami Tensei: Persona|Jayssie|2026-11-27
@@ -66,7 +65,6 @@ pc|Baldur's Gate 3|ondaplana|2026-12-01
 pc|Diamon Jones: El Ojo del Dragón|muermo|2026-12-01
 pc|The Adventures of Fatman: Toxic Revenge (SE)|cireja|2026-12-01
 windows|Polda 2|pakolmo y muermo|2026-12-01
-psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-02
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-02
 ps2|Fullmetal Alchemist 2: Curse of the Crimson Elixir|alexen64bits|2026-12-02
 gba|Fire Emblem: hack de parejas del mismo género|alexen64bits|2026-12-02
@@ -79,11 +77,15 @@ pc|Rayman Origins|AlexLimitedGames y El Gronux (Chao Dubs, PlumWing Studios)|202
 ps2|Namco x Capcom|Alesssro|2026-12-03
 pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-03
 gba|Pokémon SoulGold|SeCaVa|2026-12-04
-ps2|Dragon Quest V: La prometida celestial|alexen64bits|2026-12-04
-ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-04
 gba|Pokemon Radical Red|SeCaVa|2026-12-05
 gba|Pokemon Unbound|SeCaVa|2026-12-05
 gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-05
 switch|Cave Story+|edwarly999plus (fuente de ChrisXolt)|2026-12-05
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-06
 saturn|Legend of Oasis|Jackic|2026-12-06
+ps2|Dragon Quest V: La prometida celestial|alexen64bits|2026-12-06
+psp|Star Ocean: First Departure|alexen64bits|2026-12-06
+psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-06
+psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-06
+ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-06
+psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-06
