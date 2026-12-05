@@ -85,3 +85,4 @@ ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexe
 gba|Pokemon Radical Red|SeCaVa|2026-12-05
 gba|Pokemon Unbound|SeCaVa|2026-12-05
 gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-05
+switch|Cave Story+|edwarly999plus (fuente de ChrisXolt)|2026-12-05
