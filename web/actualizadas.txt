@@ -74,13 +74,14 @@ gba|Fire Emblem: hack de parejas del mismo género|alexen64bits|2026-12-02
 ps2|Fullmetal Alchemist and the Broken Angel|alexen64bits|2026-12-02
 3ds|Lost Heroes 2: Premium Edition|Gyasuke & Wakabayashy Workshop|2026-12-03
 gba|Castlevania: Harmony of Dissonance|alexarroyoduque|2026-12-03
-gba|Pokemon Radical Red|SeCaVa|2026-12-03
 gba|Pokémon Odyssey|SeCaVa|2026-12-03
 nds|Knights in the Nightmare|Alesssro|2026-12-03
 pc|Rayman Origins|AlexLimitedGames y El Gronux (Chao Dubs, PlumWing Studios)|2026-12-03
 ps2|Namco x Capcom|Alesssro|2026-12-03
 pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-03
-gba|Pokemon Unbound|SeCaVa|2026-12-04
 gba|Pokémon SoulGold|SeCaVa|2026-12-04
 ps2|Dragon Quest V: La prometida celestial|alexen64bits|2026-12-04
 ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-04
+gba|Pokemon Radical Red|SeCaVa|2026-12-05
+gba|Pokemon Unbound|SeCaVa|2026-12-05
+gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-05
