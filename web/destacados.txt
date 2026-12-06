@@ -1,17 +1,16 @@
 # Juegos que van siempre en el mosaico de la portada de la web (si tienen portada), uno por línea: sistema|título tal como está en el catálogo.
 # El resto del mosaico lo eligen las novedades con tirón y los juegos de más tirón del catálogo (web/popularidad.tsv).
 # Con «-» delante del sistema, el juego no sale en el mosaico. Con «|hasta AAAA-MM-DD» al final, la línea vale hasta ese día incluido.
-# 27-11-2026: el usuario pidió rehacer el mosaico con una mezcla de novedades, con Wild Arms 5 y juegos interesantes: los nueve son de la última semana.
-ps2|Wild Arms 5
-ps2|Namco x Capcom
-psx|Vandal Hearts
-nds|Knights in the Nightmare
-3ds|Shin Megami Tensei: Strange Journey Redux
-psp|Persona 2: Eternal Punishment
-xbox360|Tales of Vesperia
-# 28-11-2026: el usuario pidió poner Tenkuu no Escaflowne (traducción propia) en lugar de Castlevania: Dracula X.
-psx|Tenkuu no Escaflowne
-psvita|Corpse Party: Blood Drive
+# 06-12-2026: el usuario pidió renovar el mosaico: nueve novedades desde el 27-11, de sistemas distintos.
+pc|The Silver Case
+pc|White Day: A Labyrinth Named School
+ps3|Ryu ga Gotoku Kenzan!
+psvita|Sword Art Online: Hollow Fragment
+ngpc|Cotton: Fantastic Night Dreams
+psx|Linda³ Again
+3ds|Lost Heroes 2: Premium Edition
+xbox|Marvel vs. Capcom 2: New Age of Heroes
+switch|Cave Story+
 # Desde el 12-11-2026: Super Mario 64 fuera.
 -n64|Super Mario 64
 # 16-11-2026: el usuario pidió rehacer el mosaico con juegos completamente distintos de los que había. Los que estaban
@@ -47,3 +46,13 @@ psvita|Corpse Party: Blood Drive
 -saturn|Radiant Silvergun|hasta 2026-12-04
 -nes|Sweet Home|hasta 2026-12-04
 -psp|Persona 2: Innocent Sin|hasta 2026-12-04
+# 06-12-2026: los nueve de la tanda del 27-11 no vuelven a salir solos durante una semana.
+-ps2|Wild Arms 5|hasta 2026-12-13
+-ps2|Namco x Capcom|hasta 2026-12-13
+-psx|Vandal Hearts|hasta 2026-12-13
+-nds|Knights in the Nightmare|hasta 2026-12-13
+-3ds|Shin Megami Tensei: Strange Journey Redux|hasta 2026-12-13
+-psp|Persona 2: Eternal Punishment|hasta 2026-12-13
+-xbox360|Tales of Vesperia|hasta 2026-12-13
+-psx|Tenkuu no Escaflowne|hasta 2026-12-13
+-psvita|Corpse Party: Blood Drive|hasta 2026-12-13
