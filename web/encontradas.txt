@@ -52,6 +52,7 @@ nes|Dragon Warrior|PaladinKnights|2026-11-21|en TodoTradus México (todotradus.c
 nes|Ice Climber|PaladinKnights|2026-11-21|en TodoTradus México (todotradus.com.mx), copia de TodoTradus que conserva sus ficheros
 nes|Kirby's Adventure|PaladinKnights|2026-11-21|en TodoTradus México (todotradus.com.mx), copia de TodoTradus que conserva sus ficheros
 nes|Metroid|PaladinKnights|2026-11-21|en TodoTradus México (todotradus.com.mx), copia de TodoTradus que conserva sus ficheros
+psx|Digimon Digital Card Battle|Alemito|2026-11-22|dentro del juego ya traducido, que es como la reparte su autor: sacamos de él el parche para que cualquiera pueda ponerla en su copia
 ps2|Kingdom Hearts Re:Chain of Memories|Skybladecloud (con Joseas, Lureas, Axxel, Eliseo)|2026-11-23|en el blog de JaviMetal (javimetalrpg.blogspot.com), que guarda una copia del parche. Nos avisó Leonardo, un lector
 dreamcast|Fatal Fury|BnD Translations / Makinator|2026-11-24|en un recopilatorio de parches de Dreamcast enlazado en el hilo «Lista de juegos de Dreamcast en español» de El Otro Lado. Nos avisó Leonardo, un lector
 dreamcast|Mr. Driller|BnD Translations / Locobos|2026-11-24|en un recopilatorio de parches de Dreamcast enlazado en el hilo «Lista de juegos de Dreamcast en español» de El Otro Lado. Nos avisó Leonardo, un lector
