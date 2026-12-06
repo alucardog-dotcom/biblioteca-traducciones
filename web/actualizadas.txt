@@ -76,12 +76,9 @@ nds|Knights in the Nightmare|Alesssro|2026-12-03
 pc|Rayman Origins|AlexLimitedGames y El Gronux (Chao Dubs, PlumWing Studios)|2026-12-03
 ps2|Namco x Capcom|Alesssro|2026-12-03
 pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-03
-gba|Pokémon SoulGold|SeCaVa|2026-12-04
 gba|Pokemon Radical Red|SeCaVa|2026-12-05
-gba|Pokemon Unbound|SeCaVa|2026-12-05
 gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-05
 switch|Cave Story+|edwarly999plus (fuente de ChrisXolt)|2026-12-05
-pc|Star Citizen (ES Plus)|LetalDark|2026-12-06
 saturn|Legend of Oasis|Jackic|2026-12-06
 ps2|Dragon Quest V: La prometida celestial|alexen64bits|2026-12-06
 psp|Star Ocean: First Departure|alexen64bits|2026-12-06
@@ -91,3 +88,7 @@ ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexe
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-06
 nds|Izuna: The Legend of the Ninja|AlphaLonk|2026-12-06
 pc|Hyperdimension Neptunia Re;Birth3 V Generation|Lemulte|2026-12-06
+gba|Pokemon Unbound|SeCaVa|2026-12-07
+gba|Pokémon SoulGold|SeCaVa|2026-12-07
+pc|ROBOTICS;NOTES ELITE|Onitaku|2026-12-07
+pc|Star Citizen (ES Plus)|LetalDark|2026-12-07
