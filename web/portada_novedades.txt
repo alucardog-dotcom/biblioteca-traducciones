@@ -9,3 +9,9 @@
 +pc|Grand Theft Auto V|hasta 2026-12-05
 # 16-11-2026: Athena, la traducción propia, ocupa en la portada el sitio de Dissidia 012, por decisión del usuario.
 -psp|Dissidia 012 [duodecim] Final Fantasy|hasta 2026-11-23
+# 06-12-2026: las cinco de Team Lunatics (las mandó el grupo), delante de just volleyball por decisión del usuario.
++pc|The Silver Case|hasta 2026-12-13
++psx|Moonlight Syndrome|hasta 2026-12-13
++pc|The 25th Ward: The Silver Case|hasta 2026-12-13
++ps2|Flower, Sun, and Rain|hasta 2026-12-13
++psx|Twilight Syndrome: Tansaku-hen|hasta 2026-12-13
