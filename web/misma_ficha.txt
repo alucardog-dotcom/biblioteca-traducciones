@@ -3,3 +3,10 @@
 # catálogo. Si además hay versión nueva, va en actualizadas.txt.
 scummvm|Phantasmagoria|Pakolmo, Asperet, walas74, Marta García, Mike Melanson, Microweb y Cireja
 scummvm|Phantasmagoria: A Puzzle of Flesh|Pakolmo, Kelmer, Asperet, walas74, Marta García, Tamara Morales y Cireja
+# 06-12-2026: Oni, onitaku y rubocopter son la misma persona, Onitaku (lo pidió por correo).
+pc|CHAOS;HEAD NOAH|Onitaku
+pc|Fatal Frame: Mask of the Lunar Eclipse|Onitaku
+pc|Fatal Frame: Maiden of Black Water|Onitaku
+pc|I Am Your Beast VR|Onitaku
+# 06-12-2026: Dragon Ball Z de Saturn renombrado (era The Legend, no Shinbutouden; avisó un lector).
+saturn|Dragon Ball Z: Idainaru Dragon Ball Densetsu|pitito

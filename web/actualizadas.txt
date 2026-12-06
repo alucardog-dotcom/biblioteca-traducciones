@@ -90,3 +90,4 @@ psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-06
 ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-06
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-06
 nds|Izuna: The Legend of the Ninja|AlphaLonk|2026-12-06
+pc|Hyperdimension Neptunia Re;Birth3 V Generation|Lemulte|2026-12-06
