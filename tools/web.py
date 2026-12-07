@@ -641,6 +641,10 @@ def seccion_en_espanol(gr, raiz):
             pie = f'Capturas de la traducción de {e(lineas[0])}, de '
             pie += (f'<a href="{e(lineas[1])}" target="_blank" rel="noopener">{sitio}</a>.'
                     if len(lineas) > 1 and lineas[1].startswith('https://') else f'{sitio}.')
+            # Si nos las mandan los autores por correo, la segunda línea es «correo» (07-12-2026, SAO Re: Hollow
+            # Fragment de NaciónSao).
+            if len(lineas) > 1 and lineas[1] == 'correo':
+                pie = f'Capturas de la traducción de {e(lineas[0])}, que nos mandaron sus autores.'
     return f'''<section class="bloque en-espanol">
     <h2>Así se ve en español</h2>
     <div class="capturas">{capturas}</div>
