@@ -1020,6 +1020,12 @@ def destacados(filas, dias, pins, k=9, vistos=()):
 
 
 READMITIDAS = set()  # claves de las filas que volvieron al catálogo después de salir (las llena fechas_alta())
+# Desde el 07-12-2026, la traducción que estaba a medias (EN_CURSO: beta, parcial, en curso…) y pasa a «completa» entra
+# en las novedades de ese día como si fuera nueva, con la marca «Ya completa», en vez de quedarse en «Últimas
+# actualizaciones» (lo pidió el usuario por The House in Fata Morgana de El Benjaa). Los pasos anteriores a esa fecha
+# no cuentan, para no remover los días ya publicados.
+COMPLETAS_DESDE = '2026-12-07'
+COMPLETADAS = {}  # clave de la fila -> día en que pasó de estar a medias a completa (lo llena fechas_alta())
 
 
 def fechas_alta():
@@ -1029,7 +1035,8 @@ def fechas_alta():
     los mismos autores y alguno más (se acredita a quien no constaba, o se suma quien la retocó), es la misma ficha:
     conserva su fecha y no sale como novedad. Una fila que sale del catálogo y vuelve después (un grupo que se retiró
     y da permiso: Drakengard 3 de Traducciones Vacuno, 13-11-2026) cuenta como alta del día en que vuelve, y su clave
-    queda en READMITIDAS. Sin git o sin historial (un clon superficial), no hay fechas."""
+    queda en READMITIDAS. De paso se apunta en COMPLETADAS el día en que una fila que estaba a medias pasa a completa.
+    Sin git o sin historial (un clon superficial), no hay fechas."""
     ruta = 'src-tauri/recursos/catalogo/traducciones_fan.csv'
 
     def git(*args):
@@ -1040,11 +1047,21 @@ def fechas_alta():
                    .decode().splitlines() if l.strip()]
         if len(commits) < 2:
             return {}
-        altas, conocidas, previas = {}, set(), set()
+        altas, conocidas, previas, estados_previos = {}, set(), set(), {}
         puestas = set(actualizadas()) | misma_ficha()
         for i, (sha, fecha) in enumerate(reversed(commits)):  # del más antiguo al más nuevo
-            claves = {clave_fila(f) for f in csv.DictReader(io.StringIO(git('show', f'{sha}:{ruta}').decode('utf-8-sig')))}
+            estados = {}  # clave -> estado; si dos filas comparten clave, manda la completa
+            for f in csv.DictReader(io.StringIO(git('show', f'{sha}:{ruta}').decode('utf-8-sig'))):
+                c = clave_fila(f)
+                if estados.get(c) != 'completa':
+                    estados[c] = (f.get('estado') or '').strip().lower()
+            claves = set(estados)
             base = i == 0 or fecha < NOVEDADES_DESDE
+            if not base and fecha >= COMPLETAS_DESDE:
+                for c, est in estados.items():
+                    if est == 'completa' and estados_previos.get(c) in EN_CURSO:
+                        COMPLETADAS[c] = fecha
+            estados_previos = estados
             idas = previas - claves  # las filas que desaparecen en este commit: borradas o con otro grupo
             if not base:
                 for c in (claves - previas) & conocidas:  # vuelven después de haber salido
@@ -1083,7 +1100,8 @@ def novedades(filas, sin_adultos=False):
     con Drakengard 3 de Traducciones Vacuno), luego las que nos mandan sus propios autores, que encabezan el día aunque
     sean de IA; luego las nuevas antes que las puestas al día; luego las que tienen portada y no son de IA, y luego por
     la fecha de la traducción, para que la portada luzca. Antes que todas, las que se ponen a mano con «+» en
-    web/portada_novedades.txt (primero_en_novedades())."""
+    web/portada_novedades.txt (primero_en_novedades()). Las que estaban a medias y pasan a completa (COMPLETADAS)
+    cuentan como nuevas del día en que se completan."""
     primero = primero_en_novedades()
     dias = {}
     for f in filas:
@@ -1124,6 +1142,8 @@ def tarjetas_novedades(dias, raiz, sysn, k=None, con_fecha=True):
             titulos.add(sin_acentos(g['titulo']).lower())
             if f.get('act'):
                 pie = f'<span class="m alta">Actualizado{" el " + fecha_corta(fecha) if con_fecha else ""}</span>'
+            elif f.get('comp'):  # estaba a medias y ya está completa (COMPLETADAS)
+                pie = f'<span class="m alta">Ya completa{" · " + fecha_corta(fecha) if con_fecha else ""}</span>'
             else:
                 pie = f'<span class="m alta">Añadido el {fecha_corta(fecha)}</span>' if con_fecha else ''
             tarjeta = tarjeta_juego(g, raiz, sysn, True, fila=f, pie=pie)
@@ -1694,7 +1714,7 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
     if dias:
         bloque_nov = f'''<section class="bloque novedades">
     <div class="cab"><h2>Últimas traducciones</h2><p class="suave"><a href="novedades/?solo=traducciones">Todas las novedades</a> · <a href="novedades.xml">Canal RSS</a></p></div>
-    <p class="texto suave">Las últimas traducciones que han entrado en el catálogo. Cada tarjeta lleva a la ficha del juego y de ahí a la traducción.</p>
+    <p class="texto suave">Las últimas traducciones que han entrado en el catálogo, y las que estaban a medias y ya están completas. Cada tarjeta lleva a la ficha del juego y de ahí a la traducción.</p>
     <ul class="tarjetas">{''.join(tarjetas_novedades(solo_de(dias, False), raiz, sysn, 12))}</ul>
   </section>'''
         act_t = tarjetas_novedades(dias_act, raiz, sysn, 12)
@@ -2612,11 +2632,14 @@ def feed_novedades(dias, sysn, base):
     for fecha, fs in dias[:30]:
         lista = ''.join(f'<li><a href="{e(base + f["ruta"])}">{e(f["juego"])}</a> ({e(sysn.get(f["sistema"], f["sistema"]))})'
                         + (f' · {e(f["grupo"].strip())}' if f['grupo'].strip() else '')
-                        + (' · actualizada' if f.get('act') else '') + '</li>' for f in fs)
-        n, na = sum(1 for f in fs if not f.get('act')), sum(1 for f in fs if f.get('act'))
+                        + (' · actualizada' if f.get('act') else ' · ya completa' if f.get('comp') else '') + '</li>' for f in fs)
+        na, nc = sum(1 for f in fs if f.get('act')), sum(1 for f in fs if f.get('comp'))
+        n = len(fs) - na - nc
         partes = ([f'{n} {"traducción nueva" if n == 1 else "traducciones nuevas"}'] if n else []) + (
+            [f'{nc} {"completada" if nc == 1 else "completadas"}'] if nc else []) + (
             [f'{na} {"actualizada" if na == 1 else "actualizadas"}'] if na else [])
-        entradas.append(f'<entry><title>{e(fecha_larga(fecha))}: {" y ".join(partes)}</title>'
+        resumen = ', '.join(partes[:-1]) + (' y ' if len(partes) > 1 else '') + partes[-1]
+        entradas.append(f'<entry><title>{e(fecha_larga(fecha))}: {resumen}</title>'
                         f'<link href="{e(base)}novedades/#d{fecha}"/><id>{e(base)}novedades/#d{fecha}</id><updated>{fecha}T00:00:00Z</updated>'
                         f'<content type="html">{e("<ul>" + lista + "</ul>")}</content></entry>\n')
     actualizado = (dias[0][0] if dias else date.today().isoformat()) + 'T00:00:00Z'
@@ -2838,9 +2861,15 @@ def main():
     sels = selecciones(juegos, sysn, con_movidas(visitas_fichas()), ctx['favs'])
     altas, act = fechas_alta(), actualizadas()
     for f in filas:
-        f['alta'] = altas.get(clave_fila(f), '')
-        if act.get(clave_fila(f), '') > f['alta']:  # puesta al día después de entrar: sale ese día, como «Actualizado»
-            f['alta'], f['act'] = act[clave_fila(f)], True
+        c = clave_fila(f)
+        f['alta'] = altas.get(c, '')
+        comp = COMPLETADAS.get(c, '') if f['estado'].strip().lower() == 'completa' else ''
+        if comp > f['alta'] and comp >= act.get(c, ''):
+            # Estaba a medias y ya está completa: es novedad de ese día («Ya completa»), aunque ese mismo día conste
+            # también como puesta al día. Si después sale otra versión, vuelve a mandar web/actualizadas.txt.
+            f['alta'], f['comp'] = comp, True
+        elif act.get(c, '') > f['alta']:  # puesta al día después de entrar: sale ese día, como «Actualizado»
+            f['alta'], f['act'] = act[c], True
     for c in sorted(set(act) - {clave_fila(f) for f in filas}):
         print(f'AVISO: {c} (web/actualizadas.txt) no es de ninguna traducción del catálogo')
     for c in sorted(misma_ficha() - {clave_fila(f) for f in filas}):
