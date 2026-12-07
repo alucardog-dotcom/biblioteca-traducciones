@@ -636,9 +636,11 @@ def seccion_en_espanol(gr, raiz):
         with open(ruta_autor, encoding='utf-8') as f:
             lineas = [x.strip() for x in f.read().splitlines() if x.strip()]
         if lineas:
+            # Si salen de una guía de Steam del autor (07-12-2026, Fata Morgana de El Benjaa), el enlace lo dice.
+            sitio = 'su guía de Steam' if len(lineas) > 1 and 'steamcommunity.com/sharedfiles/' in lineas[1] else 'su web'
             pie = f'Capturas de la traducción de {e(lineas[0])}, de '
-            pie += (f'<a href="{e(lineas[1])}" target="_blank" rel="noopener">su web</a>.'
-                    if len(lineas) > 1 and lineas[1].startswith('https://') else 'su web.')
+            pie += (f'<a href="{e(lineas[1])}" target="_blank" rel="noopener">{sitio}</a>.'
+                    if len(lineas) > 1 and lineas[1].startswith('https://') else f'{sitio}.')
     return f'''<section class="bloque en-espanol">
     <h2>Así se ve en español</h2>
     <div class="capturas">{capturas}</div>
