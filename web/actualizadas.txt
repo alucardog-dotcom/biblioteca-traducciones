@@ -94,3 +94,4 @@ psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-07
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-07
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-07
 psp|Persona 2: Innocent Sin|alexen64bits|2026-12-07
+pc|The House in Fata Morgana|El Benjaa|2026-12-07
