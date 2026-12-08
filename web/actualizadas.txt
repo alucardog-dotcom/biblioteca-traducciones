@@ -95,7 +95,6 @@ psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-08
 ps2|Fullmetal Alchemist 3: Kami o Tsugu Shoujo|alexen64bits|2026-12-08
 psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-08
 ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-08
-psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-08
 gba|Pokémon SoulGold|SeCaVa|2026-12-08
 nds|ASH: Archaic Sealed Heat|Alesssro|2026-12-08
 nds|Front Mission|Alesssro|2026-12-08
@@ -104,3 +103,5 @@ ps2|Namco x Capcom|Alesssro|2026-12-08
 psx|Eternal Eyes|Alesssro|2026-12-08
 psx|Vandal Hearts|Alesssro|2026-12-08
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-09
+psx|Dragon Quest VII|alexen64bits|2026-12-09
+psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-09
