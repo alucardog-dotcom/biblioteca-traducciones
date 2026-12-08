@@ -2342,7 +2342,7 @@ def favoritos_sin_bajar(nuevos, base, rutas):
 
 
 SISTEMAS_IMPRESCINDIBLES = ['snes', 'nes', 'psx', 'megadrive', 'gba', 'gb', 'n64', 'ps2', 'nds', 'psp', 'saturn', 'dreamcast', 'mastersystem', 'pcengine', 'pc']
-MAX_SELECCION = 48
+MAX_SELECCION = 50
 
 
 def seleccion_a_mano(juegos, dia=None):
