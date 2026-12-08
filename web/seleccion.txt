@@ -1,18 +1,28 @@
 # La selección del bibliotecario (/selecciones/seleccion-del-bibliotecario/): juegos especiales elegidos a mano por quien
 # lleva la web. Uno por línea: sistema|título tal como está en el catálogo. Entran todos, también los que solo tienen
 # traducción con IA. El orden de aquí da igual: la página los baraja cada día.
-pc|Quake
-pc|NEEDY GIRL OVERDOSE
-pc|Kathy Rain 2
-megadrive|Alisia Dragoon
-pc|Look Outside
-pc|Dread Delusion
-pc|Disgaea 5
+# 08-12-2026: renovada con juegos especiales llegados desde mediados de noviembre; de la anterior siguen cuatro.
 pc|OMORI
+pc|Look Outside
+megadrive|Alisia Dragoon
 gba|Yggdra Union: We'll Never Fight Alone
-pc|Priest Simulator
-pc|Road to Vostok
-snes|ActRaiser
-pc|Citizen Sleeper
-pc|Battle Brothers
-pc|Helltaker
+pc|The Silver Case
+pc|The 25th Ward: The Silver Case
+ps3|Ryu ga Gotoku Kenzan!
+pc|White Day: A Labyrinth Named School
+ngpc|Cotton: Fantastic Night Dreams
+psx|Linda³ Again
+pc|Midnight Scenes
+psp|Toradora! Portable!
+nds|Knights in the Nightmare
+psvita|Ray Gigant
+nes|Full Quiet
+gbc|Hime's Quest
+pc|Night Call
+pc|Little Goody Two Shoes
+pc|Emily is Away y Emily is Away <3
+pc|Marathon 2: Durandal (español latino)
+pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)
+psx|Tenkuu no Escaflowne
+psp|Brave Story: New Traveler
+pc|just volleyball
