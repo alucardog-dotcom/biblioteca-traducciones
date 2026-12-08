@@ -71,9 +71,7 @@ ps2|Fullmetal Alchemist and the Broken Angel|alexen64bits|2026-12-02
 3ds|Lost Heroes 2: Premium Edition|Gyasuke & Wakabayashy Workshop|2026-12-03
 gba|Castlevania: Harmony of Dissonance|alexarroyoduque|2026-12-03
 gba|Pokémon Odyssey|SeCaVa|2026-12-03
-nds|Knights in the Nightmare|Alesssro|2026-12-03
 pc|Rayman Origins|AlexLimitedGames y El Gronux (Chao Dubs, PlumWing Studios)|2026-12-03
-ps2|Namco x Capcom|Alesssro|2026-12-03
 pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-03
 gba|Pokemon Radical Red|SeCaVa|2026-12-05
 switch|Cave Story+|edwarly999plus (fuente de ChrisXolt)|2026-12-05
@@ -82,9 +80,7 @@ ps2|Dragon Quest V: La prometida celestial|alexen64bits|2026-12-06
 nds|Izuna: The Legend of the Ninja|AlphaLonk|2026-12-06
 pc|Hyperdimension Neptunia Re;Birth3 V Generation|Lemulte|2026-12-06
 gba|Pokemon Unbound|SeCaVa|2026-12-07
-gba|Pokémon SoulGold|SeCaVa|2026-12-07
 pc|ROBOTICS;NOTES ELITE|Onitaku|2026-12-07
-pc|Star Citizen (ES Plus)|LetalDark|2026-12-07
 gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-07
 psvita|Akiba's Trip: Undead & Undressed|alexen64bits|2026-12-07
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-07
@@ -100,3 +96,11 @@ ps2|Fullmetal Alchemist 3: Kami o Tsugu Shoujo|alexen64bits|2026-12-08
 psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-08
 ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-08
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-08
+gba|Pokémon SoulGold|SeCaVa|2026-12-08
+nds|ASH: Archaic Sealed Heat|Alesssro|2026-12-08
+nds|Front Mission|Alesssro|2026-12-08
+nds|Knights in the Nightmare|Alesssro|2026-12-08
+pc|Star Citizen (ES Plus)|LetalDark|2026-12-08
+ps2|Namco x Capcom|Alesssro|2026-12-08
+psx|Eternal Eyes|Alesssro|2026-12-08
+psx|Vandal Hearts|Alesssro|2026-12-08
