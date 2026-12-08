@@ -100,7 +100,7 @@ gba|Pokémon SoulGold|SeCaVa|2026-12-08
 nds|ASH: Archaic Sealed Heat|Alesssro|2026-12-08
 nds|Front Mission|Alesssro|2026-12-08
 nds|Knights in the Nightmare|Alesssro|2026-12-08
-pc|Star Citizen (ES Plus)|LetalDark|2026-12-08
 ps2|Namco x Capcom|Alesssro|2026-12-08
 psx|Eternal Eyes|Alesssro|2026-12-08
 psx|Vandal Hearts|Alesssro|2026-12-08
+pc|Star Citizen (ES Plus)|LetalDark|2026-12-09
