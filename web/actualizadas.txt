@@ -80,13 +80,10 @@ ps2|Dragon Quest V: La prometida celestial|alexen64bits|2026-12-06
 nds|Izuna: The Legend of the Ninja|AlphaLonk|2026-12-06
 pc|Hyperdimension Neptunia Re;Birth3 V Generation|Lemulte|2026-12-06
 pc|ROBOTICS;NOTES ELITE|Onitaku|2026-12-07
-gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-07
 psvita|Akiba's Trip: Undead & Undressed|alexen64bits|2026-12-07
-3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-07
 psp|Persona 2: Innocent Sin|alexen64bits|2026-12-07
 pc|The House in Fata Morgana|El Benjaa|2026-12-07
 3ds|Medarot DUAL (Kuwagata Ver.)|alexen64bits|2026-12-08
-3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-08
 3ds|The Legend of Korra: A New Era Begins|alexen64bits|2026-12-08
 psp|Star Ocean: First Departure|alexen64bits|2026-12-08
 psp|Blaze Union: Story to Reach the Future|alexen64bits|2026-12-08
@@ -102,6 +99,13 @@ ps2|Namco x Capcom|Alesssro|2026-12-08
 psx|Eternal Eyes|Alesssro|2026-12-08
 psx|Vandal Hearts|Alesssro|2026-12-08
 psx|Dragon Quest VII|alexen64bits|2026-12-09
-psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-09
 gba|Pokemon Unbound|SeCaVa|2026-12-10
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-10
+psx|TearRing Saga: Yutona Eiyuu Senki|alexen64bits|2026-12-10
+snes|Yu Yu Hakusho|alexen64bits|2026-12-10
+psp|Ys Seven|alexen64bits|2026-12-10
+switch|Grandia HD Collection|alexen64bits|2026-12-10
+3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-10
+gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-10
+3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-10
+psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-10
