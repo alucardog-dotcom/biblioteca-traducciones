@@ -79,7 +79,6 @@ saturn|Legend of Oasis|Jackic|2026-12-06
 ps2|Dragon Quest V: La prometida celestial|alexen64bits|2026-12-06
 nds|Izuna: The Legend of the Ninja|AlphaLonk|2026-12-06
 pc|Hyperdimension Neptunia Re;Birth3 V Generation|Lemulte|2026-12-06
-gba|Pokemon Unbound|SeCaVa|2026-12-07
 pc|ROBOTICS;NOTES ELITE|Onitaku|2026-12-07
 gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-07
 psvita|Akiba's Trip: Undead & Undressed|alexen64bits|2026-12-07
@@ -102,6 +101,7 @@ nds|Knights in the Nightmare|Alesssro|2026-12-08
 ps2|Namco x Capcom|Alesssro|2026-12-08
 psx|Eternal Eyes|Alesssro|2026-12-08
 psx|Vandal Hearts|Alesssro|2026-12-08
-pc|Star Citizen (ES Plus)|LetalDark|2026-12-09
 psx|Dragon Quest VII|alexen64bits|2026-12-09
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-09
+gba|Pokemon Unbound|SeCaVa|2026-12-10
+pc|Star Citizen (ES Plus)|LetalDark|2026-12-10
