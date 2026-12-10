@@ -85,7 +85,6 @@ pc|The House in Fata Morgana|El Benjaa|2026-12-07
 3ds|The Legend of Korra: A New Era Begins|alexen64bits|2026-12-08
 psp|Star Ocean: First Departure|alexen64bits|2026-12-08
 psp|Blaze Union: Story to Reach the Future|alexen64bits|2026-12-08
-psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-08
 ps2|Fullmetal Alchemist 3: Kami o Tsugu Shoujo|alexen64bits|2026-12-08
 psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-08
 ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-08
@@ -98,15 +97,18 @@ psx|Eternal Eyes|Alesssro|2026-12-08
 psx|Vandal Hearts|Alesssro|2026-12-08
 psx|Dragon Quest VII|alexen64bits|2026-12-09
 gba|Pokemon Unbound|SeCaVa|2026-12-10
-psx|TearRing Saga: Yutona Eiyuu Senki|alexen64bits|2026-12-10
 snes|Yu Yu Hakusho|alexen64bits|2026-12-10
-psp|Ys Seven|alexen64bits|2026-12-10
 switch|Grandia HD Collection|alexen64bits|2026-12-10
-3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-10
-gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-10
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-10
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-10
 pc|just volleyball|Biblioteca de traducciones|2026-12-10
 3ds|Inazuma Eleven 1·2·3!! Endō Mamoru Densetsu|luishidalgoa|2026-12-11
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-11
 psp|Shin Megami Tensei: Persona|Jayssie|2026-12-11
+psp|The Legend of Heroes: Trails in the Sky SC|alexen64bits|2026-12-11
+psx|TearRing Saga: Yutona Eiyuu Senki|alexen64bits|2026-12-11
+psp|Ys Seven|alexen64bits|2026-12-11
+ps2|Tsugunai: Atonement|alexen64bits|2026-12-11
+3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-11
+gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-11
+psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-11
