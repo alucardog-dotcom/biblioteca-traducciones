@@ -109,3 +109,4 @@ switch|Grandia HD Collection|alexen64bits|2026-12-10
 gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-10
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-10
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-10
+pc|just volleyball|Biblioteca de traducciones|2026-12-10
