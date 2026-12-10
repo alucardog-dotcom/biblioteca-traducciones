@@ -2,7 +2,6 @@
 # Una por línea: sistema|juego|grupo|AAAA-MM-DD, con juego y grupo tal como están en el catálogo. Pasados 120 días dejan de contar solas.
 psvita|Chaos Rings III|Joseas|2026-11-12
 snes|Mystic Ark|Migue84|2026-11-13
-3ds|Inazuma Eleven 1·2·3!! Endō Mamoru Densetsu|luishidalgoa|2026-11-15
 gb|Kid Dracula|Traducciones Wave|2026-11-15
 megadrive|It Came From The Desert|Traducciones Wave|2026-11-15
 nes|Karnov|Traducciones Wave|2026-11-15
@@ -31,7 +30,6 @@ psx|Devilman|alexen64bits|2026-11-21
 psvita|Time Travelers|alexen64bits|2026-11-25
 3ds|Shin Megami Tensei: Strange Journey Redux|alexen64bits|2026-11-27
 3ds|MonHun Nikki: Poka Poka Airou Mura DX|ramiro634|2026-11-27
-psp|Shin Megami Tensei: Persona|Jayssie|2026-11-27
 megadrive|Mazin Saga: Mutant Fighter|FuchikomaRed|2026-11-27
 nds|Dramatic Dungeon: Sakura Taisen – Kimi Aru ga Tame|alexen64bits|2026-11-28
 ps2|Tales of Rebirth|JinK|2026-11-28
@@ -100,7 +98,6 @@ psx|Eternal Eyes|Alesssro|2026-12-08
 psx|Vandal Hearts|Alesssro|2026-12-08
 psx|Dragon Quest VII|alexen64bits|2026-12-09
 gba|Pokemon Unbound|SeCaVa|2026-12-10
-pc|Star Citizen (ES Plus)|LetalDark|2026-12-10
 psx|TearRing Saga: Yutona Eiyuu Senki|alexen64bits|2026-12-10
 snes|Yu Yu Hakusho|alexen64bits|2026-12-10
 psp|Ys Seven|alexen64bits|2026-12-10
@@ -110,3 +107,6 @@ gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-10
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-10
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-10
 pc|just volleyball|Biblioteca de traducciones|2026-12-10
+3ds|Inazuma Eleven 1·2·3!! Endō Mamoru Densetsu|luishidalgoa|2026-12-11
+pc|Star Citizen (ES Plus)|LetalDark|2026-12-11
+psp|Shin Megami Tensei: Persona|Jayssie|2026-12-11
