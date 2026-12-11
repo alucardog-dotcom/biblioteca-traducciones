@@ -6,8 +6,6 @@ pc|OMORI
 pc|Look Outside
 megadrive|Alisia Dragoon
 gba|Yggdra Union: We'll Never Fight Alone
-pc|The Silver Case
-pc|The 25th Ward: The Silver Case
 ps3|Ryu ga Gotoku Kenzan!
 pc|White Day: A Labyrinth Named School
 ngpc|Cotton: Fantastic Night Dreams
