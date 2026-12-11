@@ -96,14 +96,12 @@ ps2|Namco x Capcom|Alesssro|2026-12-08
 psx|Eternal Eyes|Alesssro|2026-12-08
 psx|Vandal Hearts|Alesssro|2026-12-08
 psx|Dragon Quest VII|alexen64bits|2026-12-09
-gba|Pokemon Unbound|SeCaVa|2026-12-10
 snes|Yu Yu Hakusho|alexen64bits|2026-12-10
 switch|Grandia HD Collection|alexen64bits|2026-12-10
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-10
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-10
 pc|just volleyball|Biblioteca de traducciones|2026-12-10
 3ds|Inazuma Eleven 1·2·3!! Endō Mamoru Densetsu|luishidalgoa|2026-12-11
-pc|Star Citizen (ES Plus)|LetalDark|2026-12-11
 psp|Shin Megami Tensei: Persona|Jayssie|2026-12-11
 psp|The Legend of Heroes: Trails in the Sky SC|alexen64bits|2026-12-11
 psx|TearRing Saga: Yutona Eiyuu Senki|alexen64bits|2026-12-11
@@ -112,3 +110,5 @@ ps2|Tsugunai: Atonement|alexen64bits|2026-12-11
 3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-11
 gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-11
 psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-11
+gba|Pokemon Unbound|SeCaVa|2026-12-12
+pc|Star Citizen (ES Plus)|LetalDark|2026-12-12
