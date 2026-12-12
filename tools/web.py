@@ -1646,6 +1646,23 @@ def pagina_juego(gr, sysn, libretro, base, ctx):
                   adulto=juego_adulto(gr))
 
 
+def aviso_ocultos_a18(n, raiz):
+    """Los juegos para adultos van ocultos salvo con el ajuste del catálogo: se dice cuántos son, para que la cuenta de
+    la página no parezca equivocada (12-12-2026). Con el ajuste puesto, el aviso no sale (estilo.css)."""
+    if not n:
+        return ''
+    return (f'<p class="suave ocultos-a18">{"Uno de estos juegos es" if n == 1 else f"{n:,} de estos juegos son"} para adultos (+18) y '
+            f'no se {"muestra" if n == 1 else "muestran"} aquí: {"aparece" if n == 1 else "aparecen"} si activas «Mostrar juegos para adultos» en el '
+            f'<a href="{raiz}catalogo/">catálogo</a>.</p>')
+
+
+def cuenta_a18(total, adultos):
+    """Una cuenta de juegos que cambia con el ajuste de adultos: sin él, no suma los ocultos."""
+    if not adultos:
+        return str(total)
+    return f'<span class="n-sin18">{total - adultos}</span><span class="n-con18">{total}</span>'
+
+
 def pagina_sistema(s, juegos, sysn, base):
     raiz = '../../'
     nombre = sysn.get(s, s)
@@ -1655,8 +1672,10 @@ def pagina_sistema(s, juegos, sysn, base):
         l = sin_acentos(g['titulo'])[:1].upper()
         letras.setdefault(l if l.isalpha() else '#', []).append(g)
 
-    bloques = ''.join(f'<section class="letra"><h2>{e(l)}</h2><ul class="tarjetas">{"".join(tarjeta_juego(g, raiz, sysn, False) for g in gs)}</ul></section>'
+    # Una letra con todos sus juegos para adultos se oculta entera con ellos (data-a18 en la sección).
+    bloques = ''.join(f'<section class="letra"{" data-a18" if all(juego_adulto(g) for g in gs) else ""}><h2>{e(l)}</h2><ul class="tarjetas">{"".join(tarjeta_juego(g, raiz, sysn, False) for g in gs)}</ul></section>'
                       for l, gs in letras.items())
+    aviso_a18 = aviso_ocultos_a18(sum(1 for g in juegos if juego_adulto(g)), raiz)
     filas = [f for g in juegos for f in g['filas']]
     grupos = collections.Counter(f['grupo'].strip() for f in filas if f['grupo'].strip())
     top = [g for g, _ in grupos.most_common(5)]
@@ -1674,7 +1693,7 @@ def pagina_sistema(s, juegos, sysn, base):
   <p class="lede">{n:,} {"traducción" if n == 1 else "traducciones"} de {len(juegos):,} {"juego" if len(juegos) == 1 else "juegos"}, hechas por aficionados. Elige un juego para ver sus traducciones.</p>
   <p class="texto">{e(texto)}</p>
   {f'<section class="bloque"><h2>Últimas traducciones de {e(nombre)}</h2>{ultimas}</section>' if ultimas else ''}
-  <section class="bloque"><h2>Todos los juegos</h2></section>
+  <section class="bloque"><h2>Todos los juegos</h2>{aviso_a18}</section>
   {bloques}
 </main>'''
     ld = {'@context': 'https://schema.org', '@graph': [
@@ -2124,7 +2143,7 @@ def pagina_grupo(nombre, items, sysn, base):
     n_juegos = sum(len(v) for v in por_sis.values())
     orden_sis = sorted(por_sis, key=lambda s: (-len(por_sis[s]), sysn.get(s, s)))
     bloques = ''.join(
-        f'<section class="letra"><h2>{e(sysn.get(s, s))} <span class="n">{len(por_sis[s])}</span></h2><ul class="tarjetas">'
+        f'<section class="letra"{" data-a18" if all(juego_adulto(g) for g, _ in por_sis[s].values()) else ""}><h2>{e(sysn.get(s, s))} <span class="n">{cuenta_a18(len(por_sis[s]), sum(1 for g, _ in por_sis[s].values() if juego_adulto(g)))}</span></h2><ul class="tarjetas">'
         + ''.join(tarjeta_juego(g, raiz, sysn, False, fila=f) for g, f in sorted(por_sis[s].values(), key=lambda gf: -gf[1]['pop'])) + '</ul></section>'
         for s in orden_sis)
     webs = webs_grupo([f for _, f in items])
@@ -2137,9 +2156,7 @@ def pagina_grupo(nombre, items, sysn, base):
     # Los juegos para adultos van ocultos salvo con el ajuste del catálogo: se dice cuántos son, para que la cuenta
     # de arriba no parezca equivocada (12-12-2026).
     n_a18 = sum(1 for v in por_sis.values() for g, _ in v.values() if juego_adulto(g))
-    aviso_a18 = (f'<p class="suave ocultos-a18">{"Uno de estos juegos es" if n_a18 == 1 else f"{n_a18} de estos juegos son"} para adultos (+18) y '
-                 f'no se {"muestra" if n_a18 == 1 else "muestran"} aquí: {"aparece" if n_a18 == 1 else "aparecen"} si activas «Mostrar juegos para adultos» en el '
-                 f'<a href="{raiz}catalogo/">catálogo</a>.</p>') if n_a18 else ''
+    aviso_a18 = aviso_ocultos_a18(n_a18, raiz)
     cuerpo = f'''<main class="sistema grupo-p">
   <p class="migas"><a href="{raiz}">Inicio</a> › <a href="{raiz}grupos/">Grupos de traducción</a> › {e(nombre)}</p>
   <h1>{e(titulo)}</h1>
