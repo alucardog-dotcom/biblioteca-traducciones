@@ -274,6 +274,8 @@ main { display: block; max-width: var(--ancho); margin: 0 auto; padding: 0 var(-
 button.chip { cursor: pointer; background: var(--panel); color: var(--texto); font: inherit; font-size: 0.85rem; padding: 5px 12px; }
 button.chip:hover { border-color: var(--suave); }
 button.chip[aria-pressed="true"] { background: var(--amarillo); color: #141922; border-color: transparent; font-weight: 700; }
+.letras { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.letras button.chip { min-width: 34px; padding: 5px 8px; text-align: center; }
 .chip-l { display: inline-flex; align-items: center; gap: 6px; font-size: 0.85rem; color: var(--suave); margin-left: auto; }
 html:not(.adultos) .tarjeta[data-a18] { display: none; }
 /* Ficha de un juego para adultos (body.a18): quien llega directamente ve el aviso de mayoría de edad en lugar de la

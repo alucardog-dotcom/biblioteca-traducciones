@@ -1678,6 +1678,9 @@ def chips_sistemas(por_sis, sysn, raiz):
 def pagina_catalogo(por_sis, sysn, base, n_trad, n_juegos, filas):
     raiz = '../'
     opciones = ''.join(f'<option value="{s}">{e(sysn.get(s, s))}</option>' for s in sorted(por_sis, key=lambda s: sysn.get(s, s).lower()))
+    # Índice alfabético (lo pidió un lector el 12-12-2026): catalogo.js deja solo los juegos que empiezan por la letra.
+    letras = '<button type="button" class="chip" data-l="#" aria-pressed="false" title="Juegos que empiezan por un número">0-9</button>' + \
+        ''.join(f'<button type="button" class="chip" data-l="{c.lower()}" aria-pressed="false">{c}</button>' for c in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ')
     cuerpo = f'''<main class="catalogo">
   <h1>Catálogo de traducciones</h1>
   <p class="lede">{n_trad:,} traducciones al español de {n_juegos:,} juegos. Busca el tuyo por su nombre, en inglés, en japonés romanizado o en español, o por el grupo que lo tradujo.</p>
@@ -1698,6 +1701,7 @@ def pagina_catalogo(por_sis, sysn, base, n_trad, n_juegos, filas):
     <button type="button" class="chip" data-f="logros" aria-pressed="false" title="Traducciones con las que RetroAchievements tiene logros">Con logros</button>
     <label class="chip-l"><input type="checkbox" id="adultos"> Mostrar juegos para adultos (+18)</label>
   </div>
+  <div class="letras" role="group" aria-label="Índice alfabético">{letras}</div>
   <p class="suave" id="cuenta" aria-live="polite"></p>
   <ul class="tarjetas" id="res"></ul>
   <button class="btn" id="mas" hidden>Ver más</button>

@@ -57,12 +57,17 @@
   try { verAdultos = localStorage.getItem('adultos') === '1'; } catch (e) { }
   if (adultos) adultos.checked = verAdultos;
   let ocultos = 0;
+  // Índice alfabético: «#» para los que empiezan por un número; con una letra puesta salen por orden alfabético.
+  const botonesLetra = document.querySelectorAll('.letras .chip[data-l]');
+  let letra = '';
+  const inicial = n => { const c = n.replace(/^[^a-z0-9]+/, '').charAt(0); return c >= 'a' && c <= 'z' ? c : '#'; };
 
   function filtrar() {
     const palabras = norm(q.value).split(/[^a-z0-9]+/).filter(Boolean);
     ocultos = 0;
     hallados = juegos.filter(j => {
       if (s.value && j[1] !== s.value) return false;
+      if (letra && j.l !== letra) return false;
       if (!palabras.every(p => j.t.includes(p))) return false;
       const b = j[7] || 0;
       if ((filtro.directa && !j[4]) || (filtro.completa && !(b & 1)) || (filtro.sinia && !(b & 2)) || (filtro.steam && !(b & 4)) || (filtro.latino && !(b & 16)) || (filtro.catalan && !(b & 128)) || (filtro.doblaje && !(b & 32)) || (filtro.logros && !(b & 64))) return false;
@@ -73,18 +78,19 @@
     if (palabras.length) {
       const enTitulo = j => palabras.every(p => j.n.includes(p)) ? 1 : 0;
       hallados.sort((a, b) => enTitulo(b) - enTitulo(a) || b[3] - a[3]);
-    }
+    } else if (letra) hallados.sort((a, b) => a.n < b.n ? -1 : a.n > b.n ? 1 : 0);
     vistos = 0;
     res.innerHTML = '';
     pintar();
-    const n = hallados.length, conFiltros = Object.values(filtro).some(Boolean);
+    const n = hallados.length, conFiltros = Object.values(filtro).some(Boolean) || !!letra;
     const nota = ocultos ? ` (${num(ocultos)} para adultos, ocultos)` : '';
     if (!q.value && !s.value && !conFiltros) cuenta.textContent = `${num(n)} juegos${nota}. Escribe para buscar.`;
-    else if (n) cuenta.textContent = `${num(n)} ${n === 1 ? 'juego' : 'juegos'}${nota}`;
+    else if (n) cuenta.textContent = `${num(n)} ${n === 1 ? 'juego' : 'juegos'}${letra ? (letra === '#' ? ' que empiezan por un número' : ' que empiezan por ' + letra.toUpperCase()) : ''}${nota}`;
     else cuenta.textContent = ocultos ? `Solo hay juegos para adultos con esa búsqueda${nota}.` : 'No hay ningún juego con ese nombre. Prueba con menos palabras, con su nombre en inglés o sin filtros.';
     const p = new URLSearchParams();
     if (q.value) p.set('q', q.value);
     if (s.value) p.set('s', s.value);
+    if (letra) p.set('l', letra === '#' ? '0' : letra);
     const fs = Object.keys(filtro).filter(k => filtro[k]);
     if (fs.length) p.set('f', fs.join(','));
     try { history.replaceState(null, '', p.toString() ? '?' + p : location.pathname); } catch (e) { }
@@ -94,6 +100,15 @@
   if (p.get('q')) q.value = p.get('q');
   if (p.get('s')) s.value = p.get('s');
   for (const k of (p.get('f') || '').split(',')) if (k in filtro) filtro[k] = true;
+  if (/^[a-z0]$/.test(p.get('l') || '')) letra = p.get('l') === '0' ? '#' : p.get('l');
+  botonesLetra.forEach(b => {
+    b.setAttribute('aria-pressed', b.dataset.l === letra);
+    b.addEventListener('click', () => {
+      letra = letra === b.dataset.l ? '' : b.dataset.l;
+      botonesLetra.forEach(o => o.setAttribute('aria-pressed', o.dataset.l === letra));
+      filtrar();
+    });
+  });
   chips.forEach(c => {
     c.setAttribute('aria-pressed', filtro[c.dataset.f]);
     c.addEventListener('click', () => { filtro[c.dataset.f] = !filtro[c.dataset.f]; c.setAttribute('aria-pressed', filtro[c.dataset.f]); filtrar(); });
@@ -111,7 +126,7 @@
   fetch('juegos.json')
     .then(r => r.json())
     .then(d => {
-      juegos = d.map(j => Object.assign(j, {n: norm(j[0]), t: norm(j[0]) + ' ' + j[5]}));
+      juegos = d.map(j => Object.assign(j, {n: norm(j[0]), l: inicial(norm(j[0])), t: norm(j[0]) + ' ' + j[5]}));
       filtrar();
     })
     .catch(() => { cuenta.textContent = 'No se pudo cargar el catálogo. Recarga la página.'; });
