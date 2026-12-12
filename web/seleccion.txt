@@ -2,6 +2,7 @@
 # lleva la web. Uno por línea: sistema|título tal como está en el catálogo. Entran todos, también los que solo tienen
 # traducción con IA. El orden de aquí da igual: la página los baraja cada día.
 # 08-12-2026: renovada con juegos especiales llegados desde mediados de noviembre; de la anterior siguen cuatro.
+# 12-12-2026: fuera las traducciones propias de la Biblioteca (Escaflowne, Brave Story, just volleyball); no volver a ponerlas.
 pc|OMORI
 pc|Look Outside
 megadrive|Alisia Dragoon
@@ -21,6 +22,3 @@ pc|Little Goody Two Shoes
 pc|Emily is Away y Emily is Away <3
 pc|Marathon 2: Durandal (español latino)
 pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)
-psx|Tenkuu no Escaflowne
-psp|Brave Story: New Traveler
-pc|just volleyball
