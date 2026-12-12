@@ -1737,12 +1737,19 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
     # Desde el 12-12-2026 la portada no enseña como novedad las hechas con IA (eran más de la mitad de las altas y
     # tapaban a las demás): siguen en /novedades/, en su vista «Hechas con IA», y en su ficha.
     hay_ia = any(es_ia(f) for _, fs in dias for f in fs)
+    # Y tienen su propio bloque, «Últimas hechas con IA», más abajo y con la mitad de tarjetas: el enlace solo se veía poco.
+    ia_t = tarjetas_novedades([(d, [f for f in fs if es_ia(f) and not f.get('act')]) for d, fs in dias], raiz, sysn, 6)
+    bloque_ia = f'''<section class="bloque novedades hechas-ia" id="hechas-con-ia">
+    <div class="cab"><h2>Últimas hechas con IA</h2><p class="suave"><a href="novedades/?solo=ia">Todas las hechas con IA</a></p></div>
+    <p class="texto suave">Traducciones hechas con IA o con traducción automática, y doblajes con voces generadas. Van aparte de las demás y llevan la marca «IA»: para muchos juegos es la única traducción al español que existe.</p>
+    <ul class="tarjetas">{''.join(ia_t)}</ul>
+  </section>''' if len(ia_t) >= 3 else ''
     dias = [(d, [f for f in fs if not es_ia(f)]) for d, fs in dias]
     dias_act = [(d, fs) for d, fs in ((d, [f for f in fs if f.get('act')]) for d, fs in dias) if fs]
     dias = [(d, fs) for d, fs in ((d, [f for f in fs if not f.get('act')]) for d, fs in dias) if fs]
     if dias:
         bloque_nov = f'''<section class="bloque novedades">
-    <div class="cab"><h2>Últimas traducciones</h2><p class="suave"><a href="novedades/?solo=traducciones">Todas las novedades</a>{' · <a href="novedades/?solo=ia">Hechas con IA</a>' if hay_ia else ''} · <a href="novedades.xml">Canal RSS</a></p></div>
+    <div class="cab"><h2>Últimas traducciones</h2><p class="suave"><a href="novedades/?solo=traducciones">Todas las novedades</a>{' · <a href="#hechas-con-ia">Hechas con IA</a>' if bloque_ia else ' · <a href="novedades/?solo=ia">Hechas con IA</a>' if hay_ia else ''} · <a href="novedades.xml">Canal RSS</a></p></div>
     <p class="texto suave">Las últimas traducciones que han entrado en el catálogo, y las que estaban a medias y ya están completas. Cada tarjeta lleva a la ficha del juego y de ahí a la traducción.{' Las hechas con IA van aparte.' if hay_ia else ''}</p>
     <ul class="tarjetas">{''.join(tarjetas_novedades(solo_de(dias, False), raiz, sysn, 12))}</ul>
   </section>'''
@@ -1833,6 +1840,7 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
   {bloque_nov}
 
   {bloque_dob}
+  {bloque_ia}
 
   {bloque_vistos}
 
