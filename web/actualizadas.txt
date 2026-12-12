@@ -106,7 +106,6 @@ psx|TearRing Saga: Yutona Eiyuu Senki|alexen64bits|2026-12-11
 psp|Ys Seven|alexen64bits|2026-12-11
 ps2|Tsugunai: Atonement|alexen64bits|2026-12-11
 3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-11
-gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-11
 psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-11
 gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2026-12-13
 gba|Pokemon Lazarus|SeCaVa|2026-12-13
@@ -114,3 +113,4 @@ gba|Pokemon Unbound|SeCaVa|2026-12-13
 gba|Pokémon SoulGold|SeCaVa|2026-12-13
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-13
 ps2|Shadow Hearts|Alesssro|2026-12-13
+gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-13
