@@ -70,7 +70,6 @@ gba|Castlevania: Harmony of Dissonance|alexarroyoduque|2026-12-03
 gba|Pokémon Odyssey|SeCaVa|2026-12-03
 pc|Rayman Origins|AlexLimitedGames y El Gronux (Chao Dubs, PlumWing Studios)|2026-12-03
 pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-03
-gba|Pokemon Radical Red|SeCaVa|2026-12-05
 switch|Cave Story+|edwarly999plus (fuente de ChrisXolt)|2026-12-05
 saturn|Legend of Oasis|Jackic|2026-12-06
 ps2|Dragon Quest V: La prometida celestial|alexen64bits|2026-12-06
@@ -114,3 +113,5 @@ gba|Pokémon SoulGold|SeCaVa|2026-12-13
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-13
 ps2|Shadow Hearts|Alesssro|2026-12-13
 gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-13
+gba|Pokemon Radical Red|SeCaVa|2026-12-13
+pc|Darkest Dungeon (mejora de traducción)|InF3RNo (Crinlorite)|2026-12-13
