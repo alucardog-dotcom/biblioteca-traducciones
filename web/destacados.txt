@@ -1,14 +1,18 @@
 # Juegos que van siempre en el mosaico de la portada de la web (si tienen portada), uno por línea: sistema|título tal como está en el catálogo.
 # El resto del mosaico lo eligen las novedades con tirón y los juegos de más tirón del catálogo (web/popularidad.tsv).
 # Con «-» delante del sistema, el juego no sale en el mosaico. Con «|hasta AAAA-MM-DD» al final, la línea vale hasta ese día incluido.
+# 12-12-2026: aquí no se fijan juegos que solo tengan traducción hecha con IA (las quejas de los traductores): el
+# mosaico es para las demás. Ese día salieron los tres que había (Sword Art Online: Hollow Fragment, Linda³ Again y
+# Lost Heroes 2) y entraron Corpse Party: Sweet Sachiko, Record of Lodoss War y Castlevania: Harmony of Dissonance. Mystical Ninja 2
+# entró por The Silver Case, que ya no está en el catálogo.
 # 06-12-2026: el usuario pidió renovar el mosaico: nueve novedades desde el 27-11, de sistemas distintos.
-pc|The Silver Case
+n64|Mystical Ninja 2 Starring Goemon
 pc|White Day: A Labyrinth Named School
 ps3|Ryu ga Gotoku Kenzan!
-psvita|Sword Art Online: Hollow Fragment
+psp|Corpse Party: Sweet Sachiko's Hysteric Birthday Bash
 ngpc|Cotton: Fantastic Night Dreams
-psx|Linda³ Again
-3ds|Lost Heroes 2: Premium Edition
+dreamcast|Record of Lodoss War
+gba|Castlevania: Harmony of Dissonance
 xbox|Marvel vs. Capcom 2: New Age of Heroes
 switch|Cave Story+
 # Desde el 12-11-2026: Super Mario 64 fuera.

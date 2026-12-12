@@ -735,9 +735,10 @@ def directa(f):
 
 
 def orden(f):
-    """Primero la de un clic, la completa, la que no es de IA y la más reciente."""
-    puntos = (100 if directa(f) else 0) + (50 if re.search('complet', f['estado'], re.I) else 0) + (0 if es_ia(f) else 10)
-    return (-puntos, '~' if not f['fecha'] else ''.join(chr(255 - ord(c)) for c in f['fecha']))
+    """Primero las que no son de IA (desde el 12-12-2026 van siempre delante: en la ficha las de IA salen debajo, en
+    su propio apartado) y, dentro de cada clase, la de un clic, la completa y la más reciente."""
+    puntos = (100 if directa(f) else 0) + (50 if re.search('complet', f['estado'], re.I) else 0)
+    return (es_ia(f), -puntos, '~' if not f['fecha'] else ''.join(chr(255 - ord(c)) for c in f['fecha']))
 
 
 def encode(s):
@@ -1142,9 +1143,10 @@ def tarjetas_novedades(dias, raiz, sysn, k=None, con_fecha=True):
     for fecha, fs in dias:
         for f in fs:
             g = f['gr']
-            if id(g) in vistos or (k and sin_acentos(g['titulo']).lower() in titulos):
+            # Un juego puede salir dos veces el mismo día: con su traducción y, aparte, con la hecha con IA.
+            if (id(g), es_ia(f)) in vistos or (k and sin_acentos(g['titulo']).lower() in titulos):
                 continue
-            vistos.add(id(g))
+            vistos.add((id(g), es_ia(f)))
             titulos.add(sin_acentos(g['titulo']).lower())
             if f.get('act'):
                 pie = f'<span class="m alta">Actualizado{" el " + fecha_corta(fecha) if con_fecha else ""}</span>'
@@ -1155,7 +1157,8 @@ def tarjetas_novedades(dias, raiz, sysn, k=None, con_fecha=True):
             tarjeta = tarjeta_juego(g, raiz, sysn, True, fila=f, pie=pie)
             # data-dob y data-act: el selector de /novedades/ separa los doblajes de las traducciones, y las puestas al
             # día de las que han entrado nuevas (04-12-2026).
-            marcas = (' data-dob="1"' if doblaje(f) else '') + (' data-act="1"' if f.get('act') else '')
+            # data-ia: las hechas con IA van aparte, en su propia vista (12-12-2026).
+            marcas = (' data-dob="1"' if doblaje(f) else '') + (' data-act="1"' if f.get('act') else '') + (' data-ia="1"' if es_ia(f) else '')
             items.append(tarjeta.replace('<li class="tarjeta"', '<li class="tarjeta"' + marcas, 1) if marcas else tarjeta)
             if k and len(items) == k:
                 return items
@@ -1376,6 +1379,22 @@ def tarjeta_trad(f, raiz='../../../', ruta=''):
 </article>'''
 
 
+def trads_ficha(gr):
+    """Las tarjetas de las traducciones de una ficha. Si el juego tiene de las dos clases, las hechas con IA van debajo
+    de las demás, bajo su propio rótulo (12-12-2026)."""
+    ia = [f for f in gr['filas'] if es_ia(f)]
+    resto = [f for f in gr['filas'] if not es_ia(f)]
+    tarjetas = lambda fs: '<div class="trads">' + ''.join(tarjeta_trad(f, ruta=gr['ruta']) for f in fs) + '</div>'
+    if not ia or not resto:
+        return tarjetas(gr['filas'])
+    doblajes = all(doblaje(f) == 'doblaje' for f in ia)
+    if len(ia) == 1:
+        rotulo = 'También hay un doblaje hecho con IA' if doblajes else 'También hay una versión hecha con IA'
+    else:
+        rotulo = 'También hay doblajes hechos con IA' if doblajes else 'También hay versiones hechas con IA'
+    return tarjetas(resto) + f'\n    <h3 class="tambien-ia">{rotulo}</h3>\n    ' + tarjetas(ia)
+
+
 def pagina_juego(gr, sysn, libretro, base, ctx):
     raiz = '../../../'
     titulo, s = gr['titulo'], gr['s']
@@ -1557,7 +1576,7 @@ def pagina_juego(gr, sysn, libretro, base, ctx):
   <section class="bloque" id="traducciones">
     <h2>{({'doblaje': 'El doblaje', 'ambos': 'La traducción y el doblaje'}.get(tipos[0], 'La traducción') if n == 1
           else 'Los doblajes' if solo_dob else 'Las traducciones')}</h2>
-    <div class="trads">{''.join(tarjeta_trad(f, ruta=gr['ruta']) for f in gr['filas'])}</div>
+    {trads_ficha(gr)}
   </section>
   {seccion_en_espanol(gr, raiz)}
   {seccion_juego(gr, nombre_sis, raiz)}
@@ -1715,12 +1734,16 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
     dias = [(d, [f for f in fs if (f['sistema'], sin_acentos(f['juego']).lower()) not in fuera_nov]) for d, fs in dias]
     # Desde el 04-12-2026 las puestas al día («Actualizado», web/actualizadas.txt) van en su propio bloque, «Últimas
     # actualizaciones», justo debajo: «Últimas traducciones» y «Últimos doblajes» solo enseñan lo que ha entrado nuevo.
+    # Desde el 12-12-2026 la portada no enseña como novedad las hechas con IA (eran más de la mitad de las altas y
+    # tapaban a las demás): siguen en /novedades/, en su vista «Hechas con IA», y en su ficha.
+    hay_ia = any(es_ia(f) for _, fs in dias for f in fs)
+    dias = [(d, [f for f in fs if not es_ia(f)]) for d, fs in dias]
     dias_act = [(d, fs) for d, fs in ((d, [f for f in fs if f.get('act')]) for d, fs in dias) if fs]
     dias = [(d, fs) for d, fs in ((d, [f for f in fs if not f.get('act')]) for d, fs in dias) if fs]
     if dias:
         bloque_nov = f'''<section class="bloque novedades">
-    <div class="cab"><h2>Últimas traducciones</h2><p class="suave"><a href="novedades/?solo=traducciones">Todas las novedades</a> · <a href="novedades.xml">Canal RSS</a></p></div>
-    <p class="texto suave">Las últimas traducciones que han entrado en el catálogo, y las que estaban a medias y ya están completas. Cada tarjeta lleva a la ficha del juego y de ahí a la traducción.</p>
+    <div class="cab"><h2>Últimas traducciones</h2><p class="suave"><a href="novedades/?solo=traducciones">Todas las novedades</a>{' · <a href="novedades/?solo=ia">Hechas con IA</a>' if hay_ia else ''} · <a href="novedades.xml">Canal RSS</a></p></div>
+    <p class="texto suave">Las últimas traducciones que han entrado en el catálogo, y las que estaban a medias y ya están completas. Cada tarjeta lleva a la ficha del juego y de ahí a la traducción.{' Las hechas con IA van aparte.' if hay_ia else ''}</p>
     <ul class="tarjetas">{''.join(tarjetas_novedades(solo_de(dias, False), raiz, sysn, 12))}</ul>
   </section>'''
         act_t = tarjetas_novedades(dias_act, raiz, sysn, 12)
@@ -1738,7 +1761,7 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
   </section>'''
     # Los doblajes de más tirón, un juego por título (Resident Evil 3 tiene tres sistemas).
     dob, vistos = [], set()
-    for f in sorted((f for f in filas if doblaje(f) and not juego_adulto(f['gr'])), key=lambda f: -f['pop']):
+    for f in sorted((f for f in filas if doblaje(f) and not es_ia(f) and not juego_adulto(f['gr'])), key=lambda f: -f['pop']):
         t = sin_acentos(f['gr']['titulo']).lower()
         if t not in vistos and portadas(f['gr'], LIBRETRO, raiz):
             vistos.add(t)
@@ -1858,7 +1881,7 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
   <section class="bloque preguntas">
     <h2>Preguntas</h2>
     <details><summary>¿Solo hay traducciones en español de España?</summary><p>No. El catálogo recoge todas las traducciones al español que encuentra, hechas en España y en Latinoamérica, y cuando sus autores indican la variante (español de España, latino o neutro) la ficha lo dice; en el catálogo puedes filtrar por «Español latino». Si conoces una traducción latina que falta, escríbeme a {contacto('Falta una traducción latina')}.</p></details>
-    <details><summary>¿Por qué hay traducciones hechas con IA?</summary><p>Porque para {n_solo_ia} juegos del catálogo es la única traducción al español que conocemos. Se recogen, pero siempre con aviso: llevan la marca «IA» en la portada y en la ficha, tanto las traducciones hechas con IA o con traducción automática como los doblajes con voces generadas. Si no las quieres ver, el filtro <a href="catalogo/?f=sinia">«Sin IA»</a> del catálogo y del programa las quita. Las selecciones y las portadas destacadas de esta página no enseñan juegos que solo tengan una traducción así, salvo los que elijo a mano, como las traducciones propias de la Biblioteca, que también están hechas con IA y llevan la misma marca. La marca se pone cuando lo dice su autor o cuando es evidente: que una traducción no la lleve no quiere decir que la hayamos revisado. Si ves alguna mal marcada, escríbeme a {contacto('Una traducción con IA está mal marcada')}.</p></details>
+    <details><summary>¿Por qué hay traducciones hechas con IA?</summary><p>Porque para {n_solo_ia} juegos del catálogo es la única traducción al español que conocemos. Se recogen, pero siempre con aviso: llevan la marca «IA» en la portada y en la ficha, tanto las traducciones hechas con IA o con traducción automática como los doblajes con voces generadas. Si no las quieres ver, el filtro <a href="catalogo/?f=sinia">«Sin IA»</a> del catálogo y del programa las quita. Las selecciones, las portadas destacadas y las novedades de esta página no las enseñan: sus novedades van aparte, en <a href="novedades/?solo=ia">«Hechas con IA»</a>, y en la ficha de un juego que tenga de las dos clases salen debajo de las demás. Las traducciones propias de la Biblioteca también están hechas con IA y llevan la misma marca. La marca se pone cuando lo dice su autor o cuando es evidente: que una traducción no la lleve no quiere decir que la hayamos revisado. Si ves alguna mal marcada, escríbeme a {contacto('Una traducción con IA está mal marcada')}.</p></details>
     <details><summary>¿Hace falta instalar algo?</summary><p>No. La web busca en el mismo catálogo que el programa, cada ficha enlaza a la traducción y la página <a href="parchear/">Parchear</a> aplica los parches en el navegador sin subir nada a ningún sitio. El programa para Windows añade buscar tus juegos él solo, comprobar tu copia por su CRC32, portadas y listas, y el botón Jugar con RetroBat.</p></details>
     <details><summary>¿Descarga juegos?</summary><p>No. Ni la web ni el programa descargan juegos: solo los parches de traducción, que se aplican sobre la copia que ya tienes.</p></details>
     <details><summary>¿Es seguro descargar las traducciones?</summary><p>Los parches de las consolas clásicas (IPS, BPS, xdelta…) no son programas: solo cambian los datos del juego. Las traducciones de PC y de consolas actuales, en cambio, a veces traen un instalador o un .exe, y a esos conviene pasarles el antivirus antes de abrirlos o analizarlos en <a href="{VIRUSTOTAL}" target="_blank" rel="noopener">VirusTotal</a>; igual que a un parcheador .exe que venga dentro de un zip. Los archivos están, casi siempre, en las páginas de sus autores, y no podemos revisarlos uno a uno; las pocas copias que guardamos de traducciones que costó encontrar van tal cual las publicaron. Si alguno da problemas, escríbeme a {contacto('Un archivo da problemas')} y retiro el enlace.</p></details>
@@ -1899,19 +1922,27 @@ def pagina_novedades(dias, filas, sysn, base):
     raiz = '../'
     selector = ''
     if dias:
-        n = sum(len(fs) for _, fs in dias)
-        n_dob = sum(1 for _, fs in dias for f in fs if doblaje(f))
+        n_ia = sum(1 for _, fs in dias for f in fs if es_ia(f))
+        n = sum(len(fs) for _, fs in dias) - n_ia
+        n_dob = sum(1 for _, fs in dias for f in fs if doblaje(f) and not es_ia(f))
 
         def cifras(fs):
             d = sum(1 for f in fs if doblaje(f))
             partes = ([cuantas(len(fs) - d, 'traducción', 'traducciones')] if len(fs) > d else []) + ([cuantas(d, 'doblaje', 'doblajes')] if d else [])
             return ' y '.join(partes)
+
+        def cuenta(fs):  # la cifra del día: la de las vistas normales y, aparte, la de «Hechas con IA»
+            ia = [f for f in fs if es_ia(f)]
+            resto = [f for f in fs if not es_ia(f)]
+            return ((f'<span class="n n-sin">{cifras(resto)}</span>' if resto else '')
+                    + (f'<span class="n n-ia">{cifras(ia)} con IA</span>' if ia else ''))
         bloques = ''.join(
-            f'<section class="letra" id="d{fecha}"><h2>{fecha_larga(fecha)} <span class="n">{cifras(fs)}</span></h2>'
+            f'<section class="letra" id="d{fecha}"><h2>{fecha_larga(fecha)} {cuenta(fs)}</h2>'
             f'<ul class="tarjetas">{"".join(tarjetas_novedades([(fecha, fs)], raiz, sysn, con_fecha=False))}</ul></section>\n'
             for fecha, fs in dias)
         intro = (f'Las {cuantas(n - n_dob, "traducción", "traducciones")} y {cuantas(n_dob, "doblaje", "doblajes")} que han entrado en el catálogo '
-                 f'en los últimos {DIAS_NOVEDADES} días, de lo más reciente a lo más antiguo. Cada tarjeta lleva a la ficha del juego y de ahí a la traducción.')
+                 f'en los últimos {DIAS_NOVEDADES} días, de lo más reciente a lo más antiguo. Cada tarjeta lleva a la ficha del juego y de ahí a la traducción.'
+                 + (f' Las {cuantas(n_ia, "hecha", "hechas")} con IA van aparte, en «Hechas con IA».' if n_ia else ''))
         # Todo, solo traducciones o solo doblajes: lo elige el botón o ?solo=traducciones|doblajes (los enlaces de la
         # portada); los días que se quedan sin tarjetas se ocultan con :has() en estilo.css.
         selector = '''<div class="filtros ver-nov" role="group" aria-label="Qué novedades ver">
@@ -1919,8 +1950,9 @@ def pagina_novedades(dias, filas, sysn, base):
     <button type="button" class="chip" data-solo="traducciones" aria-pressed="false">Traducciones</button>
     <button type="button" class="chip" data-solo="doblajes" aria-pressed="false">Doblajes</button>
     <button type="button" class="chip" data-solo="actualizaciones" aria-pressed="false">Actualizaciones</button>
+    <button type="button" class="chip" data-solo="ia" aria-pressed="false">Hechas con IA</button>
   </div>
-  <script>(function(){var m=document.querySelector('main.novedades-p'),bs=m.querySelectorAll('.ver-nov button');function ver(s,h){if(s!=='traducciones'&&s!=='doblajes'&&s!=='actualizaciones')s='';m.classList.toggle('solo-trad',s==='traducciones');m.classList.toggle('solo-dob',s==='doblajes');m.classList.toggle('solo-act',s==='actualizaciones');bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.solo===s?'true':'false')});if(h){var u=new URL(location.href);if(s)u.searchParams.set('solo',s);else u.searchParams.delete('solo');history.replaceState(null,'',u)}}bs.forEach(function(b){b.addEventListener('click',function(){ver(b.dataset.solo,true)})});ver(new URLSearchParams(location.search).get('solo')||'',false)})();</script>'''
+  <script>(function(){var m=document.querySelector('main.novedades-p'),bs=m.querySelectorAll('.ver-nov button');function ver(s,h){if(s!=='traducciones'&&s!=='doblajes'&&s!=='actualizaciones'&&s!=='ia')s='';m.classList.toggle('solo-ia',s==='ia');m.classList.toggle('solo-trad',s==='traducciones');m.classList.toggle('solo-dob',s==='doblajes');m.classList.toggle('solo-act',s==='actualizaciones');bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.solo===s?'true':'false')});if(h){var u=new URL(location.href);if(s)u.searchParams.set('solo',s);else u.searchParams.delete('solo');history.replaceState(null,'',u)}}bs.forEach(function(b){b.addEventListener('click',function(){ver(b.dataset.solo,true)})});ver(new URLSearchParams(location.search).get('solo')||'',false)})();</script>'''
     else:
         bloques = f'<section class="bloque"><h2>Últimas traducciones</h2>{recientes(filas, raiz, sysn, 60, True)}</section>'
         intro = 'Las últimas traducciones publicadas, por su fecha.'
