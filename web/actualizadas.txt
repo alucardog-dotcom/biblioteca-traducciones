@@ -55,7 +55,6 @@ switch|The Jackbox Party Pack 11|Jackbox en español|2026-12-01
 switch|The Jackbox Party Pack 3|Jackbox en español|2026-12-01
 switch|The Jackbox Party Pack 8|Jackbox en español|2026-12-01
 psvita|Ray Gigant|Joseas|2026-12-01
-gba|Pokemon Lazarus|SeCaVa|2026-12-01
 snes|Rokudenashi Blues: Taiketsu! Tokyo Shitennou|Maeda Taison|2026-12-01
 pc|Emily is Away y Emily is Away <3|jonaslouras|2026-12-01
 pc|Apollo Justice: Ace Attorney Trilogy|TeruyaKVK|2026-12-01
@@ -88,7 +87,6 @@ psp|Blaze Union: Story to Reach the Future|alexen64bits|2026-12-08
 ps2|Fullmetal Alchemist 3: Kami o Tsugu Shoujo|alexen64bits|2026-12-08
 psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-08
 ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-08
-gba|Pokémon SoulGold|SeCaVa|2026-12-08
 nds|ASH: Archaic Sealed Heat|Alesssro|2026-12-08
 nds|Front Mission|Alesssro|2026-12-08
 nds|Knights in the Nightmare|Alesssro|2026-12-08
@@ -110,5 +108,9 @@ ps2|Tsugunai: Atonement|alexen64bits|2026-12-11
 3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-11
 gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-11
 psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-11
-gba|Pokemon Unbound|SeCaVa|2026-12-12
-pc|Star Citizen (ES Plus)|LetalDark|2026-12-12
+gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2026-12-13
+gba|Pokemon Lazarus|SeCaVa|2026-12-13
+gba|Pokemon Unbound|SeCaVa|2026-12-13
+gba|Pokémon SoulGold|SeCaVa|2026-12-13
+pc|Star Citizen (ES Plus)|LetalDark|2026-12-13
+ps2|Shadow Hearts|Alesssro|2026-12-13
