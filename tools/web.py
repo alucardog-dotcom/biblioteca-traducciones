@@ -2134,12 +2134,19 @@ def pagina_grupo(nombre, items, sysn, base):
     dob = sum(1 for _, f in items if doblaje(f))
     extra = ([f'{dob} con doblaje'] if dob else []) + ([f'{ia} hechas con IA'] if ia else [])
     titulo = nombre if re.match(r'(?i)traducci|traduc', nombre) else f'Traducciones de {nombre}'
+    # Los juegos para adultos van ocultos salvo con el ajuste del catálogo: se dice cuántos son, para que la cuenta
+    # de arriba no parezca equivocada (12-12-2026).
+    n_a18 = sum(1 for v in por_sis.values() for g, _ in v.values() if juego_adulto(g))
+    aviso_a18 = (f'<p class="suave ocultos-a18">{"Uno de estos juegos es" if n_a18 == 1 else f"{n_a18} de estos juegos son"} para adultos (+18) y '
+                 f'no se {"muestra" if n_a18 == 1 else "muestran"} aquí: {"aparece" if n_a18 == 1 else "aparecen"} si activas «Mostrar juegos para adultos» en el '
+                 f'<a href="{raiz}catalogo/">catálogo</a>.</p>') if n_a18 else ''
     cuerpo = f'''<main class="sistema grupo-p">
   <p class="migas"><a href="{raiz}">Inicio</a> › <a href="{raiz}grupos/">Grupos de traducción</a> › {e(nombre)}</p>
   <h1>{e(titulo)}</h1>
   <p class="lede">{len(items)} {"traducción" if len(items) == 1 else "traducciones"} al español de {n_juegos} {"juego" if n_juegos == 1 else "juegos"} en el catálogo, para {e(enumera(sistemas) if len(sistemas) <= 6 else ", ".join(sistemas[:6]) + " y otros")}{(" (" + ", ".join(extra) + ")") if extra else ""}.</p>
   {f'<p class="texto">Publica en {enumera([f"""<a href="{e(u)}" target="_blank" rel="noopener">{e(re.sub(r"^https://|/$", "", u))}</a>""" for u in propias] + [f"""<a href="https://{e(h)}/" target="_blank" rel="noopener">{e(h)}</a>""" for h in webs])}.</p>' if webs or propias else ''}
   <p class="suave">Cada ficha lleva a la página de su traducción. ¿Eres de {e(nombre)} y algo está mal o falta? Escríbeme a {contacto(f'Grupo: {nombre}')}.</p>
+  {aviso_a18}
   {bloques}
 </main>'''
     ruta = ruta_grupo(nombre)
