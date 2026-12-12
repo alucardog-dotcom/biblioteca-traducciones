@@ -1259,6 +1259,7 @@ def pagina(raiz, titulo, descripcion, ruta, cuerpo, base, imagen='img/vista-prev
     <a href="{raiz}novedades/">Novedades</a>
     <a href="{raiz}selecciones/">Selecciones</a>
     <a href="{raiz}doblajes/">Doblajes</a>
+    <a href="{raiz}grupos/">Grupos</a>
     <a href="{raiz}mis-listas/" id="nav-listas">Mis listas</a>
     <a href="{raiz}perdidas/"><span class="nav-largo">Traducciones perdidas</span><span class="nav-corto">Perdidas</span></a>{descargar}
   </nav>
@@ -1280,6 +1281,11 @@ def pagina(raiz, titulo, descripcion, ruta, cuerpo, base, imagen='img/vista-prev
 '''
 
 
+# Fichas sin la marca [IA] cuyas notas recogen dudas (vndb o jugadores dicen que hay traducción automática, o una
+# parte se traduce al vuelo): no llevan la marca «Traducción manual». No cuentan las que lo niegan.
+RE_DUDA_IA = re.compile(r'(?<!sin IA ni )(?<!no es )traducci[oó]n autom[aá]tica|traductor autom[aá]tico|est[aá] hecha con IA', re.I)
+
+
 def chips_trad(f):
     out = []
     est = f['estado'].strip()
@@ -1290,6 +1296,9 @@ def chips_trad(f):
         out.append('<span class="chip clic" title="El programa la descarga y la aplica él solo">Un clic</span>')
     if es_ia(f):
         out.append('<span class="chip ia" title="Hecha con IA o con traducción automática">IA</span>')
+    elif doblaje(f) != 'doblaje' and not RE_DUDA_IA.search(f['notas']):
+        # Marca en positivo para las que no son de IA (paso 2 del 12-12-2026): antes solo llevaban marca las de IA.
+        out.append('<span class="chip mano" title="No está hecha con IA ni con traducción automática">Traducción manual</span>')
     if variante(f):
         out.append(f'<span class="chip var" title="La variante del español, según sus autores">Español {VARIANTES[variante(f)]}</span>')
     if lengua(f)[0]:
@@ -1333,6 +1342,18 @@ def donde_aplicar(f):
 
 
 GRUPOS_CON_PAGINA = set()  # los rellena main: los grupos con MIN_GRUPO traducciones o más
+GRUPOS_N = {}  # grupo con página -> (traducciones, cuántas no son de IA); también de main
+
+
+def mas_del_autor(grupo, raiz):
+    """Bajo el nombre del autor en la ficha: enlace a la página de cada grupo que la tenga, con cuántas traducciones tiene."""
+    partes = [p for p in partes_grupo(grupo) if p in GRUPOS_CON_PAGINA] if grupo.strip() else []
+    if not partes:
+        return ''
+    if len(partes) == 1:
+        return f'<p class="mas-autor"><a href="{raiz}{ruta_grupo(partes[0])}">Ver sus {GRUPOS_N[partes[0]][0]} traducciones</a></p>'
+    return ('<p class="mas-autor">Ver las traducciones de '
+            + enumera([f'<a href="{raiz}{ruta_grupo(p)}">{e(p)} ({GRUPOS_N[p][0]})</a>' for p in partes]) + '</p>')
 
 
 def nombre_grupo_html(grupo, raiz):
@@ -1372,7 +1393,7 @@ def tarjeta_trad(f, raiz='../../../', ruta=''):
         enlace += (f'<p class="perdida-aviso">El parche se ha perdido: su web cerró y archive.org no guardó el fichero. '
                    f'¿Lo conservas? Mira <a href="{raiz}perdidas/">traducciones perdidas</a>.</p>')
     return f'''<article class="trad">
-  <div class="trad-h"><h3>{nombre_grupo_html(f['grupo'], raiz)}</h3><div class="chips">{chips_trad(f)}</div></div>
+  <div class="trad-h"><div class="autor">{f'<p class="eti-autor">{"Doblaje" if doblaje(f) == "doblaje" else "Traducción"} de</p>' if f['grupo'].strip() else ''}<h3>{nombre_grupo_html(f['grupo'], raiz)}</h3>{mas_del_autor(f['grupo'], raiz)}</div><div class="chips">{chips_trad(f)}</div></div>
   {f'<dl>{dl}</dl>' if dl else ''}
   {f'<p class="nota">{nota_html(nota)}</p>' if nota else ''}
   {enlace}
@@ -1821,6 +1842,13 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
     <div class="sels">{''.join(tarjeta_seleccion(s, raiz, evitar=usadas) for s in portada_sels)}</div>
     <p class="suave">Y también: <a href="grupos/">los {n_grupos} grupos de traducción</a> · <a href="en-camino/">traducciones en camino</a> · <a href="perdidas/">traducciones perdidas que buscamos</a> · <a href="parchear/#mi-carpeta">escanear tu carpeta de juegos</a> en el navegador.</p>
   </section>''' if portada_sels else '')
+    # Los grupos, en la portada (paso 2 del 12-12-2026): los que más traducciones sin IA tienen en el catálogo.
+    top_grupos = sorted(((n, m) for n, (_, m) in GRUPOS_N.items() if m), key=lambda nm: (-nm[1], sin_acentos(nm[0]).lower()))[:18]
+    bloque_grupos = f'''<section class="bloque grupos-inicio">
+    <div class="cab"><h2>Grupos de traducción</h2><p class="suave"><a href="grupos/">Los {n_grupos} grupos y traductores</a></p></div>
+    <p class="texto suave">Quienes hacen posible jugar en español. Cada grupo tiene su página, con sus traducciones y las webs donde publica.</p>
+    <div class="sistemas">{''.join(f'<a class="sis" href="{ruta_grupo(n)}">{e(n)} <span>{m}</span></a>' for n, m in top_grupos)}</div>
+  </section>''' if len(top_grupos) >= 6 else ''
     cuerpo = f'''<main>
   <section class="heroe {'mosaico-h' if mosaico else 'uno'}">
     <div class="heroe-t">
@@ -1844,6 +1872,8 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
   <div id="favoritos-inicio"></div>
 
   {bloque_nov}
+
+  {bloque_grupos}
 
   {bloque_dob}
 
@@ -2900,6 +2930,7 @@ def main():
                 por_parte.setdefault(p, []).append((g, f))
     grupos = {n: items for n, items in por_parte.items() if len(items) >= MIN_GRUPO}
     GRUPOS_CON_PAGINA.update(grupos)
+    GRUPOS_N.update({n: (len(items), sum(1 for _, f in items if not es_ia(f))) for n, items in grupos.items()})
     for n in sorted(grupos, key=lambda n: (-len(grupos[n]), n)):
         base_slug, k = slug(n) or 'grupo', 2
         ruta = f'grupo/{base_slug}/'

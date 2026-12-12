@@ -127,7 +127,11 @@ main { display: block; max-width: var(--ancho); margin: 0 auto; padding: 0 var(-
 .eti { margin: 0; color: var(--amarillo-t); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
 .trads { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 16px; }
 .trad { background: var(--panel); border: 1px solid var(--linea); border-radius: 14px; padding: 18px; display: grid; gap: 12px; align-content: start; }
-.trad-h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; }
+.trad-h { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.trad-h .autor { display: grid; gap: 2px; min-width: 0; }
+.trad-h .autor h3 { margin: 0; font-size: 1.3rem; line-height: 1.25; overflow-wrap: anywhere; }
+.trad-h .eti-autor { margin: 0; color: var(--suave); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.trad-h .mas-autor { margin: 2px 0 0; font-size: 0.88rem; color: var(--suave); }
 .trad .btn { justify-self: start; }
 .trad dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 14px; font-size: 0.93rem; }
 .trad dt { color: var(--suave); }
@@ -140,6 +144,7 @@ main { display: block; max-width: var(--ancho); margin: 0 auto; padding: 0 var(-
 .chip.ok { color: var(--verde); border-color: rgba(95, 211, 154, 0.4); }
 .chip.aviso { color: var(--amarillo-t); border-color: rgba(226, 168, 0, 0.4); }
 .chip.clic { background: var(--amarillo); color: #141922; border-color: transparent; }
+.chip.mano { color: var(--verde); border-color: rgba(95, 211, 154, 0.4); }
 .chip.ia { color: #FF8C96; border-color: rgba(255, 107, 120, 0.45); }
 .chip.var { color: #9FD3FF; border-color: rgba(159, 211, 255, 0.4); }
 .chip.dob { color: #FFB27A; border-color: rgba(255, 138, 61, 0.45); }
