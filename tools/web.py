@@ -718,7 +718,7 @@ def juego_adulto(g):
 def banderas(g):
     """Lo que filtra el buscador (catalogo.js): 1 alguna completa, 2 alguna sin IA, 4 se vende en Steam, 8 para adultos,
     16 alguna en español latino o neutro, 32 alguna con doblaje, 64 alguna con logros de RetroAchievements,
-    128 alguna también (o solo) en catalán."""
+    128 alguna también (o solo) en catalán, 256 alguna hecha con IA."""
     return ((1 if any(f['estado'].strip().lower().startswith('complet') for f in g['filas']) else 0)
             | (2 if any(not es_ia(f) for f in g['filas']) else 0)
             | (4 if any(f['x'].get('steam') for f in g['filas']) else 0)
@@ -726,7 +726,8 @@ def banderas(g):
             | (16 if any(variante(f) in ('latino', 'neutro') for f in g['filas']) else 0)
             | (32 if any(doblaje(f) for f in g['filas']) else 0)
             | (64 if any(tiene_logros(f) for f in g['filas']) else 0)
-            | (128 if any(lengua(f)[0] == 'catalán' for f in g['filas']) else 0))
+            | (128 if any(lengua(f)[0] == 'catalán' for f in g['filas']) else 0)
+            | (256 if any(es_ia(f) for f in g['filas']) else 0))
 
 
 def directa(f):
@@ -1733,7 +1734,9 @@ def pagina_catalogo(por_sis, sysn, base, n_trad, n_juegos, filas):
   <div class="filtros" role="group" aria-label="Filtros">
     <button type="button" class="chip" data-f="directa" aria-pressed="false" title="Traducciones que el programa o la web aplican solos">Un clic</button>
     <button type="button" class="chip" data-f="completa" aria-pressed="false">Completas</button>
-    <button type="button" class="chip" data-f="sinia" aria-pressed="false" title="Sin traducciones hechas con IA">Sin IA</button>
+    <span class="seg" role="group" aria-label="Manuales o hechas con IA">
+      <button type="button" class="chip" data-tipo="" aria-pressed="true" title="Todos los juegos, tengan traducción manual o hecha con IA">Todas</button><button type="button" class="chip" data-tipo="sinia" aria-pressed="false" title="Juegos con alguna traducción que no es de IA">Manuales</button><button type="button" class="chip" data-tipo="conia" aria-pressed="false" title="Juegos con alguna traducción hecha con IA o con traducción automática">Con IA</button>
+    </span>
     <button type="button" class="chip" data-f="steam" aria-pressed="false" title="Solo los juegos que se venden en Steam">En Steam</button>
     <button type="button" class="chip" data-f="latino" aria-pressed="false" title="Traducciones en español latino o neutro, según sus autores">Español latino</button>
     <button type="button" class="chip" data-f="catalan" aria-pressed="false" title="Traducciones al catalán, solas o junto al español">Catalán</button>

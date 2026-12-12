@@ -49,9 +49,13 @@
     mas.hidden = vistos >= hallados.length;
   }
 
+  // «Todas», «Manuales» o «Con IA» (paso 3 del 12-12-2026): un selector de tres posiciones en lugar del chip «Sin IA».
+  // En el enlace sigue siendo f=sinia (los enlaces viejos valen) o f=conia.
+  const botonesTipo = document.querySelectorAll('.filtros .seg .chip[data-tipo]');
+  let tipo = '';
   // Filtros como en el programa: Un clic, Completas, Sin IA y En Steam (chips), y los juegos para adultos
   // ocultos salvo con el ajuste, que vale para toda la web (clase «adultos» en <html>, de localStorage).
-  const filtro = {directa: false, completa: false, sinia: false, steam: false, latino: false, catalan: false, doblaje: false, logros: false};
+  const filtro = {directa: false, completa: false, steam: false, latino: false, catalan: false, doblaje: false, logros: false};
   const chips = document.querySelectorAll('.filtros .chip[data-f]'), adultos = document.getElementById('adultos');
   let verAdultos = false;
   try { verAdultos = localStorage.getItem('adultos') === '1'; } catch (e) { }
@@ -70,19 +74,23 @@
       if (letra && j.l !== letra) return false;
       if (!palabras.every(p => j.t.includes(p))) return false;
       const b = j[7] || 0;
-      if ((filtro.directa && !j[4]) || (filtro.completa && !(b & 1)) || (filtro.sinia && !(b & 2)) || (filtro.steam && !(b & 4)) || (filtro.latino && !(b & 16)) || (filtro.catalan && !(b & 128)) || (filtro.doblaje && !(b & 32)) || (filtro.logros && !(b & 64))) return false;
+      if ((filtro.directa && !j[4]) || (filtro.completa && !(b & 1)) || (tipo === 'sinia' && !(b & 2)) || (tipo === 'conia' && !(b & 256)) || (filtro.steam && !(b & 4)) || (filtro.latino && !(b & 16)) || (filtro.catalan && !(b & 128)) || (filtro.doblaje && !(b & 32)) || (filtro.logros && !(b & 64))) return false;
       if (!verAdultos && (b & 8)) { ocultos++; return false; }
       return true;
     });
-    // Primero los que tienen la búsqueda en el título (no solo en otro nombre o en el grupo) y los que más traducciones tienen.
+    // Primero los que tienen la búsqueda en el título (no solo en otro nombre o en el grupo); luego, los que tienen
+    // alguna traducción que no es de IA, y los que más traducciones tienen. Sin búsqueda, los de solo IA van al final.
+    const manual = j => (j[7] || 0) & 2 ? 1 : 0;
     if (palabras.length) {
       const enTitulo = j => palabras.every(p => j.n.includes(p)) ? 1 : 0;
-      hallados.sort((a, b) => enTitulo(b) - enTitulo(a) || b[3] - a[3]);
+      hallados.sort((a, b) => enTitulo(b) - enTitulo(a) || manual(b) - manual(a) || b[3] - a[3]);
+    } else if (!letra) {
+      hallados.sort((a, b) => manual(b) - manual(a));
     } else if (letra) hallados.sort((a, b) => a.n < b.n ? -1 : a.n > b.n ? 1 : 0);
     vistos = 0;
     res.innerHTML = '';
     pintar();
-    const n = hallados.length, conFiltros = Object.values(filtro).some(Boolean) || !!letra;
+    const n = hallados.length, conFiltros = Object.values(filtro).some(Boolean) || !!letra || !!tipo;
     const nota = ocultos ? ` (${num(ocultos)} para adultos, ocultos)` : '';
     if (!q.value && !s.value && !conFiltros) cuenta.textContent = `${num(n)} juegos${nota}. Escribe para buscar.`;
     else if (n) cuenta.textContent = `${num(n)} ${n === 1 ? 'juego' : 'juegos'}${letra ? (letra === '#' ? ' que empiezan por un número' : ' que empiezan por ' + letra.toUpperCase()) : ''}${nota}`;
@@ -91,7 +99,7 @@
     if (q.value) p.set('q', q.value);
     if (s.value) p.set('s', s.value);
     if (letra) p.set('l', letra === '#' ? '0' : letra);
-    const fs = Object.keys(filtro).filter(k => filtro[k]);
+    const fs = Object.keys(filtro).filter(k => filtro[k]).concat(tipo ? [tipo] : []);
     if (fs.length) p.set('f', fs.join(','));
     try { history.replaceState(null, '', p.toString() ? '?' + p : location.pathname); } catch (e) { }
   }
@@ -99,7 +107,15 @@
   const p = new URLSearchParams(location.search);
   if (p.get('q')) q.value = p.get('q');
   if (p.get('s')) s.value = p.get('s');
-  for (const k of (p.get('f') || '').split(',')) if (k in filtro) filtro[k] = true;
+  for (const k of (p.get('f') || '').split(',')) { if (k in filtro) filtro[k] = true; else if (k === 'sinia' || k === 'conia') tipo = k; }
+  botonesTipo.forEach(b => {
+    b.setAttribute('aria-pressed', b.dataset.tipo === tipo);
+    b.addEventListener('click', () => {
+      tipo = b.dataset.tipo;
+      botonesTipo.forEach(o => o.setAttribute('aria-pressed', o.dataset.tipo === tipo));
+      filtrar();
+    });
+  });
   if (/^[a-z0]$/.test(p.get('l') || '')) letra = p.get('l') === '0' ? '#' : p.get('l');
   botonesLetra.forEach(b => {
     b.setAttribute('aria-pressed', b.dataset.l === letra);
