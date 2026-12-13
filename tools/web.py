@@ -1398,6 +1398,7 @@ def tarjeta_trad(f, raiz='../../../', ruta=''):
   {f'<dl>{dl}</dl>' if dl else ''}
   {f'<p class="nota">{nota_html(nota)}</p>' if nota else ''}
   {enlace}
+  {votos_html(f, ruta)}
 </article>'''
 
 
@@ -2405,6 +2406,132 @@ def favoritos_fichas():
     return veces
 
 
+# Lo que dicen los jugadores (13-12-2026, idea del usuario: que sean ellos quienes digan cuánto se ha probado cada
+# traducción, sobre todo las hechas con IA, y que se vean antes los fallos como el de Ys V: Expert). Cada traducción de
+# la ficha lleva dos preguntas: hasta dónde has jugado con ella y si encontraste fallos. Cada respuesta es un evento
+# anónimo de GoatCounter «voto-<sistema>/<juego>/<grupo>/<respuesta>», una sola vez por navegador, traducción y
+# pregunta (web/listas.js). Al generar la web se leen las cifras (votos_fichas) y la tarjeta las enseña cuando una
+# pregunta tiene VOTOS_MIN respuestas o más. Como los favoritos, las cifras nunca bajan (votos.json publicado).
+VOTOS_MIN = 3
+VOTOS_DESDE = '2026-12-13T00:00:00Z'
+VOTOS = {}  # {'<sistema>/<juego>/<grupo>': {respuesta: veces}}, lo rellena main()
+PREGUNTAS_VOTO = (
+    ('jugado', '¿Has jugado con {esta}?', (('rato', 'Un rato'), ('mitad', 'Más de la mitad'), ('terminada', 'La terminé'))),
+    ('fallos', '¿Encontraste fallos?', (('ninguno', 'Ninguno'), ('textos', 'Textos sin traducir o raros'),
+                                         ('cuelga', 'Se cuelga o se traba'))),
+)
+RESPUESTAS_VOTO = {r for _, _, rs in PREGUNTAS_VOTO for r, _ in rs}
+
+
+def clave_voto(ruta, grupo):
+    """«<sistema>/<juego>/<grupo>»: la traducción de un grupo en una ficha."""
+    return ruta.removeprefix('juego/').strip('/') + '/' + (slug(grupo) if grupo.strip() else 'sin-autor')
+
+
+def votos_fichas():
+    """Respuestas de los jugadores desde VOTOS_DESDE, de la API de GoatCounter: {clave_voto: {respuesta: veces}}. Igual
+    que favoritos_fichas(): se recorren las rutas para sacar las de los eventos «voto-…» y se piden sus cifras de 100 en
+    100. Sin clave, o si la API falla, devuelve {}."""
+    if not (os.environ.get('GOATCOUNTER_TOKEN', '').strip() and GOATCOUNTER):
+        return {}
+    from datetime import datetime, timezone
+    ids, despues = {}, 0
+    for _ in range(500):
+        datos = api_goatcounter('paths', {'limit': 200, 'after': despues} if despues else {'limit': 200}, 'las rutas')
+        if datos is None:
+            return {}
+        rutas = datos.get('paths') or []
+        for p in rutas:
+            nombre = (p.get('path') or '').strip('/')
+            if p.get('event') and nombre.startswith('voto-') and p.get('id'):
+                clave, _, resp = nombre.removeprefix('voto-').rpartition('/')
+                if resp in RESPUESTAS_VOTO and clave.count('/') == 2:
+                    ids[p['id']] = (clave, resp)
+        if not datos.get('more') or not rutas or rutas[-1].get('id', 0) <= despues:
+            break
+        despues = rutas[-1]['id']
+    votos, lista = {}, sorted(ids)
+    fin = hora_api(datetime.now(timezone.utc))
+    for i in range(0, len(lista), 100):
+        datos = api_goatcounter('stats/hits', {'start': VOTOS_DESDE, 'end': fin, 'limit': 100,
+                                               'include_paths': ','.join(map(str, lista[i:i + 100]))}, 'los votos')
+        if datos is None:
+            return {}
+        for h in datos.get('hits') or []:
+            if h.get('path_id') in ids:
+                clave, resp = ids[h['path_id']]
+                d = votos.setdefault(clave, {})
+                d[resp] = d.get(resp, 0) + int(h.get('count') or 0)
+    print(f'votos de GoatCounter: {len(votos)} traducciones con respuestas desde {VOTOS_DESDE}', file=sys.stderr)
+    return votos
+
+
+def votos_sin_bajar(nuevos, base, claves):
+    """Como favoritos_sin_bajar(): por traducción y respuesta, lo mayor entre votos.json publicado y GoatCounter. Las
+    claves de páginas movidas pasan a su ruta nueva. Solo quedan las traducciones que siguen en la web (claves)."""
+    import time, urllib.error, urllib.request
+    publicados = {}
+    for intento in range(3):
+        try:
+            pet = urllib.request.Request(base + 'votos.json', headers={'User-Agent': 'BibliotecaTraducciones-web'})
+            with urllib.request.urlopen(pet, timeout=30) as r:
+                d = json.load(r)
+            if isinstance(d, dict):
+                publicados = d
+            break
+        except Exception as ex:
+            if isinstance(ex, urllib.error.HTTPError) and ex.code == 404:
+                print('votos.json aún no está publicado: se empieza solo con GoatCounter', file=sys.stderr)
+                break
+            if intento == 2:
+                print(f'AVISO: no se pudo leer el votos.json publicado ({type(ex).__name__}); se sigue sin él', file=sys.stderr)
+            else:
+                time.sleep(5)
+
+    def movida(clave):
+        juego, _, grupo = clave.rpartition('/')
+        return ruta_actual('juego/' + juego + '/').removeprefix('juego/').strip('/') + '/' + grupo
+    out = {}
+    for fuente in (publicados, nuevos):
+        tmp = {}
+        for clave, d in fuente.items():
+            if not (isinstance(clave, str) and isinstance(d, dict)):
+                continue
+            c = movida(clave)
+            for resp, v in d.items():
+                if resp in RESPUESTAS_VOTO and type(v) is int and v > 0:
+                    tmp.setdefault(c, {})[resp] = tmp.get(c, {}).get(resp, 0) + v
+        for c, d in tmp.items():
+            for resp, v in d.items():
+                o = out.setdefault(c, {})
+                o[resp] = max(o.get(resp, 0), v)
+    out = {c: dict(sorted(d.items())) for c, d in out.items() if c in claves and d}
+    print(f'votos: {len(out)} traducciones con respuestas ({len(publicados)} leídas de la web publicada)', file=sys.stderr)
+    return out
+
+
+def votos_html(f, ruta):
+    """Las dos preguntas a los jugadores y, debajo de cada una, lo que han contestado (a partir de VOTOS_MIN)."""
+    if not ruta or perdida(f):
+        return ''
+    clave = clave_voto(ruta, f['grupo'])
+    hechos = VOTOS.get(clave, {})
+    esta = 'este doblaje' if doblaje(f) == 'doblaje' else 'esta traducción'
+    filas = []
+    for q, texto, resps in PREGUNTAS_VOTO:
+        botones = ''.join(f'<button type="button" class="chip" data-r="{r}">{e(t)}</button>' for r, t in resps)
+        total = sum(hechos.get(r, 0) for r, _ in resps)
+        dicen = ''
+        if total >= VOTOS_MIN:
+            partes = [f'{t}: {hechos[r]:,}'.replace(',', '.') for r, t in resps if hechos.get(r)]
+            dicen = (f'<p class="voto-dicen">{total:,} {"jugador ha" if total == 1 else "jugadores han"} contestado. '
+                     .replace(',', '.') + ' · '.join(e(p) for p in partes) + '</p>')
+        filas.append(f'<div class="voto-q" data-q="{q}"><p class="voto-p">{e(texto.format(esta=esta))}</p>'
+                     f'<div class="voto-r">{botones}</div>{dicen}</div>')
+    return (f'<div class="voto" data-voto="{e(clave)}"><p class="eti-autor">Lo que dicen los jugadores</p>'
+            + ''.join(filas) + '<p class="voto-gracias suave" hidden></p></div>')
+
+
 def favoritos_con_base(nuevos):
     """La cifra de partida de cada juego (web/favoritos_base.json, {ruta: veces} hasta FAVORITOS_DESDE) más lo que ha
     contado GoatCounter desde entonces (nuevos)."""
@@ -2967,6 +3094,7 @@ def main():
         RUTAS_GRUPO[n] = ruta
     REDIRIGIR.update({v: n for v, n in redirecciones_tsv().items() if v not in REDIRIGIR})
     ctx['favs'] = favoritos_sin_bajar(con_movidas(favoritos_con_base(favoritos_fichas())), base, {g['ruta'] for g in juegos})
+    VOTOS.update(votos_sin_bajar(votos_fichas(), base, {clave_voto(g['ruta'], f['grupo']) for g in juegos for f in g['filas']}))
     sels = selecciones(juegos, sysn, con_movidas(visitas_fichas()), ctx['favs'])
     altas, act = fechas_alta(), actualizadas()
     for f in filas:
@@ -3036,6 +3164,7 @@ def main():
     escribir(salida, 'catalogo/index.html', miles(pagina_catalogo(por_sis, sysn, base, n_trad, n_juegos, filas)))
     escribir(salida, 'novedades/index.html', miles(pagina_novedades(dias, filas, sysn, base)))
     escribir(salida, 'novedades.xml', feed_novedades(dias_publicas, sysn, base))
+    escribir(salida, 'votos.json', json.dumps(dict(sorted(VOTOS.items())), ensure_ascii=False, separators=(',', ':')))
     escribir(salida, 'favoritos.json', json.dumps(dict(sorted(ctx['favs'].items())), ensure_ascii=False, separators=(',', ':')))
     escribir(salida, 'doblajes/index.html', miles(pagina_doblajes(filas, sysn, base)))
     escribir(salida, 'grupos/index.html', miles(pagina_grupos(grupos, base)))

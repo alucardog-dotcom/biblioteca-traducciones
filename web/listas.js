@@ -281,8 +281,65 @@
     cerrarPregunta();
   }
 
+  // ---------------------------------------------------------------- lo que dicen los jugadores
+  // Dos preguntas en cada traducción de la ficha (tools/web.py, votos_html): hasta dónde has jugado con ella y si
+  // encontraste fallos. Cada respuesta es el evento anónimo «voto-<sistema>/<juego>/<grupo>/<respuesta>» de
+  // GoatCounter, una sola vez por navegador, traducción y pregunta. La web suma las cifras cada día (votos_fichas).
+  const VOTADOS = 'votos-dados';
+  function votados() {
+    try {
+      const v = JSON.parse(localStorage.getItem(VOTADOS) || '{}');
+      if (v && typeof v === 'object' && !Array.isArray(v)) return v;
+    } catch (e) { }
+    return {};
+  }
+  function marcarVotos() {
+    const v = votados();
+    document.querySelectorAll('.voto[data-voto]').forEach(c => {
+      c.querySelectorAll('.voto-q').forEach(q => {
+        const r = v[c.dataset.voto + '|' + q.dataset.q];
+        q.classList.toggle('hecho', !!r);
+        q.querySelectorAll('button[data-r]').forEach(b => {
+          b.setAttribute('aria-pressed', b.dataset.r === r);
+          b.disabled = !!r;
+        });
+      });
+    });
+  }
+  function votar(b) {
+    const c = b.closest('.voto[data-voto]'), q = b.closest('.voto-q');
+    if (!c || !q) return;
+    const k = c.dataset.voto + '|' + q.dataset.q, v = votados();
+    if (v[k]) return;
+    const gc = window.goatcounter, g = c.querySelector('.voto-gracias');
+    if (!gc || typeof gc.count !== 'function') {
+      g.textContent = 'No se ha podido enviar tu respuesta: puede que un bloqueador de anuncios lo impida.';
+      g.hidden = false;
+      return;
+    }
+    gc.count({path: 'voto-' + c.dataset.voto + '/' + b.dataset.r, title: b.textContent, event: true});
+    v[k] = b.dataset.r;
+    try { localStorage.setItem(VOTADOS, JSON.stringify(v)); } catch (e) { }
+    marcarVotos();
+    g.textContent = '¡Gracias! Tu respuesta se suma a la ficha en un día como mucho.';
+    if (b.dataset.r === 'textos' || b.dataset.r === 'cuelga') {
+      const a = document.querySelector('.juego-acciones a[href^="mailto:"]');
+      if (a) {
+        g.append(' ¿Nos cuentas qué pasa y en qué parte? ');
+        const l = document.createElement('a');
+        l.href = a.href;
+        l.textContent = 'Avisar de un problema';
+        g.append(l);
+        g.append('; se lo haremos llegar a su autor si podemos.');
+      }
+    }
+    g.hidden = false;
+  }
+
   // ---------------------------------------------------------------- arranque
   document.addEventListener('click', e => {
+    const vb = e.target.closest('.voto button[data-r]');
+    if (vb) { votar(vb); return; }
     const b = e.target.closest('.fav');
     if (b) {
       e.preventDefault();
@@ -303,6 +360,7 @@
     favoritosInicio();
     pintarListas();
     marcar();
+    marcarVotos();
     setTimeout(contarPendientes, 3000);  // con tiempo para que cargue estadisticas.js, que va con async
     // Las tarjetas que pinta JavaScript más tarde (buscador, Mis juegos) también llevan corazón.
     let t = null;

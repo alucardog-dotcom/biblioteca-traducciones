@@ -139,6 +139,18 @@ main { display: block; max-width: var(--ancho); margin: 0 auto; padding: 0 var(-
 .trad .nota { margin: 0; color: var(--suave); font-size: 0.9rem; }
 .trad .nota a { overflow-wrap: anywhere; }
 .trad p.suave { margin: 0; }
+/* Lo que dicen los jugadores (13-12-2026): dos preguntas por traducción y, cuando hay bastantes, lo contestado. */
+.voto { border-top: 1px solid var(--linea); padding-top: 12px; display: grid; gap: 10px; }
+.voto .eti-autor { margin: 0; color: var(--suave); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.voto-q { display: grid; gap: 6px; }
+.voto-p { margin: 0; font-size: 0.93rem; }
+.voto-r { display: flex; flex-wrap: wrap; gap: 6px; }
+.voto-r button { background: none; cursor: pointer; font-family: var(--sans); }
+.voto-r button:hover:not(:disabled) { color: var(--texto); border-color: var(--suave); }
+.voto-r button:disabled { cursor: default; opacity: 0.55; }
+.voto-r button[aria-pressed="true"] { opacity: 1; color: var(--texto); border-color: var(--rojo-2); }
+.voto-dicen { margin: 0; font-size: 0.88rem; color: var(--suave); }
+.trad p.voto-gracias { font-size: 0.88rem; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { font-size: 0.75rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--linea); color: var(--suave); }
 .chip.ok { color: var(--verde); border-color: rgba(95, 211, 154, 0.4); }
