@@ -1,0 +1,7 @@
+# Ajustes de «Lo que dicen los jugadores» (tools/web.py, votos_ajustados). Una línea por ajuste, separada con tabuladores:
+# clave	respuesta	acción	motivo
+# clave: <sistema>/<juego>/<grupo>, como en votos.json (p. ej. gba/shantae-advance-risky-revolution/newoldgames).
+# respuesta: rato, mitad, terminada, ninguno, textos o cuelga.
+# acción: «restar N» (quita N votos falsos), «cero» (quita todos, también los que lleguen) o «confirmar» (enseña
+# «Se cuelga o se traba» de esa traducción, que no sale en la ficha hasta que se comprueba).
+# votos.json guarda las cifras sin ajustar: para deshacer un ajuste, borra su línea.

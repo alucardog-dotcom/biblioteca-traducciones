@@ -2414,7 +2414,13 @@ def favoritos_fichas():
 # pregunta tiene VOTOS_MIN respuestas o más. Como los favoritos, las cifras nunca bajan (votos.json publicado).
 VOTOS_MIN = 3
 VOTOS_DESDE = '2026-12-13T00:00:00Z'
-VOTOS = {}  # {'<sistema>/<juego>/<grupo>': {respuesta: veces}}, lo rellena main()
+VOTOS_CRUDOS = {}  # {'<sistema>/<juego>/<grupo>': {respuesta: veces}}, tal como llegan: van a votos.json
+VOTOS = {}  # los mismos, con web/votos_ajustes.tsv aplicado: lo que enseñan las fichas (lo rellena main())
+# «Se cuelga o se traba» no sale en la ficha hasta que se comprueba (para que nadie hunda una traducción con votos
+# falsos): esos votos llegan al informe diario de estadísticas (estadisticas.py votos) y se confirman en
+# web/votos_ajustes.tsv.
+VOTOS_SIN_CONFIRMAR = {'cuelga'}
+VOTOS_CONFIRMADOS = set()  # {(clave, respuesta)}
 PREGUNTAS_VOTO = (
     ('jugado', '¿Has jugado con {esta}?', (('rato', 'Un rato'), ('mitad', 'Más de la mitad'), ('terminada', 'La terminé'))),
     ('fallos', '¿Encontraste fallos?', (('ninguno', 'Ninguno'), ('textos', 'Textos sin traducir o raros'),
@@ -2510,6 +2516,36 @@ def votos_sin_bajar(nuevos, base, claves):
     return out
 
 
+def votos_ajustados(crudos):
+    """Aplica web/votos_ajustes.tsv a las cifras crudas. Cada línea: clave<TAB>respuesta<TAB>acción<TAB>motivo, con
+    acción «restar N» (quita N votos falsos; si llegan más después, se ven), «cero» (quita todos los de esa respuesta,
+    también los que lleguen) o «confirmar» (enseña «Se cuelga o se traba» de esa traducción, ya comprobado). Las
+    líneas con # se saltan. votos.json guarda las crudas, así que un ajuste se puede deshacer borrando su línea."""
+    out = {c: dict(d) for c, d in crudos.items()}
+    ruta = os.path.join(WEB, 'votos_ajustes.tsv')
+    if not os.path.isfile(ruta):
+        return out
+    for n, l in enumerate(open(ruta, encoding='utf-8-sig'), 1):
+        if not l.strip() or l.startswith('#'):
+            continue
+        p = [x.strip() for x in l.rstrip('\n').split('\t')]
+        if len(p) < 3 or p[1] not in RESPUESTAS_VOTO:
+            print(f'AVISO: votos_ajustes.tsv, línea {n} sin entender: {l.strip()[:80]}', file=sys.stderr)
+            continue
+        clave, resp, accion = p[0], p[1], p[2].lower()
+        if accion == 'confirmar':
+            VOTOS_CONFIRMADOS.add((clave, resp))
+        elif accion == 'cero':
+            out.get(clave, {}).pop(resp, None)
+        elif accion.startswith('restar ') and accion[7:].strip().isdigit():
+            d = out.get(clave, {})
+            if resp in d:
+                d[resp] = max(0, d[resp] - int(accion[7:]))
+        else:
+            print(f'AVISO: votos_ajustes.tsv, línea {n}: acción desconocida «{p[2]}»', file=sys.stderr)
+    return {c: {r: v for r, v in d.items() if v > 0} for c, d in out.items() if any(v > 0 for v in d.values())}
+
+
 def votos_html(f, ruta):
     """Las dos preguntas a los jugadores y, debajo de cada una, lo que han contestado (a partir de VOTOS_MIN)."""
     if not ruta or perdida(f):
@@ -2520,10 +2556,11 @@ def votos_html(f, ruta):
     filas = []
     for q, texto, resps in PREGUNTAS_VOTO:
         botones = ''.join(f'<button type="button" class="chip" data-r="{r}">{e(t)}</button>' for r, t in resps)
-        total = sum(hechos.get(r, 0) for r, _ in resps)
+        visibles = [(r, t) for r, t in resps if r not in VOTOS_SIN_CONFIRMAR or (clave, r) in VOTOS_CONFIRMADOS]
+        total = sum(hechos.get(r, 0) for r, _ in visibles)
         dicen = ''
         if total >= VOTOS_MIN:
-            partes = [f'{t}: {hechos[r]:,}'.replace(',', '.') for r, t in resps if hechos.get(r)]
+            partes = [f'{t}: {hechos[r]:,}'.replace(',', '.') for r, t in visibles if hechos.get(r)]
             dicen = (f'<p class="voto-dicen">{total:,} {"jugador ha" if total == 1 else "jugadores han"} contestado. '
                      .replace(',', '.') + ' · '.join(e(p) for p in partes) + '</p>')
         filas.append(f'<div class="voto-q" data-q="{q}"><p class="voto-p">{e(texto.format(esta=esta))}</p>'
@@ -3094,7 +3131,8 @@ def main():
         RUTAS_GRUPO[n] = ruta
     REDIRIGIR.update({v: n for v, n in redirecciones_tsv().items() if v not in REDIRIGIR})
     ctx['favs'] = favoritos_sin_bajar(con_movidas(favoritos_con_base(favoritos_fichas())), base, {g['ruta'] for g in juegos})
-    VOTOS.update(votos_sin_bajar(votos_fichas(), base, {clave_voto(g['ruta'], f['grupo']) for g in juegos for f in g['filas']}))
+    VOTOS_CRUDOS.update(votos_sin_bajar(votos_fichas(), base, {clave_voto(g['ruta'], f['grupo']) for g in juegos for f in g['filas']}))
+    VOTOS.update(votos_ajustados(VOTOS_CRUDOS))
     sels = selecciones(juegos, sysn, con_movidas(visitas_fichas()), ctx['favs'])
     altas, act = fechas_alta(), actualizadas()
     for f in filas:
@@ -3164,7 +3202,7 @@ def main():
     escribir(salida, 'catalogo/index.html', miles(pagina_catalogo(por_sis, sysn, base, n_trad, n_juegos, filas)))
     escribir(salida, 'novedades/index.html', miles(pagina_novedades(dias, filas, sysn, base)))
     escribir(salida, 'novedades.xml', feed_novedades(dias_publicas, sysn, base))
-    escribir(salida, 'votos.json', json.dumps(dict(sorted(VOTOS.items())), ensure_ascii=False, separators=(',', ':')))
+    escribir(salida, 'votos.json', json.dumps(dict(sorted(VOTOS_CRUDOS.items())), ensure_ascii=False, separators=(',', ':')))
     escribir(salida, 'favoritos.json', json.dumps(dict(sorted(ctx['favs'].items())), ensure_ascii=False, separators=(',', ':')))
     escribir(salida, 'doblajes/index.html', miles(pagina_doblajes(filas, sysn, base)))
     escribir(salida, 'grupos/index.html', miles(pagina_grupos(grupos, base)))
