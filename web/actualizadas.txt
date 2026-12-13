@@ -31,7 +31,6 @@ psvita|Time Travelers|alexen64bits|2026-11-25
 3ds|Shin Megami Tensei: Strange Journey Redux|alexen64bits|2026-11-27
 3ds|MonHun Nikki: Poka Poka Airou Mura DX|ramiro634|2026-11-27
 megadrive|Mazin Saga: Mutant Fighter|FuchikomaRed|2026-11-27
-nds|Dramatic Dungeon: Sakura Taisen – Kimi Aru ga Tame|alexen64bits|2026-11-28
 ps2|Tales of Rebirth|JinK|2026-11-28
 psx|Athena: Awakening from the Ordinary Life|Biblioteca de traducciones|2026-11-29
 psx|Tenkuu no Escaflowne|Biblioteca de traducciones|2026-12-01
@@ -108,7 +107,6 @@ gba|Pokemon Lazarus|SeCaVa|2026-12-13
 gba|Pokemon Unbound|SeCaVa|2026-12-13
 gba|Pokémon SoulGold|SeCaVa|2026-12-13
 ps2|Shadow Hearts|Alesssro|2026-12-13
-gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-13
 gba|Pokemon Radical Red|SeCaVa|2026-12-13
 pc|Darkest Dungeon (mejora de traducción)|InF3RNo (Crinlorite)|2026-12-13
 nds|ASH: Archaic Sealed Heat|Alesssro|2026-12-14
@@ -119,3 +117,6 @@ nds|Tales of the Tempest|Alesssro|2026-12-14
 nds|Valkyrie Profile: Covenant of the Plume|Alesssro|2026-12-14
 pc|Am I Nima|Fazzerr|2026-12-14
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-14
+psp|Kurohyou: Ryu ga Gotoku Shinshou|alexen64bits|2026-12-14
+gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-14
+nds|Dramatic Dungeon: Sakura Taisen – Kimi Aru ga Tame|alexen64bits|2026-12-14
