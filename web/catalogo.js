@@ -66,13 +66,18 @@
   let letra = '';
   const inicial = n => { const c = n.replace(/^[^a-z0-9]+/, '').charAt(0); return c >= 'a' && c <= 'z' ? c : '#'; };
 
+  // Una palabra de 4 letras o más vale también escrita junta: «megaman» encuentra «Mega Man», «spiderman» encuentra
+  // «Spider-Man» y «xmen», «X-Men». Las cortas no, para no casar trozos de dos palabras («aman» en «mega man»).
+  const junto = t => t.replace(/[^a-z0-9]+/g, '');
+  const casa = (p, t, tj) => t.includes(p) || (p.length >= 4 && tj.includes(p));
+
   function filtrar() {
     const palabras = norm(q.value).split(/[^a-z0-9]+/).filter(Boolean);
     ocultos = 0;
     hallados = juegos.filter(j => {
       if (s.value && j[1] !== s.value) return false;
       if (letra && j.l !== letra) return false;
-      if (!palabras.every(p => j.t.includes(p))) return false;
+      if (!palabras.every(p => casa(p, j.t, j.tj))) return false;
       const b = j[7] || 0;
       if ((filtro.directa && !j[4]) || (filtro.completa && !(b & 1)) || (tipo === 'sinia' && !(b & 2)) || (tipo === 'conia' && !(b & 256)) || (filtro.steam && !(b & 4)) || (filtro.latino && !(b & 16)) || (filtro.catalan && !(b & 128)) || (filtro.doblaje && !(b & 32)) || (filtro.logros && !(b & 64))) return false;
       if (!verAdultos && (b & 8)) { ocultos++; return false; }
@@ -82,7 +87,9 @@
     // alguna traducción que no es de IA, y los que más traducciones tienen. Sin búsqueda, los de solo IA van al final.
     const manual = j => (j[7] || 0) & 2 ? 1 : 0;
     if (palabras.length) {
-      const enTitulo = j => palabras.every(p => j.n.includes(p)) ? 1 : 0;
+      // Delante, los que tienen la búsqueda tal cual en el título; luego, escrita junta («megaman»), que puede casar
+      // de rebote con dos palabras seguidas («aman» en «mega man»).
+      const enTitulo = j => palabras.every(p => j.n.includes(p)) ? 2 : palabras.every(p => casa(p, j.n, j.nj)) ? 1 : 0;
       hallados.sort((a, b) => enTitulo(b) - enTitulo(a) || manual(b) - manual(a) || b[3] - a[3]);
     } else if (!letra) {
       hallados.sort((a, b) => manual(b) - manual(a));
@@ -142,7 +149,10 @@
   fetch('juegos.json')
     .then(r => r.json())
     .then(d => {
-      juegos = d.map(j => Object.assign(j, {n: norm(j[0]), l: inicial(norm(j[0])), t: norm(j[0]) + ' ' + j[5]}));
+      juegos = d.map(j => {
+        const n = norm(j[0]), t = n + ' ' + j[5];
+        return Object.assign(j, {n, l: inicial(n), t, nj: junto(n), tj: junto(t)});
+      });
       filtrar();
     })
     .catch(() => { cuenta.textContent = 'No se pudo cargar el catálogo. Recarga la página.'; });
