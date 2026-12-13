@@ -2368,41 +2368,57 @@ def visitas_fichas():
     return visitas
 
 
-def favoritos_fichas():
+def eventos_por_nombre(nombres, desde, que):
+    """Cuántas veces ha pasado cada evento de GoatCounter desde «desde»: {nombre: veces}, solo los que tienen alguna.
+    Se piden por nombre exacto (/stats/hits con path_by_name e include_paths), en tandas. Así no hace falta recorrer
+    /paths, que ordena por nombre y no se puede paginar con su cursor por ID: se saltaba rutas y la web perdía votos y
+    favoritos (13-12-2026). Una tanda que falla (por ejemplo, por una dirección demasiado larga) o que trae más de 100
+    eventos con cifras se parte en dos. Devuelve None si la API no responde."""
+    from datetime import datetime, timezone
+    fin = hora_api(datetime.now(timezone.utc))
+    veces, pendientes = {}, []
+    lista = sorted({n.lower() for n in nombres if n and ',' not in n})
+    for i in range(0, len(lista), EVENTOS_TANDA):
+        pendientes.append(lista[i:i + EVENTOS_TANDA])
+    while pendientes:
+        tanda = pendientes.pop()
+        datos = api_goatcounter('stats/hits', {'start': desde, 'end': fin, 'limit': 100, 'path_by_name': 'true',
+                                               'include_paths': ','.join(tanda)}, que)
+        if datos is None or datos.get('more'):
+            if len(tanda) <= 20:
+                return None
+            pendientes += [tanda[:len(tanda) // 2], tanda[len(tanda) // 2:]]
+            continue
+        for h in datos.get('hits') or []:
+            nombre = (h.get('path') or '').strip('/').lower()
+            if h.get('event') and nombre in tanda:
+                veces[nombre] = veces.get(nombre, 0) + int(h.get('count') or 0)
+    return veces
+
+
+EVENTOS_TANDA = 250  # nombres por petición (unos 15 KB de dirección)
+
+
+def favoritos_fichas(rutas):
     """Cuántas veces se ha guardado cada juego en Favoritos desde FAVORITOS_DESDE, de la API de GoatCounter:
     {ruta: veces}. web/listas.js manda el evento «favorito-<sistema>/<juego>» una sola vez por navegador y juego, y
-    GoatCounter da los visitantes de cada evento. La API no filtra por nombre, así que primero se recorren las rutas
-    del sitio (/paths, sin cifras) para sacar las de esos eventos, y luego se piden sus cifras de 100 en 100
-    (/stats/hits con include_paths). Sin clave, o si la API falla, devuelve {} y las fichas no dicen nada."""
+    GoatCounter da los visitantes de cada evento. Se piden por nombre los de todas las rutas de juego (las de hoy y
+    las que se movieron, que pasa con_movidas() a su ruta nueva). Sin clave, o si la API falla, devuelve {} y las
+    fichas se quedan con lo publicado."""
     if not (os.environ.get('GOATCOUNTER_TOKEN', '').strip() and GOATCOUNTER):
         return {}
-    from datetime import datetime, timezone
-    ids, despues = {}, 0
-    for _ in range(500):  # páginas de 200 rutas, por orden de ID
-        datos = api_goatcounter('paths', {'limit': 200, 'after': despues} if despues else {'limit': 200}, 'las rutas')
-        if datos is None:
-            return {}
-        rutas = datos.get('paths') or []
-        for p in rutas:
-            nombre = (p.get('path') or '').strip('/')
-            if p.get('event') and nombre.startswith('favorito-') and p.get('id'):
-                ids[p['id']] = 'juego/' + nombre.removeprefix('favorito-').strip('/') + '/'
-        if not datos.get('more') or not rutas or rutas[-1].get('id', 0) <= despues:
-            break
-        despues = rutas[-1]['id']
-    veces, lista = {}, sorted(ids)
-    fin = hora_api(datetime.now(timezone.utc))
-    for i in range(0, len(lista), 100):
-        datos = api_goatcounter('stats/hits', {'start': FAVORITOS_DESDE, 'end': fin, 'limit': 100,
-                                               'include_paths': ','.join(map(str, lista[i:i + 100]))}, 'los favoritos')
-        if datos is None:
-            return {}
-        for h in datos.get('hits') or []:
-            ruta = ids.get(h.get('path_id'))
-            if ruta:
-                veces[ruta] = veces.get(ruta, 0) + int(h.get('count') or 0)
+    nombres = {'favorito-' + r.removeprefix('juego/').strip('/'): r for r in rutas if r.startswith('juego/')}
+    leidos = eventos_por_nombre(nombres, FAVORITOS_DESDE, 'los favoritos')
+    if leidos is None:
+        return {}
+    veces = {}
+    for n, v in leidos.items():
+        r = nombres.get(n)
+        if r:
+            veces[r] = veces.get(r, 0) + v
     print(f'favoritos de GoatCounter: {len(veces)} juegos guardados en Favoritos desde {FAVORITOS_DESDE}, '
-          f'{sum(1 for v in veces.values() if v >= FAVORITOS_MIN)} con {FAVORITOS_MIN} o más', file=sys.stderr)
+          f'{sum(1 for v in veces.values() if v >= FAVORITOS_MIN)} con {FAVORITOS_MIN} o más '
+          f'({len(nombres)} rutas preguntadas)', file=sys.stderr)
     return veces
 
 
@@ -2434,43 +2450,25 @@ def clave_voto(ruta, grupo):
     return ruta.removeprefix('juego/').strip('/') + '/' + (slug(grupo) if grupo.strip() else 'sin-autor')
 
 
-def votos_fichas():
+def votos_fichas(claves):
     """Respuestas de los jugadores desde VOTOS_DESDE, de la API de GoatCounter: {clave_voto: {respuesta: veces}}. Igual
-    que favoritos_fichas(): se recorren las rutas para sacar las de los eventos «voto-…» y se piden sus cifras de 100 en
-    100. Sin clave, o si la API falla, devuelve {}."""
+    que favoritos_fichas(): se piden por nombre los eventos «voto-<clave>/<respuesta>» de todas las traducciones
+    (claves) y todas las respuestas. Sin clave, o si la API falla, devuelve {}."""
     if not (os.environ.get('GOATCOUNTER_TOKEN', '').strip() and GOATCOUNTER):
         return {}
-    from datetime import datetime, timezone
-    ids, despues = {}, 0
-    for _ in range(500):
-        datos = api_goatcounter('paths', {'limit': 200, 'after': despues} if despues else {'limit': 200}, 'las rutas')
-        if datos is None:
-            return {}
-        rutas = datos.get('paths') or []
-        for p in rutas:
-            nombre = (p.get('path') or '').strip('/')
-            if p.get('event') and nombre.startswith('voto-') and p.get('id'):
-                clave, _, resp = nombre.removeprefix('voto-').rpartition('/')
-                if resp in RESPUESTAS_VOTO and clave.count('/') == 2:
-                    ids[p['id']] = (clave, resp)
-        if not datos.get('more') or not rutas or rutas[-1].get('id', 0) <= despues:
-            break
-        despues = rutas[-1]['id']
-    votos, lista = {}, sorted(ids)
-    fin = hora_api(datetime.now(timezone.utc))
-    for i in range(0, len(lista), 100):
-        datos = api_goatcounter('stats/hits', {'start': VOTOS_DESDE, 'end': fin, 'limit': 100,
-                                               'include_paths': ','.join(map(str, lista[i:i + 100]))}, 'los votos')
-        if datos is None:
-            return {}
-        for h in datos.get('hits') or []:
-            if h.get('path_id') in ids:
-                clave, resp = ids[h['path_id']]
-                d = votos.setdefault(clave, {})
-                d[resp] = d.get(resp, 0) + int(h.get('count') or 0)
-    print(f'votos de GoatCounter: {len(votos)} traducciones con respuestas desde {VOTOS_DESDE}', file=sys.stderr)
+    nombres = {f'voto-{c}/{r}'.lower(): (c, r) for c in claves for r in RESPUESTAS_VOTO}
+    leidos = eventos_por_nombre(nombres, VOTOS_DESDE, 'los votos')
+    if leidos is None:
+        return {}
+    votos = {}
+    for n, v in leidos.items():
+        if n in nombres:
+            clave, resp = nombres[n]
+            d = votos.setdefault(clave, {})
+            d[resp] = d.get(resp, 0) + v
+    print(f'votos de GoatCounter: {len(votos)} traducciones con {sum(sum(d.values()) for d in votos.values())} '
+          f'respuestas desde {VOTOS_DESDE} ({len(nombres)} nombres preguntados)', file=sys.stderr)
     return votos
-
 
 def votos_sin_bajar(nuevos, base, claves):
     """Como favoritos_sin_bajar(): por traducción y respuesta, lo mayor entre votos.json publicado y GoatCounter. Las
@@ -3130,8 +3128,10 @@ def main():
             k += 1
         RUTAS_GRUPO[n] = ruta
     REDIRIGIR.update({v: n for v, n in redirecciones_tsv().items() if v not in REDIRIGIR})
-    ctx['favs'] = favoritos_sin_bajar(con_movidas(favoritos_con_base(favoritos_fichas())), base, {g['ruta'] for g in juegos})
-    VOTOS_CRUDOS.update(votos_sin_bajar(votos_fichas(), base, {clave_voto(g['ruta'], f['grupo']) for g in juegos for f in g['filas']}))
+    rutas_fav = {g['ruta'] for g in juegos} | {v for v in REDIRIGIR if v.startswith('juego/')}
+    ctx['favs'] = favoritos_sin_bajar(con_movidas(favoritos_con_base(favoritos_fichas(rutas_fav))), base, {g['ruta'] for g in juegos})
+    claves_voto = {clave_voto(g['ruta'], f['grupo']) for g in juegos for f in g['filas']}
+    VOTOS_CRUDOS.update(votos_sin_bajar(votos_fichas(claves_voto), base, claves_voto))
     VOTOS.update(votos_ajustados(VOTOS_CRUDOS))
     sels = selecciones(juegos, sysn, con_movidas(visitas_fichas()), ctx['favs'])
     altas, act = fechas_alta(), actualizadas()
