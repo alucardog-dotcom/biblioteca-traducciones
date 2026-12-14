@@ -302,8 +302,19 @@
         q.querySelectorAll('button[data-r]').forEach(b => {
           b.setAttribute('aria-pressed', b.dataset.r === r);
           b.disabled = !!r;
+          let s = b.querySelector('.voto-mia');
+          if (b.dataset.r === r && !s) {
+            s = document.createElement('span');
+            s.className = 'sr voto-mia';
+            s.textContent = ' (tu respuesta)';
+            b.querySelector('.voto-t').append(s);
+          }
         });
       });
+      // Pie: invitación mientras falte alguna pregunta por contestar; si ya están las dos, las gracias.
+      const g = c.querySelector('.voto-gracias');
+      if (g && !g.dataset.fijo && c.querySelectorAll('.voto-q:not(.hecho)').length === 0)
+        g.textContent = '¡Gracias por contestar!';
     });
   }
   function votar(b) {
@@ -314,13 +325,13 @@
     const gc = window.goatcounter, g = c.querySelector('.voto-gracias');
     if (!gc || typeof gc.count !== 'function') {
       g.textContent = 'No se ha podido enviar tu respuesta: puede que un bloqueador de anuncios lo impida.';
-      g.hidden = false;
       return;
     }
     gc.count({path: 'voto-' + c.dataset.voto + '/' + b.dataset.r, title: b.textContent, event: true});
     v[k] = b.dataset.r;
     try { localStorage.setItem(VOTADOS, JSON.stringify(v)); } catch (e) { }
     marcarVotos();
+    g.dataset.fijo = '1';
     g.textContent = '¡Gracias! Tu respuesta se suma a la ficha en un día como mucho.';
     if (b.dataset.r === 'textos' || b.dataset.r === 'cuelga') {
       const a = document.querySelector('.juego-acciones a[href^="mailto:"]');
@@ -333,7 +344,6 @@
         g.append('; se lo haremos llegar a su autor si podemos.');
       }
     }
-    g.hidden = false;
   }
 
   // ---------------------------------------------------------------- arranque

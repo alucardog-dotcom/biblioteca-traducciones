@@ -2545,27 +2545,42 @@ def votos_ajustados(crudos):
 
 
 def votos_html(f, ruta):
-    """Las dos preguntas a los jugadores y, debajo de cada una, lo que han contestado (a partir de VOTOS_MIN)."""
+    """«Lo que dicen los jugadores» como una encuesta (14-12-2026: antes el botón de la respuesta propia, relleno,
+    parecía el veredicto de la ficha). Cada respuesta es una fila que se pulsa para votar, con su cifra a la derecha y
+    una barra de fondo según su parte del total de la pregunta; el total va junto a la pregunta. Con menos de
+    VOTOS_MIN respuestas, las mismas filas sin cifras ni barras. Las respuestas de VOTOS_SIN_CONFIRMAR no enseñan cifra
+    ni barra ni cuentan en el total hasta que se confirman. La respuesta propia la marca web/listas.js."""
     if not ruta or perdida(f):
         return ''
     clave = clave_voto(ruta, f['grupo'])
     hechos = VOTOS.get(clave, {})
     esta = 'este doblaje' if doblaje(f) == 'doblaje' else 'esta traducción'
+    num = lambda n: f'{n:,}'.replace(',', '.')
     filas = []
     for q, texto, resps in PREGUNTAS_VOTO:
-        botones = ''.join(f'<button type="button" class="chip" data-r="{r}">{e(t)}</button>' for r, t in resps)
-        visibles = [(r, t) for r, t in resps if r not in VOTOS_SIN_CONFIRMAR or (clave, r) in VOTOS_CONFIRMADOS]
-        total = sum(hechos.get(r, 0) for r, _ in visibles)
-        dicen = ''
-        if total >= VOTOS_MIN:
-            partes = [f'{t}: {hechos[r]:,}'.replace(',', '.') for r, t in visibles if hechos.get(r)]
-            dicen = (f'<p class="voto-dicen">{total:,} {"jugador ha" if total == 1 else "jugadores han"} contestado. '
-                     .replace(',', '.') + ' · '.join(e(p) for p in partes) + '</p>')
-        filas.append(f'<div class="voto-q" data-q="{q}"><p class="voto-p">{e(texto.format(esta=esta))}</p>'
-                     f'<div class="voto-r">{botones}</div>{dicen}</div>')
+        visibles = {r for r, _ in resps if r not in VOTOS_SIN_CONFIRMAR or (clave, r) in VOTOS_CONFIRMADOS}
+        total = sum(hechos.get(r, 0) for r in visibles)
+        hay = total >= VOTOS_MIN
+        mayor = max((hechos.get(r, 0) for r in visibles), default=0)
+        botones = []
+        for r, t in resps:
+            n = hechos.get(r, 0) if r in visibles else 0
+            cifra, estilo, clase = '', '', 'voto-op'
+            if hay and r in visibles:
+                cifra = (f'<span class="voto-c">{num(n)}<span class="sr"> de {num(total)} '
+                         f'{"respuesta" if total == 1 else "respuestas"}</span></span>')
+                estilo = f' style="--p:{round(100 * n / total)}%"'
+                if n and n == mayor:
+                    clase += ' max'
+            botones.append(f'<button type="button" class="{clase}" data-r="{r}"{estilo}>'
+                           f'<span class="voto-t">{e(t)}</span>{cifra}</button>')
+        cuantas = (f' <span class="voto-n">{num(total)} {"respuesta" if total == 1 else "respuestas"}</span>'
+                   if hay else '')
+        filas.append(f'<div class="voto-q" data-q="{q}" role="group" aria-labelledby="vq-{e(clave)}-{q}">'
+                     f'<p class="voto-p" id="vq-{e(clave)}-{q}">{e(texto.format(esta=esta))}{cuantas}</p>'
+                     f'<div class="voto-r">{"".join(botones)}</div></div>')
     return (f'<div class="voto" data-voto="{e(clave)}"><p class="eti-autor">Lo que dicen los jugadores</p>'
-            + ''.join(filas) + '<p class="voto-gracias suave" hidden></p></div>')
-
+            + ''.join(filas) + '<p class="voto-gracias suave">¿La has jugado? Pulsa tu respuesta. Es anónimo.</p></div>')
 
 def favoritos_con_base(nuevos):
     """La cifra de partida de cada juego (web/favoritos_base.json, {ruta: veces} hasta FAVORITOS_DESDE) más lo que ha
