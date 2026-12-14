@@ -412,3 +412,12 @@ iframe.video, video.video { display: block; width: 100%; max-width: 640px; aspec
 .proy > a:hover b { color: var(--amarillo-t); }
 .proy .suave { font-size: 0.85rem; }
 html:not(.adultos) .proy[data-a18] { display: none; }
+
+/* «Úsala como una app en el móvil» (caja_instalar en tools/web.py, web/instalar.js): solo sale en el móvil y enseña
+   el botón o las instrucciones según el navegador (data-modo). */
+.instalar { margin-top: 20px; padding: 16px 18px; border: 1px solid rgba(226, 168, 0, 0.4); border-radius: 12px; background: var(--panel); }
+.instalar[hidden] { display: none; }
+.instalar p { margin: 0; }
+.instalar p + p { margin-top: 10px; }
+.instalar .instalar-boton, .instalar .instalar-ios, .instalar .instalar-manual { display: none; color: var(--suave); }
+.instalar[data-modo="boton"] .instalar-boton, .instalar[data-modo="ios"] .instalar-ios, .instalar[data-modo="manual"] .instalar-manual { display: block; }

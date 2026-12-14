@@ -1237,6 +1237,9 @@ def pagina(raiz, titulo, descripcion, ruta, cuerpo, base, imagen='img/vista-prev
 {extra}{f'<link rel="canonical" href="{e(canon)}">' if canonica else ''}
 <link rel="icon" href="{raiz}icono.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{raiz}apple-touch-icon.png">
+<link rel="manifest" href="{raiz}manifest.webmanifest">
+<meta name="theme-color" content="#0F131A">
+<meta name="apple-mobile-web-app-title" content="Traducciones">
 <link rel="stylesheet" href="{raiz}estilo.css">
 <link rel="alternate" type="application/atom+xml" title="Novedades del catálogo" href="{raiz}novedades.xml">
 <meta property="og:site_name" content="{SITIO}">
@@ -1277,6 +1280,7 @@ def pagina(raiz, titulo, descripcion, ruta, cuerpo, base, imagen='img/vista-prev
   </div>
 </footer>
 <script src="{raiz}listas.js" defer></script>
+<script src="{raiz}instalar.js" defer></script>
 {descargar_linux}{cuenta}</body>
 </html>
 '''
@@ -1934,6 +1938,7 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
         <a class="btn grande" href="{DESCARGA}">Todas las versiones</a>
       </div>
       <p class="suave">Gratis y de código libre · Windows 10 y 11 · Linux de 64 bits · versión {e(version)}</p>
+      {caja_instalar('El programa es para Windows y Linux, pero en el móvil la web hace lo básico: busca la traducción de tu juego y parchea tu ROM en el navegador. Instálala y la tendrás en la pantalla de inicio.')}
       <p class="suave">La versión para Linux es una AppImage, todavía experimental: dale permiso de ejecución y ábrela. De los juegos de PC encuentra los de Steam; GOG, Epic y RetroBat son solo de Windows.</p>
     </div>
   </section>
@@ -2989,12 +2994,25 @@ def parches_json(filas):
     return json.dumps(out, ensure_ascii=False, separators=(',', ':'))
 
 
+def caja_instalar(texto):
+    """El recuadro «Úsala como una app» (web/instalar.js): oculto, y solo sale en el móvil y fuera de la app instalada.
+    Con el botón «Instalar la app» donde el navegador lo ofrece (data-modo="boton"), o cómo hacerlo a mano en el
+    iPhone ("ios") y en los demás ("manual")."""
+    return f'''<div class="instalar" data-instalar hidden>
+  <p><b>Úsala como una app en el móvil.</b> {texto}</p>
+  <p class="instalar-boton"><button type="button" class="btn primario" data-instalar-boton>Instalar la app</button></p>
+  <p class="instalar-ios">En el iPhone: pulsa <b>Compartir</b> y luego <b>Añadir a pantalla de inicio</b>.</p>
+  <p class="instalar-manual">Abre el menú del navegador (⋮) y pulsa <b>Instalar app</b> o <b>Añadir a pantalla de inicio</b>.</p>
+</div>'''
+
+
 def pagina_parchear(base, sysn):
     raiz = '../'
     cuerpo = f'''<main>
 <p class="migas"><a href="{raiz}">Inicio</a> › Parchear en el navegador</p>
 <h1>Parchear ROMs en el navegador</h1>
 <p class="lede">Elige tu ROM o toda tu carpeta de juegos: la página reconoce cada juego por su CRC32, baja el parche de la web de sus autores y te da el juego traducido. Todo ocurre en tu navegador: tus juegos no se suben a ningún sitio.</p>
+{caja_instalar('Tendrás la Biblioteca en la pantalla de inicio y, en Android, podrás parchear una ROM compartiéndola desde tu gestor de archivos con «Biblioteca de traducciones».')}
 <div class="zona" id="zona">
   <input type="file" id="rom" aria-label="Tu ROM">
   <p>Arrastra aquí tu ROM (o un zip con ella) o <label for="rom" class="btn">elige el fichero</label></p>
@@ -3190,6 +3208,10 @@ def main():
     for nombre in ('motor.js', 'parchear.js'):
         shutil.copy(os.path.join(WEB, nombre), os.path.join(salida, 'parchear', nombre))
     shutil.copy(os.path.join(WEB, 'listas.js'), os.path.join(salida, 'listas.js'))
+    # La web como app en el móvil (PWA, 14-12-2026): el manifiesto, el service worker (tiene que ir en la raíz para
+    # valer en toda la web), el script que lo pone en marcha y los iconos de la pantalla de inicio.
+    for nombre in ('manifest.webmanifest', 'sw.js', 'instalar.js', 'icono-192.png', 'icono-512.png', 'icono-maskable-512.png'):
+        shutil.copy(os.path.join(WEB, nombre), os.path.join(salida, nombre))
     if dominio:
         shutil.copy(cname, os.path.join(salida, 'CNAME'))
     for nombre in os.listdir(WEB):

@@ -692,5 +692,24 @@ const claveCache = it => `${it.ruta}|${it.file.size}|${it.file.lastModified}`;
   if ($('carpeta')) $('carpeta').onchange = () => elegirCarpeta($('carpeta').files);
   if ($('elegir-carpeta')) $('elegir-carpeta').onclick = pedirCarpeta;
   pintarCarpetas();
-  try { await cargarIndice(); } catch (e) { log('Error: ' + e.message, 'bad'); $('juego').innerHTML = `<p class="aviso">${esc(e.message)}</p>`; }
+  try { await cargarIndice(); } catch (e) { log('Error: ' + e.message, 'bad'); $('juego').innerHTML = `<p class="aviso">${esc(e.message)}</p>`; return; }
+  try { await recibirCompartido(); } catch (e) { log('Error: ' + e.message, 'bad'); }
 })();
+
+// Una ROM compartida con la app instalada (desde el gestor de archivos de Android, «Compartir» › Biblioteca de
+// traducciones): sw.js la deja en la caché «bt-compartido» y abre esta página con ?compartido=1.
+async function recibirCompartido() {
+  if (!/[?&]compartido=1/.test(location.search) || !window.caches) return;
+  history.replaceState(null, '', location.pathname + location.hash);
+  const c = await caches.open('bt-compartido');
+  const clave = new URL('compartido', location.href).href;
+  const r = await c.match(clave);
+  if (!r) { log('No ha llegado ningún fichero compartido.', 'bad'); return; }
+  let nombre = 'rom';
+  try { nombre = decodeURIComponent(r.headers.get('X-Nombre') || 'rom'); } catch (e) { }
+  const f = new File([await r.blob()], nombre);
+  await c.delete(clave);
+  if (window.cuentaAppMovil) window.cuentaAppMovil('compartido');
+  log(`Recibido de otra app: ${nombre}.`);
+  await elegirJuego(f);
+}

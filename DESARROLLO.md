@@ -149,6 +149,14 @@ Todas las páginas llevan `<meta name="referrer" content="strict-origin">` (09-1
 
 Las capturas de la web para los anuncios en foros (portada, ficha, catálogo y Parchear, en JPG de 1600 px) están en `web/img/capturas/` y se publican en `/img/capturas/`, para enlazarlas con `[img]` desde los foros sin depender de otro alojamiento. Las del programa son las de `docs/`, que `web.py` publica en `/img/`. El logo para avatares de foro (90 × 90 px, el máximo de ElOtroLado; con borde, a sangre y a sangre en JPG) está en `web/img/avatar/`.
 
+**La web como app en el móvil** (PWA, 14-12-2026): casi la mitad de las visitas son de móvil, y un tercio de los clics en «Descargar para Windows» venían de Android. Por eso la web se puede instalar en el móvil y ya no le ofrece allí el programa:
+
+- `web/manifest.webmanifest` (nombre, iconos, accesos directos a Parchear, Catálogo y Mis listas, y `share_target`), `web/sw.js` (el service worker, en la raíz de la web para que valga en toda ella) y los iconos `web/icono-192.png`, `icono-512.png` e `icono-maskable-512.png`, hechos a partir de `web/icono.svg` (el de «maskable» con más margen, porque Android lo recorta en círculo o en otras formas). `web.py` los copia a la raíz y `pagina()` enlaza el manifiesto y carga `web/instalar.js` en todas las páginas.
+- `sw.js` va siempre **red primero**: solo sirve lo guardado sin conexión, así que nadie se queda con una web vieja. Guarda las últimas 40 páginas visitadas y lo que usa Parchear (`NUCLEO`), nada de portadas ni capturas. Sin conexión, una página no guardada da un aviso «Sin conexión». Para tirar lo guardado, subir `VERSION`.
+- **Compartir una ROM con la app** (solo Android, con la app instalada): el gestor de archivos manda la ROM a `parchear/recibir` (POST); `sw.js` la deja en la caché `bt-compartido` y abre `parchear/?compartido=1`, y `recibirCompartido()` en `parchear.js` la recoge y la trata como si se hubiera elegido a mano. La ROM no sale del móvil.
+- `instalar.js`, solo en el móvil (Android, iPhone, iPad): enseña el recuadro «Úsala como una app» (`caja_instalar()` en `web.py`, en Parchear y en el bloque del programa de la portada) con el botón «Instalar la app» si el navegador lo ofrece, o cómo hacerlo a mano (iPhone y Firefox); y cambia los botones de descargar el programa (`data-goatcounter-click="descarga-…"`) por «Parchear en el móvil», que llevan a `/parchear/`, y esconde los de Linux.
+- En GoatCounter: `movil-descarga-…` (quien antes se bajaba un .exe desde el móvil), `app-movil/instalar` (botón pulsado), `app-movil/instalada`, `app-movil/abierta` (la app instalada, una vez por sesión) y `app-movil/compartido` (ROMs que llegan compartidas). Con ellos se ve si hay público para una app de Android de verdad.
+
 ## Pendiente
 
 - Publicar los scripts del catálogo.
