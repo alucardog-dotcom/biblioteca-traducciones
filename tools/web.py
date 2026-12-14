@@ -2318,6 +2318,16 @@ MAS_FAVORITOS = ('mas-favoritos', 'Los más guardados en Favoritos',
 # tienen orden: se barajan cada día.
 SELECCION_MANO = ('seleccion-del-bibliotecario', 'La selección del bibliotecario',
                   'Juegos especiales, de los que es raro ver en las listas, elegidos a mano por quien lleva la Biblioteca de traducciones.')
+# Selección de temporada (14-12-2026): los juegos de web/navidad.txt, en el orden del fichero. Está todo el año, pero
+# en la portada («Explora») solo sale del 1 de diciembre al 6 de enero, y la primera.
+NAVIDAD = ('juegos-navidenos', 'Juegos navideños',
+           'Juegos que pasan en Navidad o van de Papá Noel, y los de películas navideñas (sí, Die Hard cuenta), '
+           'traducidos al español por aficionados.')
+
+
+def es_navidad(dia=None):
+    d = dia or date.today()
+    return (d.month, d.day) >= (12, 1) or (d.month, d.day) <= (1, 6)
 
 
 def api_goatcounter(punto, q, que):
@@ -2639,18 +2649,20 @@ SISTEMAS_IMPRESCINDIBLES = ['snes', 'nes', 'psx', 'megadrive', 'gba', 'gb', 'n64
 MAX_SELECCION = 50
 
 
-def seleccion_a_mano(juegos, dia=None):
-    """Los juegos de web/seleccion.txt, barajados según la fecha: el mismo día salen en el mismo orden aunque la web se
-    regenere varias veces. Avisa de los que ya no están en el catálogo (un título cambiado, una ficha retirada)."""
+def seleccion_a_mano(juegos, dia=None, fichero='seleccion.txt', barajar=True):
+    """Los juegos de web/<fichero> (seleccion.txt si no se dice otro), barajados según la fecha: el mismo día salen en
+    el mismo orden aunque la web se regenere varias veces; con barajar=False, en el orden del fichero. Avisa de los que
+    ya no están en el catálogo (un título cambiado, una ficha retirada)."""
     gs = []
-    for s, j in lista_juegos('seleccion.txt'):
+    for s, j in lista_juegos(fichero):
         t = sin_acentos(j).lower()
         g = next((g for g in juegos if g['s'] == s and t in {sin_acentos(x).lower() for x in [g['titulo']] + [f['juego'] for f in g['filas']]}), None)
         if not g:
-            print(f'AVISO: «{s}|{j}», de web/seleccion.txt, no está en el catálogo', file=sys.stderr)
+            print(f'AVISO: «{s}|{j}», de web/{fichero}, no está en el catálogo', file=sys.stderr)
         elif g not in gs:
             gs.append(g)
-    random.Random((dia or date.today()).toordinal()).shuffle(gs)
+    if barajar:
+        random.Random((dia or date.today()).toordinal()).shuffle(gs)
     return gs
 
 
@@ -2676,6 +2688,10 @@ def selecciones(juegos, sysn, visitas=None, favs=None):
     mano = seleccion_a_mano(juegos)
     if len(mano) >= 4:
         out.append((*SELECCION_MANO, mano))
+    # Sin los juegos que solo tienen traducciones con IA, como las demás de tema.
+    navidad = [g for g in seleccion_a_mano(juegos, fichero='navidad.txt', barajar=False) if not all(es_ia(f) for f in g['filas'])]
+    if len(navidad) >= 4:
+        out.append((*NAVIDAD, navidad))
     for s in SISTEMAS_IMPRESCINDIBLES:
         nombre = sysn.get(s, s)
         gs = sorted((g for g in validos if g['s'] == s), key=tiron)[:MAX_SELECCION]
@@ -2714,8 +2730,13 @@ def explora(sels, dia=None):
     fijas = [por_slug[k] for k in EXPLORA_FIJAS if k in por_slug]
     imp = [s for s in sels if s[0].startswith('imprescindibles-')]
     sagas = [s for s in sels if s[0].startswith('saga-')]
-    # «RPG» se parece demasiado a «RPG japoneses», que es fija.
-    generos = [s for s in sels if s not in fijas and not s[0].startswith(('imprescindibles-', 'saga-')) and s[0] not in ('lo-mas-visto', MAS_FAVORITOS[0], 'rpg')]
+    # «RPG» se parece demasiado a «RPG japoneses», que es fija. La de Navidad no rota: en temporada va la primera.
+    generos = [s for s in sels if s not in fijas and not s[0].startswith(('imprescindibles-', 'saga-')) and s[0] not in ('lo-mas-visto', MAS_FAVORITOS[0], 'rpg', NAVIDAD[0])]
+    if es_navidad(dia) and NAVIDAD[0] in por_slug:
+        rotan = [por_slug[NAVIDAD[0]]] + rnd.sample(imp, min(2, len(imp))) + rnd.sample(sagas, min(1, len(sagas)))
+        resto = [s for s in imp + sagas + generos if s not in rotan]
+        return (rotan[:1] + [s for par in zip(rotan[1:], fijas) for s in par] + rotan[1 + len(fijas):] + fijas[len(rotan) - 1:]
+                + rnd.sample(resto, len(resto)))[:8]
     rotan = rnd.sample(imp, min(2, len(imp))) + rnd.sample(sagas, min(1, len(sagas))) + rnd.sample(generos, min(1, len(generos)))
     # Intercaladas: una que rota, una fija…; si faltan, se completa con las que quedan.
     out = [s for par in zip(rotan, fijas) for s in par] + rotan[len(fijas):] + fijas[len(rotan):]
@@ -2753,6 +2774,11 @@ def pagina_seleccion(sel, sysn, base):
     elif a_mano:
         pie_orden = ('Elegidos a mano y sin ningún orden: se barajan cada día. Alguno solo tiene, por ahora, una traducción hecha '
                      'con IA; lo avisa su ficha. ')
+    elif sl == NAVIDAD[0]:
+        pie_orden = ('Elegidos a mano: primero los que pasan en Navidad o van de Papá Noel, luego los de películas navideñas. '
+                     'Cada versión (NES, Super Nintendo, Mega Drive…) tiene su ficha. ¿Falta alguno? Escríbenos a '
+                     '<a href="mailto:contacto@bibliotecadetraducciones.com?subject=Falta%20un%20juego%20navide%C3%B1o">'
+                     'contacto@bibliotecadetraducciones.com</a>. ')
     else:
         pie_orden = 'Ordenados por fama (votos en LaunchBox y reseñas en Steam). ' + (
             '' if sl == 'con-logros' else 'No salen los juegos cuyas únicas traducciones están hechas con IA. ')
@@ -2784,6 +2810,8 @@ def pagina_seleccion(sel, sysn, base):
         opciones = [f'{len(gs)} juegos en español para jugar acompañado', titulo]
     elif a_mano:
         opciones = [f'{titulo}: {len(gs)} juegos especiales en español', titulo]
+    elif sl == NAVIDAD[0]:
+        opciones = [f'Juegos navideños en español: {len(gs)} juegos traducidos', titulo]
     else:
         opciones = [f'{titulo}: {"las" if sl in ("aventuras-graficas", "novelas-visuales") else "los"} {len(gs)} mejores', titulo]
     titulo_pagina = next((t for t in opciones if len(t) <= MAX_TITULO), titulo)
@@ -2795,8 +2823,8 @@ def pagina_selecciones(sels, base, doblados=()):
     sistemas = [s for s in sels if s[0].startswith('imprescindibles-')]
     sagas = [s for s in sels if s[0].startswith('saga-')]
     vistos = [s for s in sels if s[0] in ('lo-mas-visto', MAS_FAVORITOS[0])]
-    mano = [s for s in sels if s[0] == SELECCION_MANO[0]]
-    otras = [s for s in sels if not s[0].startswith(('imprescindibles-', 'saga-')) and s[0] not in ('lo-mas-visto', MAS_FAVORITOS[0], SELECCION_MANO[0])]
+    mano = [s for s in sels if s[0] in (SELECCION_MANO[0], NAVIDAD[0])]
+    otras = [s for s in sels if not s[0].startswith(('imprescindibles-', 'saga-')) and s[0] not in ('lo-mas-visto', MAS_FAVORITOS[0], SELECCION_MANO[0], NAVIDAD[0])]
     cuerpo = f'''<main class="sistema selecciones-p">
   <p class="migas"><a href="{raiz}">Inicio</a> › Selecciones</p>
   <h1>Selecciones</h1>
@@ -3246,7 +3274,7 @@ def main():
     # Una selección que se queda sin los juegos que pide deja de salir: su página lleva a las selecciones, para no dar
     # un 404 a quien llegue de un buscador (13-11-2026: la de Phantasy Star bajó de 8 a 7 juegos al fundir el Phantasy
     # Star Gaiden que salía dos veces, como de Master System y de Game Gear).
-    posibles = (['lo-mas-visto', MAS_FAVORITOS[0], SELECCION_MANO[0]] + [f'imprescindibles-{slug(sysn.get(s, s))}' for s in SISTEMAS_IMPRESCINDIBLES]
+    posibles = (['lo-mas-visto', MAS_FAVORITOS[0], SELECCION_MANO[0], NAVIDAD[0]] + [f'imprescindibles-{slug(sysn.get(s, s))}' for s in SISTEMAS_IMPRESCINDIBLES]
                 + [x[0] for x in SELECCIONES_GENERO] + [x[0] for x in TEMAS] + [f'saga-{x[0]}' for x in SAGAS])
     for sl in dict.fromkeys(posibles).keys() - {s[0] for s in sels}:
         escribir(salida, f'selecciones/{sl}/index.html', pagina_redireccion(base, 'selecciones/'))

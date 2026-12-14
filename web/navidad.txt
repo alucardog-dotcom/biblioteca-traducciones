@@ -1,0 +1,33 @@
+# Selección «Juegos navideños» (selecciones/juegos-navidenos/), hecha a mano el 14-12-2026.
+# sistema|título tal como está en el catálogo. Salen en este orden: primero los que pasan en Navidad o van de
+# Papá Noel, luego los de películas navideñas. En la portada, en «Explora», del 1 de diciembre al 6 de enero.
+megadrive|Daze Before Christmas
+snes|Daze Before Christmas
+gbc|The Grinch
+pc|Alan Saves Christmas
+pc|Bic's Christmas Tale
+pc|Cornelius Cat in: How the Cat Saved Christmas
+pc|Merry Christmas, Alfred Robbins
+zxspectrum|Summer Santa
+megadrive|James Pond 2: Codename: RoboCod
+mastersystem|James Pond II - Codename Robocod
+gamegear|James Pond II - Codename Robocod
+pc|Witch on the Holy Night
+dreamcast|Shenmue
+snes|Home Alone
+megadrive|Home Alone
+nes|Home Alone
+gb|Home Alone
+mastersystem|Home Alone
+gamegear|Home Alone
+snes|Home Alone 2 - Lost in New York
+megadrive|Home Alone 2 - Lost in New York
+nes|Home Alone 2: Lost in New York
+gb|Home Alone 2
+snes|Batman Returns
+megadrive|Batman Returns
+nes|Batman Returns
+mastersystem|Batman Returns
+gamegear|Batman Returns
+lynx|Batman Returns
+nes|Die Hard
