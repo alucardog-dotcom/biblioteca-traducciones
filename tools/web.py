@@ -2927,11 +2927,13 @@ def pagina_perdidas(filas, sysn, base):
 
 
 def feed_novedades(dias, sysn, base):
-    """Canal Atom de las novedades: una entrada por día con sus juegos (sin los de adultos)."""
+    """Canal Atom de las novedades: una entrada por día con sus juegos (sin los de adultos). Las hechas con IA llevan
+    «con IA» en su línea (14-12-2026): era el único sitio de la web donde salían sin decirlo."""
     entradas = []
     for fecha, fs in dias[:30]:
         lista = ''.join(f'<li><a href="{e(base + f["ruta"])}">{e(f["juego"])}</a> ({e(sysn.get(f["sistema"], f["sistema"]))})'
                         + (f' · {e(f["grupo"].strip())}' if f['grupo'].strip() else '')
+                        + (' · con IA' if es_ia(f) else '')
                         + (' · actualizada' if f.get('act') else ' · ya completa' if f.get('comp') else '') + '</li>' for f in fs)
         na, nc = sum(1 for f in fs if f.get('act')), sum(1 for f in fs if f.get('comp'))
         n = len(fs) - na - nc
