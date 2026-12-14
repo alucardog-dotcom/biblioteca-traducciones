@@ -943,6 +943,7 @@ def recientes(filas, raiz, sysn, k, con_sistema):
 # ---------------------------------------------------------------- novedades
 DIAS_NOVEDADES = 120  # cuántos días atrás se mira el historial del catálogo para las novedades
 DIAS_DOBLAJES = 30  # «Últimos doblajes» de la portada: los que han entrado en estos días (si no hay tres, los de más tirón)
+ACT_IA_MAX = 4  # «Últimas actualizaciones» de la portada: como mucho tantas puestas al día de las hechas con IA (14-12-2026)
 # Antes de esta fecha el catálogo se estaba reordenando en el repositorio (duplicados, títulos corregidos) y cada
 # retoque parecería una ficha nueva: lo anterior cuenta como fondo, no como novedad.
 NOVEDADES_DESDE = '2026-11-03'
@@ -1792,8 +1793,12 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
     <p class="texto suave">Traducciones hechas con IA o con traducción automática, y doblajes con voces generadas. Van aparte de las demás y llevan la marca «IA»: para muchos juegos es la única traducción al español que existe.</p>
     <ul class="tarjetas">{''.join(ia_t)}</ul>
   </section>''' if len(ia_t) >= 3 else ''
+    # «Últimas actualizaciones» sí lleva las puestas al día de las hechas con IA (14-12-2026: una actualización es un
+    # aviso a quien ya la tiene, no una recomendación), con su marca «IA», detrás de las hechas a mano de su mismo día y
+    # como mucho ACT_IA_MAX de las 12 tarjetas, para que no tapen a las demás.
+    dias_act = [(d, sorted((f for f in fs if f.get('act')), key=es_ia)) for d, fs in dias]
+    dias_act = [(d, fs) for d, fs in dias_act if fs]
     dias = [(d, [f for f in fs if not es_ia(f)]) for d, fs in dias]
-    dias_act = [(d, fs) for d, fs in ((d, [f for f in fs if f.get('act')]) for d, fs in dias) if fs]
     dias = [(d, fs) for d, fs in ((d, [f for f in fs if not f.get('act')]) for d, fs in dias) if fs]
     if dias:
         bloque_nov = f'''<section class="bloque novedades">
@@ -1803,12 +1808,20 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
   </section>'''
         if bloque_ia:  # justo detrás de «Últimas traducciones» (lo pidió el usuario el 12-12-2026)
             bloque_nov += '\n  ' + bloque_ia
-        act_t = tarjetas_novedades(dias_act, raiz, sysn, 12)
+        act_t, n_ia_act = [], 0
+        for t in tarjetas_novedades(dias_act, raiz, sysn, 200):
+            if ' data-ia="1"' in t.split('>', 1)[0]:
+                if n_ia_act >= ACT_IA_MAX:
+                    continue
+                n_ia_act += 1
+            act_t.append(t)
+            if len(act_t) == 12:
+                break
         if act_t:
             bloque_nov += f'''
   <section class="bloque novedades actualizaciones">
     <div class="cab"><h2>Últimas actualizaciones</h2><p class="suave"><a href="novedades/?solo=actualizaciones">Todas las actualizaciones</a></p></div>
-    <p class="texto suave">Traducciones que ya estaban en el catálogo y sus autores han puesto al día con una versión nueva. Si ya tenías alguna, conviene bajarla otra vez.</p>
+    <p class="texto suave">Traducciones que ya estaban en el catálogo y sus autores han puesto al día con una versión nueva. Si ya tenías alguna, conviene bajarla otra vez.{' Las hechas con IA llevan la marca «IA».' if n_ia_act else ''}</p>
     <ul class="tarjetas">{''.join(act_t)}</ul>
   </section>'''
     else:
@@ -2000,15 +2013,17 @@ def pagina_novedades(dias, filas, sysn, base):
         def cuenta(fs):  # la cifra del día: la de las vistas normales y, aparte, la de «Hechas con IA»
             ia = [f for f in fs if es_ia(f)]
             resto = [f for f in fs if not es_ia(f)]
+            act = [f for f in fs if f.get('act')]  # la de «Actualizaciones», que enseña también las de IA (14-12-2026)
             return ((f'<span class="n n-sin">{cifras(resto)}</span>' if resto else '')
-                    + (f'<span class="n n-ia">{cifras(ia)} con IA</span>' if ia else ''))
+                    + (f'<span class="n n-ia">{cifras(ia)} con IA</span>' if ia else '')
+                    + (f'<span class="n n-act">{cuantas(len(act), "actualización", "actualizaciones")}</span>' if act else ''))
         bloques = ''.join(
             f'<section class="letra" id="d{fecha}"><h2>{fecha_larga(fecha)} {cuenta(fs)}</h2>'
             f'<ul class="tarjetas">{"".join(tarjetas_novedades([(fecha, fs)], raiz, sysn, con_fecha=False))}</ul></section>\n'
             for fecha, fs in dias)
         intro = (f'Las {cuantas(n - n_dob, "traducción", "traducciones")} y {cuantas(n_dob, "doblaje", "doblajes")} que han entrado en el catálogo '
                  f'en los últimos {DIAS_NOVEDADES} días, de lo más reciente a lo más antiguo. Cada tarjeta lleva a la ficha del juego y de ahí a la traducción.'
-                 + (f' Las {cuantas(n_ia, "hecha", "hechas")} con IA van aparte, en «Hechas con IA».' if n_ia else ''))
+                 + (f' Las {cuantas(n_ia, "hecha", "hechas")} con IA van aparte, en «Hechas con IA», y sus puestas al día salen también en «Actualizaciones».' if n_ia else ''))
         # Todo, solo traducciones o solo doblajes: lo elige el botón o ?solo=traducciones|doblajes (los enlaces de la
         # portada); los días que se quedan sin tarjetas se ocultan con :has() en estilo.css.
         selector = '''<div class="filtros ver-nov" role="group" aria-label="Qué novedades ver">
