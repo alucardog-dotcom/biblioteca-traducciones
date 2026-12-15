@@ -111,7 +111,6 @@ nds|Tales of the Tempest|Alesssro|2026-12-14
 nds|Valkyrie Profile: Covenant of the Plume|Alesssro|2026-12-14
 pc|Am I Nima|Fazzerr|2026-12-14
 psp|Kurohyou: Ryu ga Gotoku Shinshou|alexen64bits|2026-12-14
-gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-14
 nds|Dramatic Dungeon: Sakura Taisen – Kimi Aru ga Tame|alexen64bits|2026-12-14
 gba|Black Matrix Zero|Alesssro|2026-12-15
 gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2026-12-15
@@ -123,3 +122,7 @@ gba|Pokemon Radical Red|SeCaVa|2026-12-16
 gba|Pokémon Odyssey|SeCaVa|2026-12-16
 gba|Pokémon SoulGold|SeCaVa|2026-12-16
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-16
+3ds|The Great Ace Attorney: The Adventures of Ryunosuke Naruhodo|alexen64bits|2026-12-16
+gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-16
+ps2|Neon Genesis Evangelion 2|alexen64bits|2026-12-16
+psvita|Lost Dimension|alexen64bits|2026-12-16
