@@ -64,7 +64,7 @@ windows|Polda 2|pakolmo y muermo|2026-12-01
 ps2|Fullmetal Alchemist 2: Curse of the Crimson Elixir|alexen64bits|2026-12-02
 gba|Fire Emblem: hack de parejas del mismo género|alexen64bits|2026-12-02
 ps2|Fullmetal Alchemist and the Broken Angel|alexen64bits|2026-12-02
-3ds|Lost Heroes 2: Premium Edition|Gyasuke & Wakabayashy Workshop|2026-12-03
+3ds|Lost Heroes 2: Premium Edition|Gyasuke|2026-12-03
 gba|Castlevania: Harmony of Dissonance|alexarroyoduque|2026-12-03
 gba|Pokémon Odyssey|SeCaVa|2026-12-03
 pc|Rayman Origins|AlexLimitedGames y El Gronux (Chao Dubs, PlumWing Studios)|2026-12-03
