@@ -1798,6 +1798,9 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
     # como mucho ACT_IA_MAX de las 12 tarjetas, para que no tapen a las demás.
     dias_act = [(d, sorted((f for f in fs if f.get('act')), key=es_ia)) for d, fs in dias]
     dias_act = [(d, fs) for d, fs in dias_act if fs]
+    # «Últimos doblajes» sí lleva los hechos con IA, con su marca (16-12-2026: hay pocos doblajes y el usuario los
+    # quiere ver todos ahí, aunque se repitan en «Últimas hechas con IA»).
+    dias_dob = [(d, fs) for d, fs in ((d, [f for f in fs if not f.get('act')]) for d, fs in dias) if fs]
     dias = [(d, [f for f in fs if not es_ia(f)]) for d, fs in dias]
     dias = [(d, fs) for d, fs in ((d, [f for f in fs if not f.get('act')]) for d, fs in dias) if fs]
     if dias:
@@ -1842,7 +1845,7 @@ def pagina_inicio(por_sis, sysn, base, n_trad, n_juegos, version, dias, filas, p
     # «Últimos doblajes»: los seis que han entrado más tarde. Si en DIAS_DOBLAJES días no han entrado al menos tres, el
     # bloque vuelve a ser el de los doblajes de más tirón, para que la portada no enseñe como novedad algo viejo.
     limite = (date.today() - timedelta(days=DIAS_DOBLAJES)).isoformat()
-    ultimos = tarjetas_novedades([(d, fs) for d, fs in solo_de(dias, True) if d >= limite], raiz, sysn, 6) if dias else []
+    ultimos = tarjetas_novedades([(d, fs) for d, fs in solo_de(dias_dob, True) if d >= limite], raiz, sysn, 6) if dias_dob else []
     if len(ultimos) >= 3:
         bloque_dob = f'''<section class="bloque novedades doblajes">
     <div class="cab"><h2>Últimos doblajes</h2><p class="suave"><a href="novedades/?solo=doblajes">Todas las novedades de doblajes</a> · <a href="doblajes/">Los {n_dob} doblajes</a></p></div>
