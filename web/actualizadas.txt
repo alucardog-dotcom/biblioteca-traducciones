@@ -127,3 +127,4 @@ gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-16
 ps2|Neon Genesis Evangelion 2|alexen64bits|2026-12-16
 psvita|Lost Dimension|alexen64bits|2026-12-16
 pc|The Caligula Effect 2|Lemulte|2026-12-16
+3ds|Shin Megami Tensei IV: Apocalypse|johanderohan (Parches en Castellano)|2026-12-16
