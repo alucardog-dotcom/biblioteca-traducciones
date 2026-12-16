@@ -113,7 +113,6 @@ pc|Am I Nima|Fazzerr|2026-12-14
 psp|Kurohyou: Ryu ga Gotoku Shinshou|alexen64bits|2026-12-14
 nds|Dramatic Dungeon: Sakura Taisen – Kimi Aru ga Tame|alexen64bits|2026-12-14
 gba|Black Matrix Zero|Alesssro|2026-12-15
-gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2026-12-15
 nds|Super Robot Taisen OG Saga: Endless Frontier|Alesssro|2026-12-15
 nds|Super Robot Taisen OG Saga: Endless Frontier EXCEED|Alesssro|2026-12-15
 gba|Pokemon Ghost Grey|SeCaVa|2026-12-16
@@ -128,3 +127,8 @@ ps2|Neon Genesis Evangelion 2|alexen64bits|2026-12-16
 psvita|Lost Dimension|alexen64bits|2026-12-16
 pc|The Caligula Effect 2|Lemulte|2026-12-16
 3ds|Shin Megami Tensei IV: Apocalypse|johanderohan (Parches en Castellano)|2026-12-16
+gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2026-12-16
+nds|Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki|johanderohan (Parches en Castellano)|2026-12-16
+pcenginecd|Emerald Dragon|johanderohan (Parches en Castellano)|2026-12-16
+psx|Persona 2: Batsu (Eternal Punishment)|johanderohan (Parches en Castellano)|2026-12-16
+psx|Policenauts|johanderohan (Parches en Castellano)|2026-12-16
