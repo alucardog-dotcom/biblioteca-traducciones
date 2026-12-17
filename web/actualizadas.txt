@@ -36,7 +36,6 @@ psx|Athena: Awakening from the Ordinary Life|Biblioteca de traducciones|2026-11-
 psx|Tenkuu no Escaflowne|Biblioteca de traducciones|2026-12-01
 pc|Kingdoms of the Dump|shadowman1|2026-12-01
 dos|Callahan's Crosstime Saloon|muermo|2026-12-01
-gba|Pokemon Emerald Rogue EX|SeCaVa|2026-12-01
 pc|Baldi's Basics Plus|MangosoGB|2026-12-01
 pc|Girls' Frontline 2: Exilium (cliente chino)|jhon1466|2026-12-01
 pc|Kingdom of Marionettes 2.0|Jose76Tron|2026-12-01
@@ -83,7 +82,6 @@ psp|Blaze Union: Story to Reach the Future|alexen64bits|2026-12-08
 ps2|Fullmetal Alchemist 3: Kami o Tsugu Shoujo|alexen64bits|2026-12-08
 psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-08
 ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-08
-ps2|Namco x Capcom|Alesssro|2026-12-08
 psx|Eternal Eyes|Alesssro|2026-12-08
 psx|Vandal Hearts|Alesssro|2026-12-08
 psx|Dragon Quest VII|alexen64bits|2026-12-09
@@ -116,7 +114,6 @@ gba|Pokemon Lazarus|SeCaVa|2026-12-16
 gba|Pokemon Radical Red|SeCaVa|2026-12-16
 gba|Pokémon Odyssey|SeCaVa|2026-12-16
 gba|Pokémon SoulGold|SeCaVa|2026-12-16
-pc|Star Citizen (ES Plus)|LetalDark|2026-12-16
 gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-16
 ps2|Neon Genesis Evangelion 2|alexen64bits|2026-12-16
 psvita|Lost Dimension|alexen64bits|2026-12-16
@@ -133,3 +130,9 @@ switch|Grandia HD Collection|alexen64bits|2026-12-17
 3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-17
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-17
 psx|The Adventure of Little Ralph|alexen64bits|2026-12-17
+gba|Pokemon Emerald Rogue EX|SeCaVa|2026-12-17
+pc|CHAOS;CHILD|Onitaku|2026-12-17
+pc|CHAOS;HEAD NOAH|Onitaku|2026-12-17
+pc|Rance 03|1Nahuel1|2026-12-17
+pc|Star Citizen (ES Plus)|LetalDark|2026-12-17
+ps2|Namco x Capcom|Alesssro|2026-12-17
