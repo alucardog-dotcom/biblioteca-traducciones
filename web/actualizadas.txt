@@ -16,7 +16,6 @@ pc|Little Goody Two Shoes|Iro (IrodoriCiel)|2026-11-15
 pc|Pizza Tower (Traducción Definitiva)|mrpasmado|2026-11-15
 pc|Resident Evil 4 (2023)|3sper|2026-11-15
 pc|Star Citizen|SC en Español|2026-11-15
-pc|Stationeers|LetalDark|2026-11-15
 pc|The Jackbox Party Pack 2|Jackbox en español|2026-11-15
 snes|Captain Tsubasa IV: Pro no Rival-tachi PLUS|vhernandezm|2026-11-15
 snes|Captain Tsubasa V: Hasha no Shougou Campione PLUS|vhernandezm|2026-11-15
@@ -65,7 +64,6 @@ ps2|Fullmetal Alchemist and the Broken Angel|alexen64bits|2026-12-02
 3ds|Lost Heroes 2: Premium Edition|Gyasuke|2026-12-03
 gba|Castlevania: Harmony of Dissonance|alexarroyoduque|2026-12-03
 pc|Rayman Origins|AlexLimitedGames y El Gronux (Chao Dubs, PlumWing Studios)|2026-12-03
-pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-03
 switch|Cave Story+|edwarly999plus (fuente de ChrisXolt)|2026-12-05
 saturn|Legend of Oasis|Jackic|2026-12-06
 ps2|Dragon Quest V: La prometida celestial|alexen64bits|2026-12-06
@@ -136,3 +134,5 @@ pc|CHAOS;HEAD NOAH|Onitaku|2026-12-17
 pc|Rance 03|1Nahuel1|2026-12-17
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-17
 ps2|Namco x Capcom|Alesssro|2026-12-17
+pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-18
+pc|Stationeers|LetalDark|2026-12-18
