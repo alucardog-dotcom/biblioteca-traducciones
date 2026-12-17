@@ -24,7 +24,6 @@ ps2|Shadow Hearts: Covenant - Director's Cut (UnDub)|Lemulte|2026-11-16
 pcenginecd|Castlevania: Rondo of Blood|Biblioteca de traducciones|2026-11-18
 nes|Captain Tsubasa Vol. II: Super Striker PLUS|vhernandezm|2026-11-19
 ps2|Rurouni Kenshin: Enjou! Kyoto Rinne|alexen64bits|2026-11-19
-3ds|Phoenix Wright: Ace Attorney Trilogy|alexen64bits|2026-11-21
 psx|Devilman|alexen64bits|2026-11-21
 psvita|Time Travelers|alexen64bits|2026-11-25
 3ds|Shin Megami Tensei: Strange Journey Redux|alexen64bits|2026-11-27
@@ -73,7 +72,6 @@ pc|ROBOTICS;NOTES ELITE|Onitaku|2026-12-07
 psvita|Akiba's Trip: Undead & Undressed|alexen64bits|2026-12-07
 psp|Persona 2: Innocent Sin|alexen64bits|2026-12-07
 pc|The House in Fata Morgana|El Benjaa|2026-12-07
-3ds|Medarot DUAL (Kuwagata Ver.)|alexen64bits|2026-12-08
 3ds|The Legend of Korra: A New Era Begins|alexen64bits|2026-12-08
 psp|Star Ocean: First Departure|alexen64bits|2026-12-08
 psp|Blaze Union: Story to Reach the Future|alexen64bits|2026-12-08
@@ -84,7 +82,6 @@ psx|Eternal Eyes|Alesssro|2026-12-08
 psx|Vandal Hearts|Alesssro|2026-12-08
 psx|Dragon Quest VII|alexen64bits|2026-12-09
 snes|Yu Yu Hakusho|alexen64bits|2026-12-10
-psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-10
 pc|just volleyball|Biblioteca de traducciones|2026-12-10
 3ds|Inazuma Eleven 1·2·3!! Endō Mamoru Densetsu|luishidalgoa|2026-12-11
 psp|Shin Megami Tensei: Persona|Jayssie|2026-12-11
@@ -125,7 +122,6 @@ psx|Policenauts|johanderohan (Parches en Castellano)|2026-12-16
 psp|Kurohyou: Ryu ga Gotoku Shinshou|alexen64bits|2026-12-17
 3ds|The Great Ace Attorney: The Adventures of Ryunosuke Naruhodo|alexen64bits|2026-12-17
 switch|Grandia HD Collection|alexen64bits|2026-12-17
-3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-17
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-17
 psx|The Adventure of Little Ralph|alexen64bits|2026-12-17
 gba|Pokemon Emerald Rogue EX|SeCaVa|2026-12-17
@@ -136,3 +132,8 @@ pc|Star Citizen (ES Plus)|LetalDark|2026-12-17
 ps2|Namco x Capcom|Alesssro|2026-12-17
 pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-18
 pc|Stationeers|LetalDark|2026-12-18
+3ds|Shin Megami Tensei: Devil Summoner - Soul Hackers|alexen64bits|2026-12-18
+3ds|Medarot DUAL (Kuwagata Ver.)|alexen64bits|2026-12-18
+3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-18
+3ds|Phoenix Wright: Ace Attorney Trilogy|alexen64bits|2026-12-18
+psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-18
