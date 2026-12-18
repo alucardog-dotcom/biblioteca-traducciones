@@ -128,12 +128,13 @@ gba|Pokemon Emerald Rogue EX|SeCaVa|2026-12-17
 pc|CHAOS;CHILD|Onitaku|2026-12-17
 pc|CHAOS;HEAD NOAH|Onitaku|2026-12-17
 pc|Rance 03|1Nahuel1|2026-12-17
-pc|Star Citizen (ES Plus)|LetalDark|2026-12-17
 ps2|Namco x Capcom|Alesssro|2026-12-17
 pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-18
-pc|Stationeers|LetalDark|2026-12-18
 3ds|Shin Megami Tensei: Devil Summoner - Soul Hackers|alexen64bits|2026-12-18
 3ds|Medarot DUAL (Kuwagata Ver.)|alexen64bits|2026-12-18
 3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-18
 3ds|Phoenix Wright: Ace Attorney Trilogy|alexen64bits|2026-12-18
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-18
+pc|Star Citizen|zalaca|2026-12-19
+pc|Star Citizen (ES Plus)|LetalDark|2026-12-19
+pc|Stationeers|LetalDark|2026-12-19
