@@ -84,3 +84,4 @@ psx|Mega Man X4|Vagrant Traducciones|2026-11-29|en la copia del parche que conse
 snes|Dragon: The Bruce Lee Story|Tanero / Akk|2026-11-29|en la copia del parche que conservaba un lector. Nos la mandó Anko_07
 snes|Dragon Ball Z: Hyper Dimension|Emunixs / Phoenixs|2026-11-29|en la copia del parche que conservaba un lector. Nos la mandó Anko_07
 gb|Tetris Blast|Lukas|2026-12-05|en una copia de archive.org que costó dar con ella. Nos la mandó Leonardo, un lector
+psx|Mega Man X5|Vagrant Traducciones|2026-12-17|en el juego ya traducido que conservaba un lector, del que sacó el parche. Nos lo mandó IsaacGS
