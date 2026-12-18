@@ -138,3 +138,5 @@ psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-18
 pc|Star Citizen|zalaca|2026-12-19
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-19
 pc|Stationeers|LetalDark|2026-12-19
+ps2|Higurashi no Naku Koro ni Matsuri|alexen64bits|2026-12-19
+psp|Princess Crown|alexen64bits|2026-12-19
