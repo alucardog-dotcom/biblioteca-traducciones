@@ -103,7 +103,6 @@ gba|Black Matrix Zero|Alesssro|2026-12-15
 nds|Super Robot Taisen OG Saga: Endless Frontier|Alesssro|2026-12-15
 nds|Super Robot Taisen OG Saga: Endless Frontier EXCEED|Alesssro|2026-12-15
 gba|Pokemon Ghost Grey|SeCaVa|2026-12-16
-gba|Pokemon Lazarus|SeCaVa|2026-12-16
 gba|Pokemon Radical Red|SeCaVa|2026-12-16
 gba|Pokémon Odyssey|SeCaVa|2026-12-16
 gba|Pokémon SoulGold|SeCaVa|2026-12-16
@@ -141,5 +140,10 @@ ps2|Rurouni Kenshin: Enjou! Kyoto Rinne|alexen64bits|2026-12-20
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-20
 pc|Project Cyrodiil: Abecean Shores (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-20
 pc|Star Citizen|SC en Español|2026-12-20
-pc|Star Citizen (ES Plus)|LetalDark|2026-12-20
 ps2|Shinki Gensou: Spectral Souls|Alesssro|2026-12-20
+dreamcast|Eldorado Gate|Alesssro|2026-12-21
+gba|Pokemon Lazarus|SeCaVa|2026-12-21
+pc|Battle Brothers|MagnusLioncaster, Hjensikk, AMarauder, ElGranFoca y backmind|2026-12-21
+pc|Skyrim: Home of the Nords (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-21
+pc|Star Citizen (ES Plus)|LetalDark|2026-12-21
+pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-21
