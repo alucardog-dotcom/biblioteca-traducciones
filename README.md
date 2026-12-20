@@ -19,8 +19,8 @@ Más de 7.000 traducciones y doblajes hechos por aficionados, de la NES a la Swi
 
 ## Qué hace
 
-- **Catálogo** de más de 7.000 traducciones al español de más de 6.000 juegos: consolas y ordenadores clásicos (NES, Super Nintendo, Mega Drive, Game Boy, PlayStation, PS2, Nintendo DS…), MS-DOS, PC y consolas actuales (Switch, PS3, PS4 y Xbox 360). Cada juego tiene una sola ficha, y dentro eliges entre sus traducciones. También hay doblajes al español hechos por aficionados y algunas traducciones al catalán.
-- **Filtros** para quedarte con lo que buscas: con descarga directa, traducción completa, sin IA, en Steam, en español latino, en catalán, doblajes o con logros de RetroAchievements.
+- **Catálogo** de más de 7.000 traducciones al español de más de 6.000 juegos: consolas y ordenadores clásicos (NES, Super Nintendo, Mega Drive, Game Boy, PlayStation, PS2, Nintendo DS…), MS-DOS, PC y consolas actuales (Switch, PS3, PS4 y Xbox 360). Cada juego tiene una sola ficha, y dentro eliges entre sus traducciones. También hay doblajes al español hechos por aficionados y algunas traducciones al catalán y al gallego.
+- **Filtros** para quedarte con lo que buscas: con descarga directa, traducción completa, sin IA, en Steam, en español latino, en catalán, en gallego, doblajes o con logros de RetroAchievements.
 - **Explorar** el catálogo por grupos de traducción y por sistemas, ver los doblajes, las traducciones que están en camino y las traducciones perdidas.
 - **Busca tus juegos** en las carpetas que elijas: ROMs sueltas o en .zip, .7z y .rar; discos .cue/.bin, .gdi y .chd; juegos de Switch, Wii U, PS3, PS4 y Xbox 360 (.nsp, .xci, .wua, .pkg, .xex…). También encuentra los juegos de PC que tienes instalados con Steam, GOG y Epic.
 - **Comprueba que tu copia es la buena**: por su CRC32 sabe si es la versión que pide la traducción, también sin la cabecera de NES o de SNES.

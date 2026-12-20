@@ -23,8 +23,8 @@ const esRejilla = v => ['mios', 'todas', 'hechas', 'doblajes', 'encamino', 'perd
 let filas = [], grupos = [], porClave = new Map(), porJuego = new Map(), centro = {sistemas: {}, filas: {}}, traducidos = {}, aplicadas = {}, tes = new Map();
 let juegos = [], pares = [], paresPorFila = new Map();
 let vista = 'inicio', limit = 60, lista = [];
-let filtro = {sys: '', directa: false, completa: false, sinia: false, steam: false, latino: false, catalan: false, doblaje: false, logros: false, voces: ''};
-const CHIPS = ['directa', 'completa', 'sinia', 'steam', 'latino', 'catalan', 'doblaje', 'logros'];
+let filtro = {sys: '', directa: false, completa: false, sinia: false, steam: false, latino: false, catalan: false, gallego: false, doblaje: false, logros: false, voces: ''};
+const CHIPS = ['directa', 'completa', 'sinia', 'steam', 'latino', 'catalan', 'gallego', 'doblaje', 'logros'];
 const hayFiltro = () => CHIPS.some(k => filtro[k]);
 let escaneando = false, trabajos = [], espera = null, ajustes = {}, propias = {};
 // En Linux no hay RetroBat y de los juegos de PC solo se buscan los de Steam.
@@ -368,7 +368,7 @@ function filtrar(grs) {
   const q = tokens($('q').value);
   const deVista = valeEnVista(vista);
   const vale = r => deVista(r) && (!filtro.directa || directa(r)) && (!filtro.completa || completa(r)) && (!filtro.sinia || !esIA(r)) && (!filtro.steam || !!r.x.steam)
-    && (!filtro.latino || r.m.variante === 'latino' || r.m.variante === 'neutro') && (!filtro.catalan || r.m.lengua === 'catalán')
+    && (!filtro.latino || r.m.variante === 'latino' || r.m.variante === 'neutro') && (!filtro.catalan || r.m.lengua === 'catalán') && (!filtro.gallego || r.m.lengua === 'gallego')
     && (!filtro.doblaje || !!r.m.doblaje) && (!filtro.logros || r.m.logros);
   const l = listaDe(vista);
   const out = [];
@@ -785,7 +785,7 @@ function pintarRejilla() {
       ${vista === 'doblajes' ? ['', 'espana', 'latino'].map(k => `<button class="chip" data-voces="${k}" aria-pressed="${filtro.voces === k}">${{'': 'Todos', espana: 'Voces de España', latino: 'Voces latinas'}[k]}</button>`).join('') : ''}
       <select id="sys" aria-label="Sistema"${vista.startsWith('sistema:') ? ' hidden' : ''}><option value="">Todos los sistemas</option>${sistemas.map(s => `<option value="${esc(s)}" ${s === filtro.sys ? 'selected' : ''}>${esc(SYS[s] || s)}</option>`).join('')}</select>
       ${chip('directa', 'Traducción de un clic')}${chip('completa', 'Completas')}${chip('sinia', 'Sin IA')}${chip('steam', 'En Steam', 'Solo los juegos que se venden en Steam: fuera los gratuitos de itch.io y los que ya no están a la venta')}
-      ${chip('latino', 'Español latino', 'Traducciones en español latino o neutro, según sus autores')}${chip('catalan', 'Catalán', 'Traducciones al catalán, solas o junto al español')}${vista === 'doblajes' ? '' : chip('doblaje', 'Doblajes', 'Juegos con voces en español hechas por aficionados')}${chip('logros', 'Con logros', 'Traducciones con las que RetroAchievements tiene logros')}
+      ${chip('latino', 'Español latino', 'Traducciones en español latino o neutro, según sus autores')}${chip('catalan', 'Catalán', 'Traducciones al catalán, solas o junto al español')}${chip('gallego', 'Gallego', 'Traducciones al gallego, solas o junto al español')}${vista === 'doblajes' ? '' : chip('doblaje', 'Doblajes', 'Juegos con voces en español hechas por aficionados')}${chip('logros', 'Con logros', 'Traducciones con las que RetroAchievements tiene logros')}
       <span class="count">${lista.length.toLocaleString('es')} ${lista.length === 1 ? 'juego' : 'juegos'} · ${nTrad.toLocaleString('es')} ${nTrad === 1 ? 'traducción' : 'traducciones'}</span>
     </div>
     ${lista.length ? `<div class="grid">${lista.slice(0, limit).map(tarjeta).join('')}</div><div id="more"></div>` : `<div class="empty">${vacio}</div>`}`;
