@@ -33,7 +33,6 @@ psx|Tenkuu no Escaflowne|Biblioteca de traducciones|2026-12-01
 pc|Kingdoms of the Dump|shadowman1|2026-12-01
 dos|Callahan's Crosstime Saloon|muermo|2026-12-01
 pc|Baldi's Basics Plus|MangosoGB|2026-12-01
-pc|Girls' Frontline 2: Exilium (cliente chino)|jhon1466|2026-12-01
 pc|Kingdom of Marionettes 2.0|Jose76Tron|2026-12-01
 pc|Limbus Company|Dreams Office (Limbus Company Spanish Translation Team)|2026-12-01
 pc|Marathon 2: Durandal (español latino)|exequielpagliari (Marathon Latino)|2026-12-01
@@ -99,7 +98,6 @@ nds|Tales of the Tempest|Alesssro|2026-12-14
 nds|Valkyrie Profile: Covenant of the Plume|Alesssro|2026-12-14
 pc|Am I Nima|Fazzerr|2026-12-14
 nds|Dramatic Dungeon: Sakura Taisen – Kimi Aru ga Tame|alexen64bits|2026-12-14
-gba|Black Matrix Zero|Alesssro|2026-12-15
 nds|Super Robot Taisen OG Saga: Endless Frontier|Alesssro|2026-12-15
 nds|Super Robot Taisen OG Saga: Endless Frontier EXCEED|Alesssro|2026-12-15
 gba|Pokemon Ghost Grey|SeCaVa|2026-12-16
@@ -145,5 +143,7 @@ dreamcast|Eldorado Gate|Alesssro|2026-12-21
 gba|Pokemon Lazarus|SeCaVa|2026-12-21
 pc|Battle Brothers|MagnusLioncaster, Hjensikk, AMarauder, ElGranFoca y backmind|2026-12-21
 pc|Skyrim: Home of the Nords (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-21
-pc|Star Citizen (ES Plus)|LetalDark|2026-12-21
 pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-21
+gba|Black Matrix Zero|Alesssro|2026-12-22
+pc|Girls' Frontline 2: Exilium (cliente chino)|jhon1466|2026-12-22
+pc|Star Citizen (ES Plus)|LetalDark|2026-12-22
