@@ -11,7 +11,7 @@ const webSegura = u => /^https?:\/\/\S+$/i.test(u || '') ? u : '';
 const nombreSis = s => (window.SYS || {})[s] || s;
 const num = n => n.toLocaleString('es-ES');
 const PC = new Set(['dos', 'windows', 'scummvm', 'easyrpg', 'pc']);
-const MODERNAS = new Set(['switch', 'ps3', 'ps4', 'ps5', 'wiiu', 'xbox360', 'xboxone']);
+const MODERNAS = new Set(['switch', 'ps3', 'ps4', 'ps5', 'wiiu', 'xbox360', 'xboxone', 'android']);
 const A_MANO = new Set([...PC, ...MODERNAS]);
 
 let indice = null, porCrc = new Map(), porToken = new Map();

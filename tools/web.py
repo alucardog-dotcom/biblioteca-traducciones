@@ -42,7 +42,7 @@ ANTIVIRUS = ('<p class="antivirus"><b>Antes de abrir un instalador o un .exe, p�
 LIBRETRO = {}  # nombres de los sistemas en thumbnails.libretro.com (de centro_datos.json); lo rellena main()
 PC = {'dos', 'windows', 'scummvm', 'easyrpg', 'pc'}
 # Consolas de hoy: sus traducciones son mods que se instalan a mano (como MODERNAS en ui/app.js).
-MODERNAS = {'switch', 'ps3', 'ps4', 'ps5', 'wiiu', 'xbox360', 'xboxone'}
+MODERNAS = {'switch', 'ps3', 'ps4', 'ps5', 'wiiu', 'xbox360', 'xboxone', 'android'}
 # Traducciones cuyo parche ya no se conserva: su web cerró y archive.org guarda la página, pero no el fichero. Lo dice
 # la nota de la ficha («El fichero (x.zip, 9 KB) no está en archive.org», «archive.org no guarda el parche (x.7z)»…).
 # Salen en «Traducciones perdidas», que pide copias a quien las conserve. Las fichas sin enlace se quedan fuera: su
@@ -1508,7 +1508,14 @@ def pagina_juego(gr, sysn, libretro, base, ctx):
         return f'{cuantas} al español de {titulo} para {nombre_sis}' + (f', de {q}' if q else '') + det + cierre
     desc = el_mas_largo_que_quepa([desc_con(3, detalle), desc_con(2, detalle), desc_con(1, detalle), desc_con(1, ''),
                                    desc_con(0, '')], MAX_DESC)
-    if s in MODERNAS:
+    if s == 'android':
+        como = """<ol class="pasos">
+      <li>Instala el juego en tu móvil o tableta.</li>
+      <li>Abre la página de la traducción y comprueba qué versión del juego y de Android pide.</li>
+      <li>Instálala como explique su autor.</li>
+    </ol>
+    <p class="suave">Necesitas tu propia copia del juego: ni la web ni el programa descargan juegos.</p>"""
+    elif s in MODERNAS:
         como = f"""<ol class="pasos">
       <li>Abre la página de la traducción y comprueba qué versión o actualización del juego pide.</li>
       <li>Copia el mod en la carpeta de mods de tu emulador (Ryujinx, RPCS3, shadPS4, Cemu, Xenia…) o de tu consola con firmware modificado, como explique el traductor.</li>
@@ -1570,7 +1577,7 @@ def pagina_juego(gr, sysn, libretro, base, ctx):
                     if autor else '<a class="btn primario grande" href="#traducciones">Ver la traducción</a>')
                    + '<p class="suave aviso-j">No es un parche: se instala como explica su autor, copiando sus archivos o con su instalador.</p>')
     else:  # PC y consolas de hoy: se instalan a mano
-        donde = 'en la carpeta del juego' if s in PC else 'como mod en el emulador o en la consola'
+        donde = 'en la carpeta del juego' if s in PC else 'en el móvil o la tableta' if s == 'android' else 'como mod en el emulador o en la consola'
         botones = ir_a_la_traduccion(una) + ('' if abandonadas else
                                              f'<p class="suave aviso-j">Se instala{"n" if n > 1 else ""} a mano, {donde}, como explica su autor.</p>')
     # «Avisar de un problema» (22-11-2026, sugerencia de un lector): el correo de contacto con el juego, el sistema y la

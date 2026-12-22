@@ -4,10 +4,10 @@
 // red lo hace el programa (src-tauri) con invoke().
 
 const T = window.__TAURI__;
-const SYS = {nes:'NES',fds:'Famicom Disk System',snes:'Super Nintendo',satellaview:'Satellaview',sufami:'SuFami Turbo',gb:'Game Boy',gbc:'Game Boy Color',gba:'Game Boy Advance',n64:'Nintendo 64',nds:'Nintendo DS','3ds':'Nintendo 3DS',virtualboy:'Virtual Boy',gamecube:'GameCube',wii:'Wii',sg1000:'SG-1000',mastersystem:'Master System',gamegear:'Game Gear',megadrive:'Mega Drive',sega32x:'32X',megacd:'Mega CD',saturn:'Saturn',dreamcast:'Dreamcast',psx:'PlayStation',ps2:'PlayStation 2',psp:'PSP',psvita:'PS Vita',pcengine:'PC Engine',supergrafx:'SuperGrafx',pcenginecd:'PC Engine CD',pcfx:'PC-FX',neogeo:'Neo Geo',neogeocd:'Neo Geo CD',ngp:'Neo Geo Pocket',ngpc:'Neo Geo Pocket Color',wswan:'WonderSwan',wswanc:'WonderSwan Color',msx1:'MSX',msx2:'MSX2',pc98:'PC-98',x68000:'X68000',zxspectrum:'ZX Spectrum',amstradcpc:'Amstrad CPC',c64:'Commodore 64','3do':'3DO',colecovision:'ColecoVision',dos:'MS-DOS',windows:'Windows clásico',scummvm:'ScummVM',easyrpg:'RPG Maker',arcade:'Arcade',lynx:'Atari Lynx',xbox:'Xbox',switch:'Nintendo Switch',ps3:'PlayStation 3',ps4:'PlayStation 4',ps5:'PlayStation 5',wiiu:'Wii U',xbox360:'Xbox 360',xboxone:'Xbox One',pc:'PC'};
+const SYS = {nes:'NES',fds:'Famicom Disk System',snes:'Super Nintendo',satellaview:'Satellaview',sufami:'SuFami Turbo',gb:'Game Boy',gbc:'Game Boy Color',gba:'Game Boy Advance',n64:'Nintendo 64',nds:'Nintendo DS','3ds':'Nintendo 3DS',virtualboy:'Virtual Boy',gamecube:'GameCube',wii:'Wii',sg1000:'SG-1000',mastersystem:'Master System',gamegear:'Game Gear',megadrive:'Mega Drive',sega32x:'32X',megacd:'Mega CD',saturn:'Saturn',dreamcast:'Dreamcast',psx:'PlayStation',ps2:'PlayStation 2',psp:'PSP',psvita:'PS Vita',pcengine:'PC Engine',supergrafx:'SuperGrafx',pcenginecd:'PC Engine CD',pcfx:'PC-FX',neogeo:'Neo Geo',neogeocd:'Neo Geo CD',ngp:'Neo Geo Pocket',ngpc:'Neo Geo Pocket Color',wswan:'WonderSwan',wswanc:'WonderSwan Color',msx1:'MSX',msx2:'MSX2',pc98:'PC-98',x68000:'X68000',zxspectrum:'ZX Spectrum',amstradcpc:'Amstrad CPC',c64:'Commodore 64','3do':'3DO',colecovision:'ColecoVision',dos:'MS-DOS',windows:'Windows clásico',scummvm:'ScummVM',easyrpg:'RPG Maker',arcade:'Arcade',lynx:'Atari Lynx',xbox:'Xbox',switch:'Nintendo Switch',ps3:'PlayStation 3',ps4:'PlayStation 4',ps5:'PlayStation 5',wiiu:'Wii U',xbox360:'Xbox 360',xboxone:'Xbox One',android:'Android',pc:'PC'};
 const PC = new Set(['dos', 'windows', 'scummvm', 'easyrpg', 'pc']);
 // Consolas de hoy: sus traducciones son mods que se instalan a mano, como las de PC.
-const MODERNAS = new Set(['switch', 'ps3', 'ps4', 'ps5', 'wiiu', 'xbox360', 'xboxone']);
+const MODERNAS = new Set(['switch', 'ps3', 'ps4', 'ps5', 'wiiu', 'xbox360', 'xboxone', 'android']);
 const A_MANO = new Set([...PC, ...MODERNAS]);
 const TIENDA = {steam: 'Steam', gog: 'GOG', epic: 'Epic Games'};
 const F = {sistema:0, juego:1, orig:2, grupo:3, version:4, fecha:5, estado:6, fmt:7, rom:8, crc:9, sha1:10, url:11, fuente:12, notas:13};
@@ -1065,7 +1065,9 @@ function abrirFicha(r, p) {
 
   html += '<div class="f-sec">Tu juego</div>';
   if (A_MANO.has(r.s)) {
-    html += MODERNAS.has(r.s)
+    html += r.s === 'android'
+      ? '<p class="muted">Las traducciones de Android se instalan en el móvil o la tableta, siguiendo las instrucciones del traductor. Necesitas tener el juego en el dispositivo.</p>'
+      : MODERNAS.has(r.s)
       ? '<p class="muted">Las traducciones de las consolas de hoy son mods: se copian en la carpeta de mods del emulador (Ryujinx, RPCS3, shadPS4, Cemu, Xenia…) o de la consola con firmware modificado, siguiendo las instrucciones del traductor. Comprueba que tu juego tiene la versión o la actualización que pide.</p>'
       : '<p class="muted">Las traducciones de PC se instalan sobre la carpeta del juego siguiendo las instrucciones del traductor (normalmente, copiar sus ficheros o ejecutar su instalador). Haz antes una copia de lo que vaya a sustituir.</p>';
     if (opciones.length) {
