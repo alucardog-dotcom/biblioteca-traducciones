@@ -101,7 +101,6 @@ nds|Dramatic Dungeon: Sakura Taisen – Kimi Aru ga Tame|alexen64bits|2026-12-14
 nds|Super Robot Taisen OG Saga: Endless Frontier|Alesssro|2026-12-15
 nds|Super Robot Taisen OG Saga: Endless Frontier EXCEED|Alesssro|2026-12-15
 gba|Pokemon Ghost Grey|SeCaVa|2026-12-16
-gba|Pokemon Radical Red|SeCaVa|2026-12-16
 gba|Pokémon Odyssey|SeCaVa|2026-12-16
 gba|Pokémon SoulGold|SeCaVa|2026-12-16
 gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-16
@@ -136,20 +135,21 @@ gba|Riviera: The Promised Land|alexen64bits|2026-12-20
 3ds|The Great Ace Attorney: The Adventures of Ryunosuke Naruhodo|alexen64bits|2026-12-20
 ps2|Rurouni Kenshin: Enjou! Kyoto Rinne|alexen64bits|2026-12-20
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-20
-pc|Project Cyrodiil: Abecean Shores (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-20
 pc|Star Citizen|SC en Español|2026-12-20
 ps2|Shinki Gensou: Spectral Souls|Alesssro|2026-12-20
 dreamcast|Eldorado Gate|Alesssro|2026-12-21
 gba|Pokemon Lazarus|SeCaVa|2026-12-21
 pc|Battle Brothers|MagnusLioncaster, Hjensikk, AMarauder, ElGranFoca y backmind|2026-12-21
-pc|Skyrim: Home of the Nords (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-21
-pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-21
 gba|Black Matrix Zero|Alesssro|2026-12-22
 pc|Girls' Frontline 2: Exilium (cliente chino)|jhon1466|2026-12-22
-pc|Star Citizen (ES Plus)|LetalDark|2026-12-22
 dreamcast|Blue Stinger|johanderohan (Parches en Castellano)|2026-12-22
 pc|Higurashi When They Cry Hou - Ch.1 Onikakushi|Universo When They Cry y LambdaDeltaGames; guía de 120k y ShimaU.U|2026-12-22
 pc|Higurashi no Naku Koro ni: Onikakushi|ShimakoNakatsu|2026-12-22
 pc|Higurashi When They Cry Hou - Ch.2 Watanagashi|Universo When They Cry y LambdaDeltaGames; guía de 120k|2026-12-22
 pc|Persona 5: The Phantom X|P5XTES (Darkusze)|2026-12-22
 snes|Super Star Wars|johanderohan (Parches en Castellano)|2026-12-22
+gba|Pokemon Radical Red|SeCaVa|2026-12-23
+pc|Project Cyrodiil: Abecean Shores (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
+pc|Skyrim: Home of the Nords (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
+pc|Star Citizen (ES Plus)|LetalDark|2026-12-23
+pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
