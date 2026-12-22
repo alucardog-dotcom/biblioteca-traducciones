@@ -123,7 +123,6 @@ pc|CHAOS;HEAD NOAH|Onitaku|2026-12-17
 pc|Rance 03|1Nahuel1|2026-12-17
 ps2|Namco x Capcom|Alesssro|2026-12-17
 pc|Necesse (mejora de la traducción oficial)|parcew|2026-12-18
-3ds|Shin Megami Tensei: Devil Summoner - Soul Hackers|alexen64bits|2026-12-18
 3ds|Medarot DUAL (Kuwagata Ver.)|alexen64bits|2026-12-18
 3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-18
 3ds|Phoenix Wright: Ace Attorney Trilogy|alexen64bits|2026-12-18
@@ -153,3 +152,4 @@ pc|Project Cyrodiil: Abecean Shores (mod de The Elder Scrolls III: Morrowind)|Ju
 pc|Skyrim: Home of the Nords (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-23
 pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
+3ds|Shin Megami Tensei: Devil Summoner - Soul Hackers|alexen64bits|2026-12-23
