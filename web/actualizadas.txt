@@ -153,3 +153,4 @@ pc|Skyrim: Home of the Nords (mod de The Elder Scrolls III: Morrowind)|Julius Sp
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-23
 pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
 3ds|Shin Megami Tensei: Devil Summoner - Soul Hackers|alexen64bits|2026-12-23
+3ds|MonHun Nikki: Poka Poka Airou Mura DX|ramiro634|2026-12-23
