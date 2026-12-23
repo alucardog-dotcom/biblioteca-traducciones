@@ -147,10 +147,12 @@ pc|Higurashi no Naku Koro ni: Onikakushi|ShimakoNakatsu|2026-12-22
 pc|Higurashi When They Cry Hou - Ch.2 Watanagashi|Universo When They Cry y LambdaDeltaGames; guía de 120k|2026-12-22
 pc|Persona 5: The Phantom X|P5XTES (Darkusze)|2026-12-22
 snes|Super Star Wars|johanderohan (Parches en Castellano)|2026-12-22
-gba|Pokemon Radical Red|SeCaVa|2026-12-23
 pc|Project Cyrodiil: Abecean Shores (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
 pc|Skyrim: Home of the Nords (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-23
 pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
 3ds|Shin Megami Tensei: Devil Summoner - Soul Hackers|alexen64bits|2026-12-23
 3ds|MonHun Nikki: Poka Poka Airou Mura DX|ramiro634|2026-12-23
+3ds|Shin Megami Tensei: Devil Survivor Overclocked|Alesssro|2026-12-24
+gba|Pokemon Radical Red|SeCaVa|2026-12-24
+switch|Tokyo Mirage Sessions ♯FE Encore|Gaprelrose|2026-12-24
