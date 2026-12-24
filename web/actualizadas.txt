@@ -105,7 +105,6 @@ gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-16
 ps2|Neon Genesis Evangelion 2|alexen64bits|2026-12-16
 psvita|Lost Dimension|alexen64bits|2026-12-16
 pc|The Caligula Effect 2|Lemulte|2026-12-16
-3ds|Shin Megami Tensei IV: Apocalypse|johanderohan (Parches en Castellano)|2026-12-16
 gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2026-12-16
 nds|Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki|johanderohan (Parches en Castellano)|2026-12-16
 psx|Persona 2: Batsu (Eternal Punishment)|johanderohan (Parches en Castellano)|2026-12-16
@@ -163,3 +162,10 @@ nds|Shin Megami Tensei: Strange Journey|johanderohan (Parches en Castellano)|202
 pcenginecd|Emerald Dragon|johanderohan (Parches en Castellano)|2026-12-24
 pcenginecd|YAWARA! A Fashionable Judo Girl!|johanderohan (Parches en Castellano)|2026-12-24
 ps2|Suikoden III|johanderohan (Parches en Castellano)|2026-12-24
+3ds|Shin Megami Tensei IV: Apocalypse|johanderohan (Parches en Castellano)|2026-12-24
+3ds|Shin Megami Tensei: Devil Survivor 2 Record Breaker|johanderohan (Parches en Castellano)|2026-12-24
+3ds|Shin Megami Tensei: Devil Survivor Overclocked|johanderohan (Parches en Castellano)|2026-12-24
+3ds|Shin Megami Tensei: Strange Journey Redux|johanderohan (Parches en Castellano)|2026-12-24
+gamecube|killer7|johanderohan (Parches en Castellano)|2026-12-24
+gba|Magical Vacation|johanderohan (Parches en Castellano)|2026-12-24
+snes|Go Go Ackman|Traducciones CRT|2026-12-24
