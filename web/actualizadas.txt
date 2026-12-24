@@ -108,7 +108,6 @@ pc|The Caligula Effect 2|Lemulte|2026-12-16
 3ds|Shin Megami Tensei IV: Apocalypse|johanderohan (Parches en Castellano)|2026-12-16
 gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2026-12-16
 nds|Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki|johanderohan (Parches en Castellano)|2026-12-16
-pcenginecd|Emerald Dragon|johanderohan (Parches en Castellano)|2026-12-16
 psx|Persona 2: Batsu (Eternal Punishment)|johanderohan (Parches en Castellano)|2026-12-16
 psx|Policenauts|johanderohan (Parches en Castellano)|2026-12-16
 psp|Kurohyou: Ryu ga Gotoku Shinshou|alexen64bits|2026-12-17
@@ -158,3 +157,9 @@ ps2|Shin Megami Tensei III: Nocturne Maniax Chronicle Edition|alexen64bits|2026-
 psp|Star Ocean: First Departure|alexen64bits|2026-12-24
 ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-24
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-24
+n64|Mario Golf|johanderohan (Parches en Castellano)|2026-12-24
+n64|Neon Genesis Evangelion|johanderohan (Parches en Castellano)|2026-12-24
+nds|Shin Megami Tensei: Strange Journey|johanderohan (Parches en Castellano)|2026-12-24
+pcenginecd|Emerald Dragon|johanderohan (Parches en Castellano)|2026-12-24
+pcenginecd|YAWARA! A Fashionable Judo Girl!|johanderohan (Parches en Castellano)|2026-12-24
+ps2|Suikoden III|johanderohan (Parches en Castellano)|2026-12-24
