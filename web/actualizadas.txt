@@ -72,7 +72,6 @@ pc|The House in Fata Morgana|El Benjaa|2026-12-07
 3ds|The Legend of Korra: A New Era Begins|alexen64bits|2026-12-08
 psp|Blaze Union: Story to Reach the Future|alexen64bits|2026-12-08
 ps2|Fullmetal Alchemist 3: Kami o Tsugu Shoujo|alexen64bits|2026-12-08
-psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-08
 psx|Eternal Eyes|Alesssro|2026-12-08
 psx|Vandal Hearts|Alesssro|2026-12-08
 psx|Dragon Quest VII|alexen64bits|2026-12-09
@@ -84,7 +83,6 @@ psp|The Legend of Heroes: Trails in the Sky SC|alexen64bits|2026-12-11
 psx|TearRing Saga: Yutona Eiyuu Senki|alexen64bits|2026-12-11
 psp|Ys Seven|alexen64bits|2026-12-11
 ps2|Tsugunai: Atonement|alexen64bits|2026-12-11
-psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-11
 gba|Pokemon Unbound|SeCaVa|2026-12-13
 ps2|Shadow Hearts|Alesssro|2026-12-13
 pc|Darkest Dungeon (mejora de traducción)|InF3RNo (Crinlorite)|2026-12-13
@@ -110,8 +108,6 @@ nds|Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki|johanderohan (Parc
 psx|Persona 2: Batsu (Eternal Punishment)|johanderohan (Parches en Castellano)|2026-12-16
 psx|Policenauts|johanderohan (Parches en Castellano)|2026-12-16
 psp|Kurohyou: Ryu ga Gotoku Shinshou|alexen64bits|2026-12-17
-switch|Grandia HD Collection|alexen64bits|2026-12-17
-3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-17
 psx|The Adventure of Little Ralph|alexen64bits|2026-12-17
 gba|Pokemon Emerald Rogue EX|SeCaVa|2026-12-17
 pc|CHAOS;CHILD|Onitaku|2026-12-17
@@ -143,7 +139,6 @@ pc|Project Cyrodiil: Abecean Shores (mod de The Elder Scrolls III: Morrowind)|Ju
 pc|Skyrim: Home of the Nords (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-23
 pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
-3ds|Shin Megami Tensei: Devil Summoner - Soul Hackers|alexen64bits|2026-12-23
 3ds|MonHun Nikki: Poka Poka Airou Mura DX|ramiro634|2026-12-23
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|Alesssro|2026-12-24
 gba|Pokemon Radical Red|SeCaVa|2026-12-24
@@ -152,7 +147,6 @@ gba|Riviera: The Promised Land|alexen64bits|2026-12-24
 psp|Fate/Extra CCC|alexen64bits|2026-12-24
 3ds|The Great Ace Attorney: The Adventures of Ryunosuke Naruhodo|alexen64bits|2026-12-24
 3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-24
-ps2|Shin Megami Tensei III: Nocturne Maniax Chronicle Edition|alexen64bits|2026-12-24
 psp|Star Ocean: First Departure|alexen64bits|2026-12-24
 ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-24
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-24
@@ -169,3 +163,12 @@ ps2|Suikoden III|johanderohan (Parches en Castellano)|2026-12-24
 gamecube|killer7|johanderohan (Parches en Castellano)|2026-12-24
 gba|Magical Vacation|johanderohan (Parches en Castellano)|2026-12-24
 snes|Go Go Ackman|Traducciones CRT|2026-12-24
+3ds|Project X Zone|alexen64bits|2026-12-25
+3ds|Shin Megami Tensei: Devil Summoner - Soul Hackers|alexen64bits|2026-12-25
+gbc|Repugnant Bounty|alexen64bits|2026-12-25
+switch|Grandia HD Collection|alexen64bits|2026-12-25
+nds|Naruto RPG 3: Reijū vs. Konoha Shōtai|alexen64bits|2026-12-25
+ps2|Shin Megami Tensei III: Nocturne Maniax Chronicle Edition|alexen64bits|2026-12-25
+psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-25
+psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-25
+3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-25
