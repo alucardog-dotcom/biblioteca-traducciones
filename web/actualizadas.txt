@@ -74,7 +74,6 @@ psp|Blaze Union: Story to Reach the Future|alexen64bits|2026-12-08
 ps2|Fullmetal Alchemist 3: Kami o Tsugu Shoujo|alexen64bits|2026-12-08
 psx|Eternal Eyes|Alesssro|2026-12-08
 psx|Vandal Hearts|Alesssro|2026-12-08
-psx|Dragon Quest VII|alexen64bits|2026-12-09
 snes|Yu Yu Hakusho|alexen64bits|2026-12-10
 pc|just volleyball|Biblioteca de traducciones|2026-12-10
 3ds|Inazuma Eleven 1·2·3!! Endō Mamoru Densetsu|luishidalgoa|2026-12-11
@@ -136,7 +135,6 @@ pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026
 gba|Pokemon Radical Red|SeCaVa|2026-12-24
 switch|Tokyo Mirage Sessions ♯FE Encore|Gaprelrose|2026-12-24
 gba|Riviera: The Promised Land|alexen64bits|2026-12-24
-psp|Fate/Extra CCC|alexen64bits|2026-12-24
 3ds|The Great Ace Attorney: The Adventures of Ryunosuke Naruhodo|alexen64bits|2026-12-24
 3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-24
 psp|Star Ocean: First Departure|alexen64bits|2026-12-24
@@ -158,7 +156,6 @@ snes|Go Go Ackman|Traducciones CRT|2026-12-24
 3ds|Project X Zone|alexen64bits|2026-12-25
 3ds|Shin Megami Tensei: Devil Summoner - Soul Hackers|alexen64bits|2026-12-25
 gbc|Repugnant Bounty|alexen64bits|2026-12-25
-switch|Grandia HD Collection|alexen64bits|2026-12-25
 nds|Naruto RPG 3: Reijū vs. Konoha Shōtai|alexen64bits|2026-12-25
 ps2|Shin Megami Tensei III: Nocturne Maniax Chronicle Edition|alexen64bits|2026-12-25
 psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-25
@@ -178,3 +175,11 @@ ps2|The Fear|Glutenkill|2026-12-26
 psp|Elminage Gothic: Ulm Zakir to Yami no Gishiki|Glutenkill|2026-12-26
 pc|CHAOS;HEAD NOAH|Onitaku|2026-12-27
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-27
+3ds|Theatrhythm Final Fantasy: Curtain Call|alexen64bits|2026-12-27
+psp|Conception: Ore no Kodomo o Unde Kure!!|alexen64bits|2026-12-27
+nds|Ace Attorney Investigations 2: Prosecutor's Gambit|alexen64bits|2026-12-27
+psp|Fate/Extra CCC|alexen64bits|2026-12-27
+nds|Infinite Space|alexen64bits|2026-12-27
+3ds|Tales of the Abyss|alexen64bits|2026-12-27
+switch|Grandia HD Collection|alexen64bits|2026-12-27
+psx|Dragon Quest VII|alexen64bits|2026-12-27
