@@ -73,11 +73,12 @@ nes|Castlevania III: Dracula’s Curse|Blade133bo	93	lb:471 +ts +2trad
 nes|Contra|Chilensis	93	lb:753 +3trad
 nes|Contra|Traducciones Wave	93	lb:753 +3trad
 pc|Project Zomboid (claves de la Build 42)|VL4N	93	lb:108 st:373205
-nes|Castlevania|Chilensis	92	lb:707 +5trad
-nes|Castlevania|DJ Traducciones	92	lb:707 +5trad
-nes|Castlevania|Julian L.	92	lb:707 +5trad
-nes|Castlevania|Tanero	92	lb:707 +5trad
-nes|Castlevania|Traducciones Wave	92	lb:707 +5trad
+nes|Castlevania|Chilensis	92	lb:707 +6trad
+nes|Castlevania|DJ Traducciones	92	lb:707 +6trad
+nes|Castlevania|Enxebre Traducións	92	lb:707 +6trad
+nes|Castlevania|Julian L.	92	lb:707 +6trad
+nes|Castlevania|Tanero	92	lb:707 +6trad
+nes|Castlevania|Traducciones Wave	92	lb:707 +6trad
 pc|ESPATALE (Undertale adaptado al español de España)|Yumalyx (sobre Undertale Spanish)	92	st:313374
 pc|Oxygen Not Included|Chirby	92	lb:34 st:136288 +4trad
 pc|Oxygen Not Included|Sokysniper	92	lb:34 st:136288 +4trad
@@ -97,6 +98,7 @@ pc|DELTARUNE|1Kenner	91	lb:84 st:129574 +6trad
 pc|DELTARUNE|DELTAÑ (LinuxPa)	91	lb:84 st:129574 +6trad
 pc|DELTARUNE|Puzzled_Art1048 (Score) y Weirdsei	91	lb:84 st:129574 +6trad
 pc|DELTARUNE|soykhaler	91	lb:84 st:129574 +6trad
+pc|Hades|Enxebre Traducións	91	lb:242 st:289678
 pc|Half-Life (Steam Legacy)|Ghost1432802	91	lb:275 st:118515 +3trad
 pc|Half-Life (aniversario 25)|Ghost1432802	91	lb:275 st:118515 +3trad
 pc|Half-Life (traducción mejorada)|Ghost1397314	91	lb:275 st:118515 +3trad
@@ -187,6 +189,8 @@ pc|Don't Starve|Nohemi	87	lb:62 st:97319 +2trad
 pc|Phantom Blade Zero|LongGripBR	87	lb:1 st:161117
 pc|Portal|Sir Ajolote	87	lb:299 st:175564
 pc|Resident Evil 2 (2019)|Primera Llamada	87	lb:137 st:161825
+psx|Silent Hill|Enxebre Traducións	87	lb:554 +2trad
+psx|Silent Hill|HistoryGames	87	lb:554 +2trad
 snes|Contra III: The Alien Wars|Traducciones Wave	87	lb:565 +2trad
 snes|Secret of Mana|Ereza Translations / Geno	87	lb:455 +4trad
 snes|Secret of Mana|Pkt	87	lb:455 +4trad
@@ -210,6 +214,7 @@ pc|Pizza Tower|Pepito Ralsei	86	lb:73 st:66843 +8trad
 pc|Pizza Tower|Raix26	86	lb:73 st:66843 +8trad
 pc|Pizza Tower|daniel random	86	lb:73 st:66843 +8trad
 pc|Plants vs. Zombies (decompilación)|Iandrc	86	lb:203 st:144861
+ps2|God of War|Enxebre Traducións	86	lb:679
 psx|Mega Man X4|Blade133bo	86	lb:239 +ts +4trad
 psx|Metal Gear Solid – Versión mejorada|GreenGoblin	86	lb:709
 snes|Final Fight 3|Blade133bo	86	lb:279 +ts +2trad
@@ -292,7 +297,6 @@ psx|Parasite Eve (versión japonesa)|GreenGoblin	83	lb:357 +4trad
 psx|Parasite Eve|GreenGoblin	83	lb:357 +4trad
 psx|Parasite Eve|NeXaR	83	lb:357 +4trad
 psx|Parasite Eve|Rod Traducciones / Ragnarok / Monicapo	83	lb:357 +4trad
-psx|Silent Hill|HistoryGames	83	lb:554
 snes|Final Fantasy VI|Traducciones Crackowia (Rod Mérida)	83	lb:543
 snes|Super Ghouls 'n Ghosts|Traducciones CRT	83	lb:404 +2trad
 snes|Super Ghouls 'n Ghosts|Traducciones Wave	83	lb:404 +2trad
@@ -574,6 +578,7 @@ pc|Phoenix Wright: Ace Attorney Trilogy|Onitaku	76	lb:36 st:36417
 pc|Senren*Banka|Taikutsu Translations (TaikutsuTL)	76	st:34091
 pc|Sonic Generations (2011)|SON0R0	76	lb:193 st:20312 +2trad
 pc|Sonic Generations (2011)|señorDane	76	lb:193 st:20312 +2trad
+pc|Tainted Grail: The Fall of Avalon|ondaplana	76	lb:19 st:35480
 pc|VA-11 Hall-A: Cyberpunk Bartender Action|Clan DLAN; guía de Søach	76	lb:20 st:33977
 pc|Wandering Sword|shadowman1	76	lb:3 st:37910
 pc|Warm Snow|shadowman1	76	lb:6 st:35380
@@ -629,12 +634,14 @@ nes|Rygar|Kale_1942	75	lb:192 +4trad
 nes|Rygar|Traducciones Wave	75	lb:192 +4trad
 nes|Rygar|spctrmxd	75	lb:192 +4trad
 nes|Teenage Mutant Ninja Turtles II: The Arcade Game|Traducciones Wave	75	lb:295
-pc|Look Outside|HelperkerX	75	lb:1 st:14391 +3trad
-pc|Look Outside|Zeronimous	75	lb:1 st:14391 +3trad
-pc|Look Outside|shadowman1	75	lb:1 st:14391 +3trad
+pc|Look Outside|HelperkerX	75	lb:1 st:14391 +4trad
+pc|Look Outside|Ucuku	75	lb:1 st:14391 +4trad
+pc|Look Outside|Zeronimous	75	lb:1 st:14391 +4trad
+pc|Look Outside|shadowman1	75	lb:1 st:14391 +4trad
 pc|Magical Girl Witch Trials|andresdev5	75	st:31150
 pc|My Winter Car|BadyX	75	st:19265 +2trad
 pc|My Winter Car|mazzylp94	75	st:19265 +2trad
+pc|Touhou Mystia's Izakaya|AKUMIP	75	lb:4 st:30989
 pc|Vampire: The Masquerade - Bloodlines (Unofficial Patch 11.5 en castellano)|Comunidad (basada en la traducción de Clan DLAN)	75	lb:79 st:13995 +4trad
 pc|Vampire: The Masquerade - Bloodlines|Clan DLAN	75	lb:79 st:13995 +4trad
 pc|Vampire: The Masquerade - Bloodlines|Clan DLAN; guía de Maximiliam_hs	75	lb:79 st:13995 +4trad
@@ -764,6 +771,8 @@ gamecube|Resident Evil 4|Estudio Cases	72	lb:234
 gba|Castlevania: Harmony of Dissonance|alexarroyoduque	72	lb:241
 gb|Castlevania: The Adventure|CUE	72	lb:177 +2trad
 gb|Castlevania: The Adventure|Traducciones Wave	72	lb:177 +2trad
+mastersystem|Phantasy Star|Enxebre Traducións	72	lb:181 +2trad
+mastersystem|Phantasy Star|Lukas	72	lb:181 +2trad
 mastersystem|Sonic the Hedgehog|Traducciones Wave	72	lb:244
 megadrive|Earthworm Jim 2|Traducciones Wave	72	lb:179 +2trad
 megadrive|Earthworm Jim 2|m0sca	72	lb:179 +2trad
@@ -876,6 +885,8 @@ nes|The Battle of Olympus|jackic	71	lb:156 +2trad
 pc|ATLYSS|TheCyberCafeMAN	71	st:19408
 pc|Bigfoot|cireja	71	lb:5 st:17905
 pc|Blue Prince|ORider	71	lb:19 st:18307
+pc|CLANNAD|Igna	71	lb:15 st:10058 +2trad
+pc|CLANNAD|Key Spanish Fanclub (KeySF)	71	lb:15 st:10058 +2trad
 pc|Half-Life: Blue Shift|Ghost1432802	71	lb:80 st:18868
 pc|Lost Castle 2|Dark0s	71	lb:1 st:11180 +2trad
 pc|Lost Castle 2|fulliamods	71	lb:1 st:11180 +2trad
@@ -884,6 +895,8 @@ pc|Project Wingman|mierdosky	71	lb:30 st:18875
 pc|Robo Quest|tatapindi	71	lb:14 st:19326
 pc|She Will Punish Them|Kelphisto	71	lb:6 st:17161
 pc|Subverse|JU4N73RR4	71	lb:11 st:19048
+pc|Suzerain|Calculín	71	lb:8 st:10713 +2trad
+pc|Suzerain|Enxebre Traducións	71	lb:8 st:10713 +2trad
 pc|Witchfire|OscarSn	71	lb:17 st:17569
 psx|Mega Man 8|Vagrant Traducciones	71	lb:156 +2trad
 psx|Tekken|Mat ountio	71	lb:213
@@ -956,6 +969,7 @@ pc|Fallout|Clan DLAN	70	lb:46 st:16862
 pc|Murders on the Yangtze River|Lemulte	70	lb:2 st:16014
 pc|Nuclear Throne Together (mod multijugador)|ElTormakzXD (sobre la de polifonika!studio)	70	st:15122
 pc|Resident Evil 0|Primera Llamada	70	st:14958
+pc|Shift at Midnight|Enxebre Traducións	70	st:15186
 pc|Sonic Adventure DX (retraducción al español latino)|kawaiikaorichan (sobre la de Windii)	70	lb:43 st:15861
 pc|Stationeers|LetalDark	70	lb:2 st:8668 +2trad
 pc|Stationeers|socramazibi	70	lb:2 st:8668 +2trad
@@ -1040,9 +1054,6 @@ pc|Sunless Sea: Zubmariner|shadowman1	69	st:7650 +2trad
 pc|The Banner Saga|Clan DLAN	69	lb:48 st:13497
 pc|Witch on the Holy Night|Sotix9	69	lb:3 st:7516 +2trad
 pc|Witch on the Holy Night|Taikutsu Translations (TaikutsuTL)	69	lb:3 st:7516 +2trad
-pc|Yakuza 5 Remastered|Farolito Productions (Cafe y osa), con diálogos neutros de dan_kloud	69	lb:42 st:6273 +3trad
-pc|Yakuza 5 Remastered|FarolitoProductions	69	lb:42 st:6273 +3trad
-pc|Yakuza 5 Remastered|NMUI	69	lb:42 st:6273 +3trad
 pc|Yet Another Zombie Survivors|shadowman1	69	lb:14 st:14770
 psx|Apocalypse|Asc	69	lb:144 +2trad
 psx|Apocalypse|PeterDelta	69	lb:144 +2trad
@@ -1067,7 +1078,6 @@ gamecube|The Legend of Zelda: Twilight Princess|Zorg	68	lb:173
 gbc|Super Mario Bros. Deluxe|PalKnight	68	lb:176
 gb|Mega Man: Dr. Wily's Revenge|Blade133bo	68	lb:132 +2trad
 gb|Mega Man: Dr. Wily's Revenge|Traducciones Wave	68	lb:132 +2trad
-mastersystem|Phantasy Star|Lukas	68	lb:181
 mastersystem|Sonic the Hedgehog 2|Traducciones Wave	68	lb:169
 megadrive|After Burner II|Traducciones Wave	68	lb:174
 megadrive|Ecco the Dolphin|Traducciones Wave	68	lb:177
@@ -1087,6 +1097,7 @@ nes|Code Name: Viper|DJ Traducciones	68	lb:111 +3trad
 nes|Code Name: Viper|JONNYVILLA2088	68	lb:111 +3trad
 nes|Crystalis|Teterilla	68	lb:179
 nes|Galaga - Demons of Death|Traducciones Wave	68	lb:169
+nes|Galaga: Definitive Edition|Traducciones Ray	68	lb:169
 nes|God Slayer: Haruka Tenkuu no Sonata|jackic	68	lb:179
 nes|Mother|	68	lb:175
 nes|Shatterhand|Traducciones Wave	68	lb:169
@@ -1127,8 +1138,6 @@ pc|The Legend of Zelda: Ocarina of Time (Ship of Harkinian)|Amaro (xoascf)	68	lb
 pc|The Legend of Zelda: Ocarina of Time (Ship of Harkinian)|Bananite5522858	68	lb:114 +3trad
 pc|The Legend of Zelda: Ocarina of Time (Ship of Harkinian)|Stiv-On	68	lb:114 +3trad
 pc|Vein|stizz	68	lb:3 st:12300
-pc|Yakuza 6: The Song of Life|FarolitoProductions	68	lb:37 st:7079 +2trad
-pc|Yakuza 6: The Song of Life|NMUI00	68	lb:37 st:7079 +2trad
 psx|Ace Combat 2|FJVERALV (Fveralv)	68	lb:169
 psx|Final Fantasy Origins|CUE	68	lb:127 +2trad
 psx|Final Fantasy Origins|Fortaleza Romhack	68	lb:127 +2trad
@@ -1190,7 +1199,6 @@ nes|The Little Mermaid|Traducciones Wave	67	lb:121 +2trad
 pcengine|Aero Blasters|Traducciones Wave	67	lb:167
 pcengine|Devil's Crush|Traducciones Wave	67	lb:163
 pcengine|Splatterhouse|Traducciones Wave	67	lb:162
-pc|CLANNAD|Key Spanish Fanclub (KeySF)	67	lb:15 st:10058
 pc|Duck Detective: The Secret Salami|Lugocain	67	lb:6 st:6165 +2trad
 pc|Duck Detective: The Secret Salami|MJMA	67	lb:6 st:6165 +2trad
 pc|Final Fantasy Tactics: The Ivalice Chronicles|shadowman1	67	lb:10 st:5881 +2trad
@@ -1202,10 +1210,7 @@ pc|Nuclear Option|9138noms	67	st:10894
 pc|Rabbit and Steel|Nerongo	67	st:10273
 pc|Raging Loop|ElverGalarga1990	67	lb:2 st:10957
 pc|Stonehearth (castellano con tonada argentina)|MrAkimo	67	lb:5 st:10668
-pc|Suzerain|Calculín	67	lb:8 st:10713
 pc|Valkyria Chronicles|Ribald (Clan DLAN)	67	lb:69 st:10872
-pc|Yakuza 4 Remastered|FarolitoProductions	67	lb:35 st:5715 +2trad
-pc|Yakuza 4 Remastered|Traductor anónimo del foro en español de Steam; guía de Miguel Corleone (LaMafiadelVicio)	67	lb:35 st:5715 +2trad
 psp|Final Fantasy Anniversary Edition|Skybladecloud	67	lb:157
 psx|Marvel vs. Capcom: Clash of Super Heroes|BnD Translations / gaki_deka	67	lb:158
 psx|Vandal Hearts|Alesssro	67	lb:116 +2trad
@@ -1390,6 +1395,9 @@ nes|RoboCop|Emu4ever	65	lb:100 +2trad
 nes|RoboCop|Traducciones Wave	65	lb:100 +2trad
 nes|Strider|Hiro X	65	lb:104 +2trad
 nes|Strider|Traducciones Wave	65	lb:104 +2trad
+nes|Sweet Home|Enxebre Traducións	65	lb:90 +3trad
+nes|Sweet Home|Mingus	65	lb:90 +3trad
+nes|Sweet Home|Traducciones Wave	65	lb:90 +3trad
 nes|Takahashi Meijin no Bouken Jima IV|PaladinKnights	65	lb:87 +4trad
 nes|Takahashi Meijin no Bouken Jima IV|Rockymitsu	65	lb:87 +4trad
 nes|Takahashi Meijin no Bouken Jima IV|Traducciones Wave	65	lb:87 +4trad
@@ -1517,6 +1525,7 @@ nes|The Simpsons: Bart vs. the World|koda	64	lb:93 +2trad
 nes|Wrath of the Black Manta|La Web de Dark-N	64	lb:82 +3trad
 nes|Wrath of the Black Manta|Traducciones Wave	64	lb:82 +3trad
 nes|Wrath of the Black Manta|eduardo	64	lb:82 +3trad
+nes|Yoshi|Óskar	64	lb:130
 pcengine|Bloody Wolf|Traducciones Wave	64	lb:132
 pcengine|Bomberman|Traducciones Wave	64	lb:126
 pcengine|Galaga '90|Traducciones Wave	64	lb:133
@@ -1526,6 +1535,8 @@ pc|Date Everything|elramdomcl	64	st:6776
 pc|Diablo (retraducción)|bbypka	64	lb:124
 pc|Grim Fandango Remastered|Alfrex	64	lb:74 st:7238
 pc|Marco & The Galaxy Dragon|Sharin-Sub	64	st:7260
+pc|Penumbra: Overture|Clan DLAN	64	lb:24 st:3841 +2trad
+pc|Penumbra: Overture|Enxebre Traducións	64	lb:24 st:3841 +2trad
 pc|Potionomics|shadowman1	64	lb:3 st:7032
 pc|Sonic Forces|kawaiikaorichan	64	lb:80 st:6804
 pc|The Elder Scrolls IV: Knights of the Nine|Clan DLAN	64	lb:133
@@ -1535,6 +1546,7 @@ pc|The Secret of Monkey Island (demo)|Pakolmo	64	lb:125
 pc|The Secret of Yonkey Island|Chrono_ch	64	lb:125
 pc|Ultimate Admiral: Dreadnoughts|Lord Kur	64	st:6707
 pc|WitchSpring R|locoroco96	64	lb:6 st:6910
+pc|Yakuza 6: The Song of Life|NMUI00	64	lb:37 st:7079
 psx|Alundra 2: A New Legend Begins|Bytechip	64	lb:126
 psx|Dragon Ball: Final Bout|BnD Translations / Clark	64	lb:124
 psx|Fighting Force|	64	lb:127
@@ -1612,9 +1624,13 @@ megadrive|ToeJam & Earl in Panic on Funkotron|Traducciones Wave	63	lb:122
 megadrive|Urban Strike|Traducciones Wave	63	lb:120
 n64|Duke Nukem: Zero Hour|jackic	63	lb:120
 n64|Quest 64|Dervour	63	lb:117
+nes|720°|Óskar	63	lb:118
+nes|Arch Rivals: A Basketbrawl!|Óskar	63	lb:115
 nes|Clash at Demonhead|Traducciones Wave	63	lb:122
 nes|Clu Clu Land|Traducciones Wave	63	lb:115
 nes|Cobra Triangle|Traducciones Wave	63	lb:122
+nes|Dick Tracy|koda	63	lb:89 +2trad
+nes|Dick Tracy|Óskar	63	lb:89 +2trad
 nes|Double Dribble|Traducciones Wave	63	lb:119
 nes|Dragon Spirit: The New Legend|Traducciones Wave	63	lb:116
 nes|Fester's Quest|Traducciones Wave	63	lb:117
@@ -1644,8 +1660,6 @@ nes|Snake Rattle 'n' Roll|Traducciones Wave	63	lb:115
 nes|Solomon's Key 2|Lukas	63	lb:120
 nes|Spy Hunter|Traducciones Wave	63	lb:116
 nes|Star Force|Traducciones Wave	63	lb:122
-nes|Sweet Home|Mingus	63	lb:90 +2trad
-nes|Sweet Home|Traducciones Wave	63	lb:90 +2trad
 nes|Terminator II - Judgement Day|Wave	63	lb:117
 nes|The Flintstones|Jackic	63	lb:115
 nes|The Immortal|Traducciones Crackowia (Rod Mérida)	63	lb:85 +2trad
@@ -1677,6 +1691,8 @@ pc|Tree of Savior|TreeOfSavior-Spanish	63	lb:13 st:5758
 pc|UnderRail|MetakWAR	63	lb:10 st:6436
 pc|Void Stranger|GiAnMMV (Void Stranger International)	63	lb:3 st:3379 +2trad
 pc|Void Stranger|fogosb	63	lb:3 st:3379 +2trad
+pc|Yakuza 4 Remastered|Traductor anónimo del foro en español de Steam; guía de Miguel Corleone (LaMafiadelVicio)	63	lb:35 st:5715
+pc|Yakuza 5 Remastered|NMUI	63	lb:42 st:6273
 ps2|Resident Evil Outbreak|	63	lb:122
 ps2|Xenosaga Episode II: Jenseits von Gut und Böse|Batnoska	63	lb:91 +2trad
 ps2|Xenosaga Episode II: Jenseits von Gut und Böse|JinK	63	lb:91 +2trad
@@ -1819,6 +1835,8 @@ psp|Shin Megami Tensei: Persona|Quete_importa (Jose-Chavez96)	62	lb:79 +2trad
 psx|Dead or Alive|SK50 Translate / Asitaka	62	lb:107
 psx|Mortal Kombat Mythologies: Sub-Zero|Futuretime23	62	lb:112
 psx|Syphon Filter 3|eduardo_a2j	62	lb:109
+saturn|Shining the Holy Ark|FJVERALV (Fveralv)	62	lb:79 +2trad
+saturn|Shining the Holy Ark|alexen64bits	62	lb:79 +2trad
 saturn|Shinobi X (Shin Shinobi Den)|kitchen34 (Delta Island) / Lg30 / Ml-Virtual	62	lb:113
 snes|Aero the Acro-Bat 2|semco	62	lb:107
 snes|Bishoujo Senshi Sailor Moon Another Story|Max1323	62	lb:80 +2trad
@@ -1934,6 +1952,7 @@ pc|CHAOS;HEAD NOAH|Onitaku	61	lb:3 st:2100 +3trad
 pc|Cave Story (NXEngine)|nxengine	61	lb:62 +4trad
 pc|Chaos;Head Noah|Taikutsu Translations (TaikutsuTL)	61	lb:3 st:2100 +3trad
 pc|Colony Ship|shadowman1	61	st:4270
+pc|Crisol: Theater of Idols|Enxebre Traducións	61	lb:11 st:4575
 pc|DRAMAtical Murder|Taikutsu Translations (TaikutsuTL)	61	lb:2 st:4806
 pc|Defilade|linkdeb	61	st:4431
 pc|Fate stay night REMASTERED|ElSensualXD	61	lb:2 st:4427
@@ -1951,9 +1970,13 @@ pc|Skyrim: Home of the Nords (mod de The Elder Scrolls III: Morrowind)|Julius Sp
 pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier	61	lb:103
 pc|The Excavation of Hob's Barrow|ORider	61	lb:13 st:2519 +2trad
 pc|The Excavation of Hob's Barrow|nralsd	61	lb:13 st:2519 +2trad
+pc|The Legend of Heroes: Trails of Cold Steel II|Donelys	61	lb:24 st:2786 +2trad
+pc|The Legend of Heroes: Trails of Cold Steel II|Pedrovl77	61	lb:24 st:2786 +2trad
 pc|The Simpsons: Hit & Run|Jebano	61	lb:102
 pc|Train 45|Hispaniza	61	st:4620
 ps2|Shadow Hearts: Covenant - Director's Cut (UnDub)|Lemulte	61	lb:101
+ps2|Shin Megami Tensei: Digital Devil Saga|Alesssro	61	lb:75 +2trad
+ps2|Shin Megami Tensei: Digital Devil Saga|johanderohan (Parches en Castellano)	61	lb:75 +2trad
 ps2|Star Ocean: Till the End of Time|JinK	61	lb:100
 ps2|Suikoden III|Yuzuy	61	lb:78 +2trad
 ps2|Suikoden III|johanderohan (Parches en Castellano)	61	lb:78 +2trad
@@ -2060,10 +2083,12 @@ megadrive|Venom - Spider-Man: Separation Anxiety|Traducciones Wave	60	lb:96
 megadrive|Zero Tolerance|Traducciones Wave	60	lb:95
 nes|Action 52|Traducciones Wave	60	lb:92
 nes|Adventures of Tom Sawyer|Traducciones Wave	60	lb:97
+nes|Al Unser Jr. Turbo Racing|Óskar	60	lb:97
 nes|Alfred Chicken|Traducciones Wave	60	lb:93
 nes|Alien Syndrome|Traducciones Wave	60	lb:95
 nes|Archon: The Light and the Dark|Traducciones Wave	60	lb:98
 nes|Athena|Traducciones Wave	60	lb:97
+nes|Bad News Baseball|Óskar	60	lb:92
 nes|BreakThru|Traducciones Wave	60	lb:92
 nes|California Games|Traducciones Wave	60	lb:97
 nes|Crash 'n' the Boys: Street Challenge|beinar-99	60	lb:97
@@ -2133,7 +2158,6 @@ pc|Little Goody Two Shoes|Iro (IrodoriCiel)	60	lb:1 st:2273 +2trad
 pc|Mega Man X Legacy Collection|RockmanationSA (fandub); adaptación de jacgames	60	lb:39 st:4110
 pc|Melty Blood: Actress Again Current Code|Lefisheauchocolat	60	lb:18 st:3848
 pc|Pathologic Classic HD|aplikadote	60	lb:6 st:3984
-pc|Penumbra: Overture|Clan DLAN	60	lb:24 st:3841
 pc|Senran Kagura Peach Beach Splash|CepitaUva	60	lb:14 st:3895
 pc|SiNiSistar 2|Skyline-core	60	lb:4 st:4006
 pc|Songs for a Hero|Abandon Socios	60	st:2433 +2trad
@@ -2147,9 +2171,11 @@ pc|Three Kingdoms Zhao Yun|shadowman1	60	st:3846
 pc|Tower of Time|darkpadawan (Clan DLAN; script de shadowman1)	60	lb:8 st:2339 +2trad
 pc|Tower of Time|shadowman1	60	lb:8 st:2339 +2trad
 pc|Trails in the Sky SC|locoroco96	60	st:3768
+pc|Valor Mortis|Enxebre Traducións	60	lb:2 st:3785
 pc|Xenonauts|Clan DLAN	60	lb:20 st:3828
 pc|Your Turn To Die (Kimi ga Shine)|SakyelConnor	60	lb:5 st:4228
 pc|eden*|Sharin-Sub	60	lb:4 st:4147
+ps2|Yakuza 2|alexen64bits	60	lb:95
 psp|Final Fantasy II|Ortew	60	lb:92
 psx|Blade|BnD Translations / Gusp	60	lb:70 +2trad
 psx|Blade|PeterDelta	60	lb:70 +2trad
@@ -2266,9 +2292,12 @@ megadrive|Toki: Going Ape Spit|Traducciones Wave	59	lb:91
 megadrive|Virtua Fighter 2|Traducciones Wave	59	lb:91
 megadrive|Whip Rush 2222 AD|Traducciones Wave	59	lb:88
 megadrive|Wonder Boy III: Monster Lair|Traducciones Wave	59	lb:88
+nes|Advanced Dungeons & Dragons: Pool of Radiance|Óskar	59	lb:88
 nes|Adventure Island IV|PaladinKnights	59	lb:87
+nes|American Gladiators|Óskar	59	lb:91
 nes|Battleship|Traducciones Wave	59	lb:89
 nes|Beetlejuice|Traducciones Wave	59	lb:89
+nes|Bill & Ted's Excellent Video Game Adventure|Óskar	59	lb:85
 nes|Binary Land|Terwilf	59	lb:65 +2trad
 nes|Binary Land|Traducciones Wave	59	lb:65 +2trad
 nes|Cowboy Kid|Traducciones Wave	59	lb:86
@@ -2276,7 +2305,6 @@ nes|Crisis Force|Traducciones Wave	59	lb:90
 nes|Cyber Stadium Series - Base Wars|Traducciones Wave	59	lb:88
 nes|Demon Sword|Traducciones Wave	59	lb:88
 nes|Devil World|Traducciones Wave	59	lb:86
-nes|Dick Tracy|koda	59	lb:89
 nes|Digger - The Legend of The Lost City|Traducciones Wave	59	lb:87
 nes|Digger T. Rock - The Legend of the Lost City (Europa)|Traducciones Wave	59	lb:87
 nes|Dr. Jekyll and Mr. Hyde|Traducciones Wave	59	lb:88
@@ -2287,6 +2315,7 @@ nes|Gyromite|Traducciones Wave	59	lb:90
 nes|Ikari Warriors II: Victory Road|Traducciones Wave	59	lb:91
 nes|Jekyll Hakase no Houma ga Toki|Wave	59	lb:88
 nes|Kyattou Ninden Teyandee|Traducciones Wave	59	lb:86
+nes|Mario Is Missing!|Óskar	59	lb:86
 nes|Micro Machines|Traducciones Wave	59	lb:88
 nes|Mighty Bomb Jack|Traducciones Wave	59	lb:85
 nes|Rad Racer II|Traducciones Wave	59	lb:90
@@ -2431,6 +2460,7 @@ megadrive|Warsong|Luceid	58	lb:79
 megadrive|Zero the Kamikaze Squirrel|Traducciones Wave	58	lb:84
 nes|Advanced Dungeons & Dragons: Heroes of the Lance|Traducciones Wave	58	lb:84
 nes|Airwolf (Acclaim)|Traducciones Wave	58	lb:83
+nes|Baseball Simulator 1.000|Óskar	58	lb:83
 nes|Bigfoot|Traducciones Wave	58	lb:80
 nes|Bram Stoker's Dracula|Traducciones Wave	58	lb:82
 nes|Built to Win|-pepodmc	58	lb:84
@@ -2466,6 +2496,8 @@ nes|Spelunker|Traducciones Wave	58	lb:84
 nes|Spider-Man - Return of the Sinister Six|edwinfreak	58	lb:81
 nes|Spy vs. Spy|Traducciones Wave	58	lb:81
 nes|Star Wars - The Empire Strikes Back|Traducciones Wave	58	lb:84
+nes|The Adventures of Rocky and Bullwinkle and Friends|Óskar	58	lb:79
+nes|The Bard's Tale|Óskar	58	lb:79
 nes|The Goonies|Darkchaosblast	58	lb:84
 nes|The Jetsons: Cogswell's Caper!|Traducciones Wave	58	lb:79
 nes|The Jungle Book|Traducciones Wave	58	lb:81
@@ -2495,12 +2527,14 @@ pc|Hyperdimension Neptunia Re;Birth3 V Generation|Lemulte	58	lb:15 st:3026
 pc|King's Quest (episodios 1 y 2)|MetakWAR	58	st:1314 +3trad
 pc|King's Quest (episodios 3 a 6)|ogromanas	58	st:1314 +3trad
 pc|Octopath Traveler 0|DunAard / locoroco96	58	lb:7 st:3006
+pc|Oddworld: New 'n' Tasty|Enxebre Traducións	58	lb:67 st:2922
 pc|Primordia|walas74	58	lb:20 st:2991
 pc|Superfighters Deluxe|Wodhas97	58	lb:9 st:3149
 pc|The Banner Saga 2|Clan DLAN	58	lb:21 st:3194
 pc|The Saboteur|Clan DLAN	58	lb:35 st:2874
 pc|TowerFall|JuanJSAR93	58	st:2966
 pc|VOIDBREAKER|OscarSn	58	st:2821
+pc|Vampire: The Masquerade - Oaths & Ashes|Alsan91 (JGreywarden)	58	lb:79
 pc|Warcraft: Orcs & Humans|SkaZZ	58	lb:79
 ps2|Dragon Quest V: La prometida celestial|alexen64bits	58	lb:79
 ps2|Xenosaga Episode III: Also sprach Zarathustra|JinK	58	lb:80
@@ -2514,7 +2548,6 @@ psx|Policenauts|johanderohan (Parches en Castellano)	58	lb:82
 psx|Star Wars Episodio I|PeterDelta	58	lb:84
 psx|Threads of Fate|Marcelo Amor	58	lb:79
 saturn|Golden Axe: The Duel|DonGloton	58	lb:83
-saturn|Shining the Holy Ark|FJVERALV (Fveralv)	58	lb:79
 snes|Battle Cars|Traducciones Wave	58	lb:80
 snes|ClayFighter: Tournament Edition|Traducciones Wave	58	lb:83
 snes|D-Force|Traducciones Wave	58	lb:82
@@ -2627,14 +2660,19 @@ megadrive|Zool: Ninja of the "Nth" Dimension|Traducciones Wave	57	lb:78
 msx2|Metal Gear 2: Solid Snake|	57	lb:74
 nes|After Burner|Traducciones Wave	57	lb:75
 nes|Banana Prince|Jona Gameplays	57	lb:75
+nes|Best of the Best: Championship Karate|Óskar	57	lb:76
+nes|Capcom's Gold Medal Challenge '92|Óskar	57	lb:74
+nes|Caveman Games|Óskar	57	lb:73
 nes|Choujikuu Yousai: Macross|Max1323	57	lb:57 +2trad
 nes|Choujikuu Yousai: Macross|Traducciones Wave	57	lb:57 +2trad
+nes|Conan: The Mysteries of Time|Óskar	57	lb:75
 nes|Deadly Towers|Traducciones Wave	57	lb:78
 nes|Dragon Ball Z III - Ressen Jinzou Ningen|PaladinKnights	57	lb:57 +2trad
 nes|Dragon Ball Z III: Ressen Jinzou Ningen|Terwilf	57	lb:57 +2trad
 nes|Dungeon Magic - Sword of The Elements|Traducciones Wave	57	lb:74
 nes|Dynowarz: The Destruction of Spondylus|Traducciones Wave	57	lb:76
 nes|Flying Dragon - The Secret Scroll|Traducciones Wave	57	lb:78
+nes|Flying Warriors|Óskar	57	lb:75
 nes|Galaxy 5000: Racing in the 51st Century|Traducciones Wave	57	lb:75
 nes|Galaxy 5000|Traducciones Wave	57	lb:75
 nes|Ganbare Goemon! Karakuri Douchuu|Ereza Translations	57	lb:54 +2trad
@@ -2695,10 +2733,13 @@ pc|The Jackbox Party Pack 4|Jackbox en español	57	lb:19 st:2493
 pc|Trails of Cold Steel III|locoroco96	57	st:2786
 pc|Wonderful Everyday Down the Rabbit-Hole|07th Inquisition	57	lb:3 st:2596
 ps2|Radiata Stories|JinK	57	lb:75
-ps2|Shin Megami Tensei: Digital Devil Saga|Alesssro	57	lb:75
+ps2|Shin Megami Tensei: Digital Devil Saga 2|Alesssro	57	lb:54 +2trad
+ps2|Shin Megami Tensei: Digital Devil Saga 2|johanderohan (Parches en Castellano)	57	lb:54 +2trad
 ps2|Wild Arms 3|JinK	57	lb:77
 psx|Fear Effect 2: Retro Helix|BnD Translations / Scorpio	57	lb:77
 psx|Harmful Park|danuffo	57	lb:77
+psx|Shadow Tower|Glutenkill	57	lb:55 +2trad
+psx|Shadow Tower|alexen64bits	57	lb:55 +2trad
 psx|The Simpsons Wrestling|BnD Translations / Scorpio	57	lb:76
 saturn|Deep Fear|Mr.Nobody	57	lb:75
 snes|Battle Blaze|Traducciones Wave	57	lb:75
@@ -2868,6 +2909,7 @@ pc|Thief 3: Deadly Shadows|Clan DLAN	56	lb:35 st:2365
 pc|Trails in the Sky the 3rd|locoroco96	56	st:2215
 pc|Trails of Cold Steel IV|locoroco96	56	st:2291
 pc|Unavowed|walas74	56	lb:20 st:2330
+pc|Urtuk: The Desolation|Cronos.Morfeo	56	st:2449
 pc|Wandersong|JuanchiProaso	56	lb:5 st:2195
 ps2|Grandia III|JinK	56	lb:71
 psx|Dragon Ball Z: Idainaru Dragon Ball Densetsu|ramiro634	56	lb:67
@@ -2923,6 +2965,7 @@ gba|Mother 2 (Mother 1+2)|Darklink09	55	lb:62
 gba|River City Ransom EX|Max1323	55	lb:66
 gba|Sigma Star Saga|Lukas	55	lb:64
 gba|Spider-Man|Max1323	55	lb:64
+gba|Summon Night: Swordcraft Story 2|GilAsmed	55	lb:63
 gbc|Bubble Bobble|Traducciones Wave	55	lb:63
 gbc|Ghosts 'n Goblins|Traducciones Wave	55	lb:62
 gbc|Mortal Kombat 4|Traducciones Wave	55	lb:62
@@ -2995,9 +3038,11 @@ nds|Jump Ultimate Stars|JusEsp Team	55	lb:48 +2trad
 nds|Jump Ultimate Stars|Mark R.	55	lb:48 +2trad
 nds|Okamiden|DjCraft3	55	lb:47 +2trad
 nds|Okamiden|Jonepo	55	lb:47 +2trad
+nes|Athletic World|Óskar	55	lb:65
 nes|Atlantis no Nazo|Max1323	55	lb:65
 nes|B-Wings|Traducciones Wave	55	lb:63
 nes|Baby Boomer|Traducciones Wave	55	lb:63
+nes|Bandai Golf: Challenge Pebble Beach|Óskar	55	lb:65
 nes|Casino Kid II|Traducciones Wave	55	lb:62
 nes|Circus Caper|Traducciones Wave	55	lb:62
 nes|Cliffhanger|Traducciones Wave	55	lb:63
@@ -3030,6 +3075,7 @@ nes|Spot - The Video Game|Traducciones Wave	55	lb:62
 nes|Sqoon|Traducciones Wave	55	lb:63
 nes|Super Turrican|Hiro X	55	lb:49 +2trad
 nes|Super Turrican|Traducciones Wave	55	lb:49 +2trad
+nes|Taboo: The Sixth Sense|Óskar	55	lb:63
 nes|The Chessmaster|m0sca	55	lb:62
 nes|Time Lord|Traducciones Wave	55	lb:63
 nes|Toobin'|Traducciones Wave	55	lb:63
@@ -3054,6 +3100,7 @@ pc|Detective Di: The Silk Rose Murders|locoroco96	55	lb:1 st:1104 +2trad
 pc|Divinity: Dragon Commander|Memnoch (Clan DLAN)	55	lb:7 st:1984
 pc|Dynasty Warriors 3: Complete Edition Remastered|traductorjuegos	55	lb:1 st:2015
 pc|Fairy Fencer F: Advent Dark Force|fantranslator	55	lb:6 st:2085
+pc|Gunman Contracts - Stand Alone|Onitaku	55	st:2004
 pc|Handyman Legend|Hispaniza	55	st:2100
 pc|Hard Reset Redux|shadowman1	55	lb:17 st:1895
 pc|Highway Blossoms|Saya-ya	55	lb:5 st:1965
@@ -3079,11 +3126,15 @@ pc|The Pale Beyond|shadowman1	55	lb:5 st:1927
 pc|Thief II: The Metal Age|Clan DLAN	55	lb:41 st:1949
 pc|Torment: Tides of Numenera|shadowman1	55	lb:11 st:2053
 ps2|25 to Life|ZARF (MODZARF)	55	lb:64
+ps2|Ar tonelico: Melody of Elemia|ghideon87	55	lb:63
 ps2|Berserk: Millennium Falcon Hen Seima Senki no Shou|Teknoadiktekk	55	lb:65
 ps2|Evil Dead: A Fistful of Boomstick|	55	lb:63
 ps2|Kuon|Mr.Nobody	55	lb:63
 ps2|Psychonauts|	55	lb:63
 ps2|Saint Seiya: Sanctuary Juunikyuu-hen|TeamBT4	55	lb:62
+ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|Alesssro	55	lb:41 +3trad
+ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits	55	lb:41 +3trad
+ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|johanderohan (Parches en Castellano)	55	lb:41 +3trad
 ps2|Wild Arms 5|JinK	55	lb:62
 psx|Bust-A-Move 4|BnD Translations / DarkWater	55	lb:62
 psx|Chocobo's Dungeon 2|Bytechip	55	lb:66
@@ -3186,8 +3237,10 @@ megadrive|Syndicate|Traducciones Wave	54	lb:61
 megadrive|Tougiou King Colossus|Luceid	54	lb:58
 megadrive|World Trophy Soccer|Traducciones Wave	54	lb:60
 megadrive|Zany Golf|Traducciones Wave	54	lb:60
+nes|Akira|Óskar	54	lb:61
 nes|Bandit Kings of Ancient China|Atom Traducciones	54	lb:61
 nes|Choujin Sentai Jetman|Traducciones Wave	54	lb:60
+nes|Color a Dinosaur|Óskar	54	lb:59
 nes|Cool World|Traducciones Wave	54	lb:59
 nes|Day Dreamin' Davey|Traducciones Wave	54	lb:61
 nes|High Speed|Traducciones Wave	54	lb:61
@@ -3197,6 +3250,7 @@ nes|Hook|Traducciones Wave	54	lb:60
 nes|Hudson Hawk|PaladinKnights	54	lb:44 +2trad
 nes|Hudson Hawk|Traducciones Wave	54	lb:44 +2trad
 nes|Image Fight|Traducciones Wave	54	lb:60
+nes|King's Quest V: Absence Makes the Heart Go Yonder!|Óskar	54	lb:58
 nes|Lethal Weapon|Traducciones Wave	54	lb:60
 nes|Magic Darts|Traducciones Wave	54	lb:59
 nes|Mendel Palace|Traducciones Wave	54	lb:60
@@ -3207,6 +3261,8 @@ nes|Rally Bike|Traducciones Wave	54	lb:60
 nes|Seicross|Traducciones Wave	54	lb:61
 nes|Shinobi|Traducciones Wave	54	lb:61
 nes|Target: Renegade|Traducciones Wave	54	lb:61
+nes|The Black Bass II|Óskar	54	lb:60
+nes|The Black Bass|Óskar	54	lb:60
 nes|The Last Ninja|Traducciones Wave	54	lb:59
 nes|The Last Starfighter|Traducciones Wave	54	lb:61
 nes|Ultimate Air Combat|Traducciones Wave	54	lb:60
@@ -3348,6 +3404,8 @@ megadrive|World Heroes|Max1323	53	lb:56
 megadrive|Worms|Traducciones Wave	53	lb:57
 msx2|Vampire Killer|Max1323	53	lb:57
 nds|Final Fantasy: The 4 Heroes of Light|Xulikotony	53	lb:55
+nds|Gyakuten Kenji 2|OmegaTheGreat	53	lb:40 +2trad
+nds|Gyakuten Kenji 2|ramiro634	53	lb:40 +2trad
 nes|1999: Hore, Mitakotoka! Seikimatsu|Kuashix	53	lb:56
 nes|Advanced Dungeons & Dragons: Dragons of Flame|Traducciones Wave	53	lb:57
 nes|Bee 52|Traducciones Wave	53	lb:57
@@ -3357,6 +3415,7 @@ nes|Dash Galaxy in the Alien Asylum|Traducciones Wave	53	lb:56
 nes|Destination Earthstar|Traducciones Wave	53	lb:55
 nes|Digital Devil Monogatari: Megami Tensei|jackic	53	lb:55
 nes|Digital Devil Story - Megami Tensei|jackic	53	lb:55
+nes|Elite|Óskar	53	lb:56
 nes|Fantasy Zone (Tengen)|Traducciones Wave	53	lb:54
 nes|Fox's Peter Pan & the Pirates - The Revenge of Captain Hook|edwinfreak	53	lb:54
 nes|Konami Wai Wai World|Max1323	53	lb:54
@@ -3409,9 +3468,8 @@ pc|The Legend of Fancy Realm Remake|locoroco96	53	st:1507
 pc|Umineko no Naku Koro ni Chiru (gráficos de PS3 + voces)|07th Inquisition	53	lb:8 st:1507
 ps2|Final Fantasy X International|darkguy2008	53	lb:56
 ps2|Jade Cocoon 2|Traducciones Tapia	53	lb:55
-ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|Alesssro	53	lb:41 +2trad
-ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits	53	lb:41 +2trad
-ps2|Shin Megami Tensei: Digital Devil Saga 2|Alesssro	53	lb:54
+psp|Brave Story: New Traveler|Biblioteca de traducciones	53	lb:42 +2trad
+psp|Brave Story: New Traveler|johanderohan (Parches en Castellano)	53	lb:42 +2trad
 psp|Digimon Adventure|johanderohan (Parches en Castellano)	53	lb:41 +2trad
 psp|Digimon Adventure|zlotny	53	lb:41 +2trad
 psp|Lunar: Silver Star Harmony|JoseKenshin Traducciones	53	lb:55
@@ -3420,7 +3478,6 @@ psx|Command & Conquer Red Alert|PeterDelta	53	lb:54
 psx|Devil's Deception|alexen64bits	53	lb:54
 psx|Disney-Pixar's Buzz Lightyear of Star Command|danuffo	53	lb:56
 psx|Hot Wheels Turbo Racing|BnD Translations / Scorpio	53	lb:56
-psx|Shadow Tower|alexen64bits	53	lb:55
 psx|Soul of the Samurai|gadesx	53	lb:55
 psx|The Mummy|BnD Translations / Stoker	53	lb:55
 psx|Tobal No. 1|JoseKenshin Traducciones	53	lb:57
@@ -3559,6 +3616,7 @@ n64|Super Mario Star Road|Paco Home Videos / DLizard	52	lb:51
 nds|Digimon World DS|trevort, Belwar, Franvi y Alex	52	lb:50
 nes|Arkanoid II|Traducciones Wave	52	lb:51
 nes|Armadillo|Traducciones Wave	52	lb:51
+nes|Aussie Rules Footy|Óskar	52	lb:52
 nes|Big Nose Freaks Out|Traducciones Wave	52	lb:50
 nes|Challenger|Traducciones Wave	52	lb:52
 nes|Cocoron|Traducciones Wave	52	lb:51
@@ -3596,6 +3654,9 @@ pc|Indiana Jones and the Fate of Atlantis (parche para Steam)|DarkNeo (Ruben Bir
 pc|Kathy Rain 2|shadowman1	52	st:1290
 pc|King's Bounty: Crossworlds|Clan DLAN	52	lb:7 st:1385
 pc|King's Bounty: Warriors Of The North|Clan DLAN	52	lb:12 st:1328
+pc|LUNAR Remastered Collection|Cronos.Morfeo	52	lb:9 st:594 +3trad
+pc|LUNAR Remastered Collection|Trankillo	52	lb:9 st:594 +3trad
+pc|LUNAR Remastered Collection|maxi878	52	lb:9 st:594 +3trad
 pc|Labyrinth of Refrain|CepitaUva	52	st:1323
 pc|Loco Motive|shadowman1	52	lb:3 st:1257
 pc|Out of Hands|Zeronimous	52	st:1334
@@ -3739,12 +3800,14 @@ megadrive|Ultimate Qix|Traducciones Wave	51	lb:49
 megadrive|Universal Soldier|Traducciones Wave	51	lb:48
 megadrive|Wayne's World|Traducciones Wave	51	lb:49
 nes|Argus|Traducciones Wave	51	lb:46
+nes|Barker Bill's Trick Shooting|Óskar	51	lb:46
 nes|Chou Fuyuu Yousai Exed Exes|Traducciones Wave	51	lb:48
 nes|Cosmo Genesis|Traducciones Wave	51	lb:46
 nes|Don Doko Don 2|Traducciones Wave	51	lb:49
 nes|Doraemon|Traducciones Wave	51	lb:47
 nes|Heavy Shreddin'|Traducciones Wave	51	lb:48
 nes|Hoops|Traducciones Wave	51	lb:48
+nes|Infiltrator|Óskar	51	lb:48
 nes|Karateka|Traducciones Wave	51	lb:49
 nes|Loopz|Traducciones Wave	51	lb:46
 nes|Majou Densetsu II - Daimashikyou Galious|jackic	51	lb:46
@@ -3822,6 +3885,8 @@ snes|Torneko no Daibouken: Fushigi no Dungeon|Aryelrh	51	lb:48
 snes|Torneko no Daibouken|johanderohan (Parches en Castellano)	51	lb:48
 snes|Ultimate Fighter|Max1323	51	lb:47
 zxspectrum|3D Deathchase|Traducciones Wave	51	lb:47
+3ds|Project X Zone|Alesssro	50	lb:33 +2trad
+3ds|Project X Zone|alexen64bits	50	lb:33 +2trad
 dos|System Shock|Clan DLAN	50	lb:43
 dos|Ultima VI: El Falso Profeta|Dementia Traduxiones (SkaZZ)	50	lb:44
 dreamcast|Star Wars: Demolition|pitito	50	lb:43
@@ -3844,6 +3909,8 @@ gamegear|Space Harrier|Traducciones Wave	50	lb:45
 gamegear|Spider-Man Vs. The Kingpin|Traducciones Wave	50	lb:44
 gamegear|Tails No Skypatrol|Traducciones Wave	50	lb:45
 gba|CIMA The Enemy|Lukas	50	lb:45
+gba|DemiKids: Dark Version|johanderohan (Parches en Castellano)	50	lb:45
+gba|DemiKids: Light Version|johanderohan (Parches en Castellano)	50	lb:44
 gba|Rebelstar Tactical Command|Lukas	50	lb:45
 gba|Shaman King: Master of Spirits 2|Crimental	50	lb:44
 gba|Shonen Jump's One Piece|Max1323	50	lb:45
@@ -4007,6 +4074,8 @@ snes|The Great Battle V|semco	50	lb:44
 snes|The Humans|Traducciones Wave	50	lb:45
 xbox|The Chronicles of Riddick: Escape from Butcher Bay|francisco2003	50	lb:45
 3ds|Shin Megami Tensei IV: Apocalypse|johanderohan (Parches en Castellano)	49	lb:41
+3ds|Shin Megami Tensei: Devil Summoner - Soul Hackers|alexen64bits	49	lb:30 +2trad
+3ds|Shin Megami Tensei: Devil Summoner - Soul Hackers|johanderohan (Parches en Castellano)	49	lb:30 +2trad
 colecovision|Boulder Dash|Traducciones Wave	49	lb:41
 colecovision|Evolution|Traducciones Wave	49	lb:40
 colecovision|Jumpman Junior|Traducciones Wave	49	lb:39
@@ -4101,8 +4170,8 @@ megadrive|Warrior of Rome II|Traducciones Wave	49	lb:40
 megadrive|XDR - X-Dazedly-Ray|Traducciones Wave	49	lb:39
 msx1|Knightmare: Majou Densetsu|Traducciones Wave	49	lb:42
 n64|Neon Genesis Evangelion|johanderohan (Parches en Castellano)	49	lb:40
+nds|Ace Attorney Investigations 2: Prosecutor's Gambit|alexen64bits	49	lb:40
 nds|Etrian Odyssey II: Heroes of Lagaard|Lukas	49	lb:39
-nds|Gyakuten Kenji 2|OmegaTheGreat	49	lb:40
 nds|Izuna: The Legend of the Ninja|AlphaLonk	49	lb:39
 nds|Rune Factory 2: A Fantasy Harvest Moon|Skyblack	49	lb:39
 nds|Valkyrie Profile: Covenant of the Plume|Alesssro	49	lb:42
@@ -4164,6 +4233,7 @@ pc|No Sleep For Kaname Date|locoroco96	49	lb:2 st:853
 pc|Polda 7|ORider	49	st:502 +2trad
 pc|Polda 7|muermo	49	st:502 +2trad
 pc|Purrfect Apawcalypse: Love at Furst Bite|JesterAGR	49	st:837
+pc|Red Comrades Save the Galaxy: Reloaded|ORider	49	lb:1 st:868
 pc|Shining Resonance Refrain|locoroco96	49	lb:11 st:930
 pc|Sonic Unleashed Recompiled|ElanyStar	49	lb:41
 pc|Starmancer|Marcuzzmg	49	st:896
@@ -4180,9 +4250,9 @@ ps2|Gregory Horror Show|Corbí	49	lb:41
 ps2|Killer7|losjacksonfiveCPU	49	lb:42
 ps2|Phantasy Star Universe|Bytechip	49	lb:39
 ps2|Raw Danger!|	49	lb:39
-psp|Brave Story: New Traveler|Biblioteca de traducciones	49	lb:42
 psx|Arc the Lad II|JinK	49	lb:39
 psx|Clock Tower: The First Fear|arcraith	49	lb:42
+psx|Ghost in the Shell|alexen64bits	49	lb:40
 psx|Mizzurna Falls|Mr.Nobody	49	lb:40
 psx|Persona 2: Tsumi (Innocent Sin)|johanderohan (Parches en Castellano)	49	lb:42
 psx|T.R.A.G. - Tactical Rescue Assault Group: Mission of Mercy|gadesx	49	lb:41
@@ -4212,6 +4282,7 @@ snes|Tengai Makyō Zero|ghideon87	49	lb:42
 xbox|Doom 3|ZARF (MODZARF)	49	lb:39
 xbox|Grand Theft Auto III|ZARF (MODZARF)	49	lb:42
 3ds|Final Fantasy Explorers|Joseas	48	lb:38
+3ds|Theatrhythm Final Fantasy: Curtain Call|alexen64bits	48	lb:38
 colecovision|Cabbage Patch Kids - Adventure in The Park|Traducciones Wave	48	lb:37
 dos|Might and Magic III: Isles of Terra|Clan DLAN	48	lb:37
 dreamcast|Tom Clancy's Rainbow Six|pitito / Wesker	48	lb:37
@@ -4295,6 +4366,7 @@ mastersystem|World Games|Traducciones Wave	48	lb:37
 msx1|1942|Traducciones Wave	48	lb:36
 msx1|Antarctic Adventure|Traducciones Wave	48	lb:36
 msx2|1942|Traducciones Wave	48	lb:38
+nds|Avalon Code|alexen64bits	48	lb:37
 nds|Digimon World Dawn|TraductoresDW / Belwar	48	lb:37
 nds|Digimon World Dusk|TraductoresDW / Belwar	48	lb:36
 nds|Super Robot Taisen OG Saga: Endless Frontier EXCEED|Alesssro	48	lb:36
@@ -4346,6 +4418,7 @@ pc|Freddy Pharkas: Frontier Pharmacist (CD)|Pakolmo y skaZz	48	lb:37
 pc|Heaven Dust 2|locoroco96	48	st:776
 pc|Hellslave|tecnologiaayudador-droid	48	lb:3 st:716
 pc|Kingdom Hearts 0.2 A Fragmentary Passage|Ecos del Doblaje	48	st:770
+pc|Lakeview Valley|Enxebre Traducións	48	lb:1 st:719
 pc|Lamplight City|walas74	48	lb:4 st:811
 pc|Livestream: Escape from Hotel Izanami|Lemulte	48	st:708
 pc|Monika After Story (mod de Doki Doki Literature Club)|DEV-MA	48	st:447 +2trad
@@ -4364,6 +4437,7 @@ pc|Use Your Words|Jackbox en español	48	lb:5 st:750
 ps2|Fullmetal Alchemist 2: Curse of the Crimson Elixir|alexen64bits	48	lb:36
 ps2|Namco x Capcom|Alesssro	48	lb:38
 ps2|Unlimited Saga|Biblioteca de traducciones	48	lb:37
+psp|7th Dragon 2020|johanderohan (Parches en Castellano)	48	lb:37
 psx|Aconcagua|Mr.Nobody	48	lb:36
 psx|Dr. Slump|Arkretro	48	lb:27 +2trad
 psx|Dr. Slump|johanderohan (Parches en Castellano)	48	lb:27 +2trad
@@ -4387,6 +4461,7 @@ snes|Mystic Ark|Migue84	48	lb:36
 snes|Snow White in Happily Ever After|Traducciones Wave	48	lb:38
 snes|The Great Battle IV|semco	48	lb:36
 snes|Toys - Let The Toy Wars Begin!|Traducciones Wave	48	lb:38
+wii|Arc Rise Fantasia|JinK	48	lb:37
 xbox|Grand Theft Auto: Vice City|ZARF (MODZARF)	48	lb:37
 3ds|Yo-kai Watch|Yo-Kai Fan Br4tny	47	lb:34
 colecovision|Artillery Duel|Traducciones Wave	47	lb:35
@@ -4496,6 +4571,7 @@ pc|Welcome to the Game III|AgenteMaxo	47	st:680
 ps2|Tales of Destiny: Director's Cut|Yuzuy	47	lb:34
 ps2|Trapt|alexen64bits	47	lb:35
 psp|Corpse Party: Book of Shadows|JoseKenshin Traducciones	47	lb:34
+psp|Fate/unlimited codes|alexen64bits	47	lb:34
 psp|Hatsune Miku: Project DIVA Extend|Diva Fan Project	47	lb:35
 psx|Cool Boarders 4|BnD Translations / DarkWater	47	lb:34
 psx|Racing Lagoon|FJVERALV (Fveralv)	47	lb:35
@@ -4513,6 +4589,7 @@ xbox|Marvel vs. Capcom 2: New Age of Heroes|Primera Llamada / ZARF (MODZARF)	47	
 colecovision|Alcazar - The Forgotten Fortress|Traducciones Wave	46	lb:33
 colecovision|Space Fury|Traducciones Wave	46	lb:33
 dos|Bureau 13|cireja	46	lb:31
+dos|Darklands|Glutenkill	46	lb:31
 dos|Star Trek: Judgment Rites|Clan DLAN	46	lb:32
 dos|The Settlers II: Veni, Vidi, Vici|mad_soft	46	lb:33
 dreamcast|Conflict Zone|Yursoft	46	lb:32
@@ -4593,6 +4670,7 @@ nes|Dough Boy|Traducciones Wave	46	lb:31
 nes|Dragon Buster II: Yami no Fuuin|Max1323	46	lb:31
 nes|F-15 City War|Traducciones Wave	46	lb:31
 nes|Field Combat|Traducciones Wave	46	lb:32
+nes|Ghost Train: An Akagawa Jiro Mystery|Traducciones Ray	46	lb:31
 nes|Hi no Tori Hououhen: Gaou no Bouken|JONNYVILLA2088	46	lb:32
 nes|Kart Fighter|PaladinKnights	46	lb:33
 nes|Labyrinth|jackic	46	lb:32
@@ -4620,12 +4698,12 @@ pc|Crownhold|C4570	46	st:575
 pc|Fall of Porcupine|shadowman1	46	st:537
 pc|Goetia|walas74	46	lb:6 st:592
 pc|Heaven Dust|locoroco96	46	lb:8 st:602
-pc|LUNAR Remastered Collection|Cronos.Morfeo	46	lb:9 st:594
 pc|Making History: The Calm & The Storm|janitoalevic	46	lb:2 st:557
 pc|Monolith|Abandonsocios	46	lb:12 st:326 +2trad
 pc|Monolith|walas74	46	lb:12 st:326 +2trad
 pc|Never Grave: The Witch and The Curse|shadowman1	46	st:559
 pc|POSTAL (español latino)|KrossFate7	46	lb:23 +2trad
+pc|Pamali: Indonesian Folklore Horror|FocusFV	46	lb:2 st:558
 pc|Pandora: First Contact|Clan DLAN	46	lb:4 st:540
 pc|Postal (parche para Steam)|DarkNeo (Ruben Birri)	46	lb:23 +2trad
 pc|Puzzle Agent 2|SunkDevifull	46	lb:9 st:605
@@ -4673,7 +4751,6 @@ snes|The Great Battle II: Last Fighter Twin|semco	46	lb:31
 xbox|Call of Cthulhu: Dark Corners of the Earth|Clan DLAN	46	lb:24 +2trad
 xbox|Call of Cthulhu: Dark Corners of the Earth|Veridico Modding (subtítulos de Clan DLAN para PC)	46	lb:24 +2trad
 zxspectrum|3D Starstrike|Traducciones Wave	46	lb:31
-3ds|Shin Megami Tensei: Devil Summoner - Soul Hackers|alexen64bits	45	lb:30
 colecovision|Oil's Well|Traducciones Wave	45	lb:29
 colecovision|Omega Race|Traducciones Wave	45	lb:30
 colecovision|Star Wars - The Arcade Game|Traducciones Wave	45	lb:30
@@ -4830,6 +4907,7 @@ megadrive|Vixen 357|Traducciones Wave	44	lb:28
 msx1|Arkanoid|Traducciones Wave	44	lb:27
 msx1|King's Valley|Traducciones Wave	44	lb:27
 nds|Disgaea DS|JoSs y el primo Ro	44	lb:27
+nds|Etrian Odyssey III: The Drowned City|johanderohan (Parches en Castellano)	44	lb:28
 nes|Alter Ego|Traducciones Wave	44	lb:28
 nes|Böbl|Traducciones Wave	44	lb:27
 nes|Cosmic Epsilon|Traducciones Wave	44	lb:28
@@ -4870,6 +4948,7 @@ pc|Hatsuyuki Sakura|Sharin-Sub	44	st:459
 pc|Heroes of Might and Magic III (traducción para VCMI)|vcmi-mods (comunidad VCMI)	44	lb:27
 pc|Indiana Jones y la Máquina Infernal|Manu270891 (publicación)	44	st:466
 pc|Kara no Shojo|Ononoki	44	st:414
+pc|King of Dragon Pass|Enxebre Traducións	44	lb:6 st:415
 pc|Kyoto Xanadu: The Blooming Phantom|Yuzuy	44	st:426
 pc|Loopmancer|shadowman1	44	lb:12 st:451
 pc|Love Confessions on the Adventure|Hispaniza	44	st:445
@@ -4877,6 +4956,8 @@ pc|Manhunt 2|Clan DLAN	44	lb:27
 pc|Metal Max Xeno Reborn|shadowman1	44	lb:2 st:448
 pc|Night Call|Sisa (maxeryt15)	44	lb:3 st:410
 pc|Rayman: 30th Anniversary Edition|AlexLimitedGames y El Gronux (PlumWing Studio, Chao Dubs)	44	lb:4 st:454
+pc|Red Comrades 2: For the Great Justice. Reloaded|ORider	44	st:422
+pc|Red Comrades 3: Return of Alaska. Reloaded|ORider	44	lb:1 st:408
 pc|Silence of the Sleep|Tradupixel	44	lb:2 st:446
 pc|SimCity 3000 Unlimited|EstMP	44	lb:27
 pc|Someday You'll Return|muermo	44	st:454
@@ -4888,6 +4969,7 @@ pc|Wizardry: Labyrinth of Lost Souls|Biblioteca de traducciones	44	lb:6 st:449
 pc|X-Wing Redux|darkpadawan	44	st:415
 pc|Yume Nikki|TheFireRed, Lautaro1428 y AegisTrad; guía de V I R A L	44	lb:28
 ps2|Shin Megami Tensei III: Nocturne Maniax Chronicle Edition|alexen64bits	44	lb:28
+psp|7th Dragon 2020-II|johanderohan (Parches en Castellano)	44	lb:27
 psp|Grand Knights History|Alesssro	44	lb:27
 psx|Penny Racers|BnD Translations / Estratega	44	lb:28
 psx|RPG Maker|BnD Translations / Lobap	44	lb:27
@@ -4985,6 +5067,7 @@ pc|Neptunia Virtual Stars|El-Ladronfantasma	43	lb:3 st:374
 pc|Planescape: Torment|Clan DLAN	43	lb:25
 pc|Purrfect Apawcalypse: Purrgatory Furever|valens429	43	st:377
 pc|Rosewater|shadowman1	43	st:358
+pc|Spirit Hunter: Death Mark|Lemulte	43	lb:3 st:362
 pc|That Time I Got Reincarnated as a Demon Hand|Hispaniza	43	st:399
 pc|The Coma 3: Bloodlines|locoroco96	43	st:378
 pc|The Elder Scrolls Adventures: Redguard|Inforyack (J. Giacobbi)	43	lb:25 st:209
@@ -5020,11 +5103,13 @@ xbox|Need for Speed: Most Wanted - Black Edition|ZARF (MODZARF)	43	lb:26
 zxspectrum|3D Tanx|Traducciones Wave	43	lb:25
 zxspectrum|Exolon|Traducciones Wave	43	lb:26
 zxspectrum|The Addams Family|Traducciones Wave	43	lb:26
+3ds|Tales of the Abyss|alexen64bits	42	lb:24
 colecovision|Tutankham|Traducciones Wave	42	lb:23
 colecovision|War Games|Traducciones Wave	42	lb:24
 dos|Escape from Delirium|Arveja	42	lb:17 +2trad
 dos|Escape from Delirium|Pakolmo	42	lb:17 +2trad
 dos|Wing Commander II|Exteban	42	lb:24
+dreamcast|Rent-A-Hero No.1|johanderohan (Parches en Castellano)	42	lb:24
 dreamcast|Sno-Cross Championship Racing|pitito	42	lb:24
 fds|Zanac|Traducciones Wave	42	lb:23
 gamecube|Medabots Infinity|alexen64bits	42	lb:24
@@ -5085,6 +5170,7 @@ pc|Nancy Drew: Secrets Can Kill (Remastered)|asperet	42	lb:5 st:328
 pc|Oninaki|shadowman1	42	lb:1 st:335
 pc|Pat & Mat|Tradupixel	42	lb:1 st:326
 pc|Planet Lust|Hispaniza	42	st:352
+pc|Romancing SaGa -Minstrel Song- Remastered|Yuzuy	42	lb:2 st:335
 pc|Slay the Alice (traducciones al español, francés y alemán)|GalaxyRe	42	st:322
 pc|Submarine Titans|Foro de Clan DLAN (autor no indicado)	42	lb:2 st:351
 pc|The Book of Unwritten Tales: The Critter Chronicles|walas74	42	lb:17 st:351
@@ -5109,7 +5195,9 @@ sg1000|Drol|Traducciones Wave	42	lb:24
 sg1000|Elevator Action|Traducciones Wave	42	lb:23
 sg1000|Girl's Garden|Traducciones Wave	42	lb:24
 snes|LOBO|Traducciones Wave	42	lb:23
+snes|Ring ni Kakero|alexen64bits	42	lb:23
 snes|Super Chinese World 3: Chou Jigen Daisakusen|jackic	42	lb:23
+snes|Super Variable Geo|Maeda Taison	42	lb:24
 snes|Tenshi no Uta: Shiroki Tsubasa no Inori|semco	42	lb:23
 windows|Gabriel Knight 3: Testamento del Diablo (GOG y Steam)|JoanMon Games	42	lb:23
 xbox|Midnight Club 3: DUB Edition Remix|ZARF (MODZARF)	42	lb:23
@@ -5173,6 +5261,7 @@ pc|Memory of Memorie: A Chill Story|CepitaUva	41	st:304
 pc|Might and Magic VIII: Day of the Destroyer|Clan DLAN	41	lb:21
 pc|Morningstar: Descent to Deadrock (versión Steam)|koke_ween	41	lb:2 st:283
 pc|Nights of Azure 2|CepitaUva	41	st:296
+pc|ROBOTICS;NOTES DaSH|Onitaku	41	st:304
 pc|S.T.A.L.K.E.R. Anomaly|Albertitoeo	41	lb:22
 pc|Scratches (Director's Cut)|raulpuro	41	st:304
 pc|Sven Co-op|two2dC (svencito)	41	lb:19 st:272
@@ -5197,6 +5286,7 @@ sg1000|Orguss|Traducciones Wave	41	lb:22
 sg1000|Zippy Race|Traducciones Wave	41	lb:22
 snes|Super Chinese World 2: Uchuuichi Butou Taikai|jackic	41	lb:21
 snes|Wedding Peach|FullMoon	41	lb:22
+snes|Yu Yu Hakusho Final: Makai Saikyou Retsuden|Glutenkill	41	lb:22
 switch|Resident Evil 4|IG Studios (doblaje); port a Switch de TheMayimbe29	41	lb:21
 switch|Tokyo Mirage Sessions ♯FE Encore|Gaprelrose	41	lb:21
 xbox|Area 51|ZARF (MODZARF)	41	lb:21
@@ -5326,6 +5416,7 @@ pc|Galactic Civilizations 2: Dark Avatar|Clan DLAN	39	lb:19
 pc|Gunner-chan|shadowman1	39	st:222
 pc|Heroine's Quest: The Herald of Ragnarok|Langostino Tabas	39	lb:18
 pc|Inspector Waffles|locoroco96	39	lb:1 st:227
+pc|Keylocker: Turn Based Cyberpunk Action|kristianpunk	39	lb:1 st:233
 pc|Lost Dimension|Lemulte	39	lb:3 st:226
 pc|Lost Horizon 2|Asperet y Pakolmo	39	lb:6 st:212
 pc|Majikoi! Love Me Seriously!|Sharin-Sub	39	lb:3 st:215
@@ -5411,6 +5502,7 @@ pc|Midnight Exhibitionist DX Edition|Leoquendero	38	st:184
 pc|Near-Mage|locoroco96	38	st:185
 pc|Night Trap: 25th Anniversary Edition|magoichi	38	lb:8 st:178
 pc|Secret Files 3|walas74	38	lb:7 st:183
+pc|Spirit Hunter: NG|Lemulte	38	lb:1 st:201
 pc|Spy Fox 2: Some Assembly Required|pakolmo	38	lb:8 st:180
 pc|The BiggleBoss Incident|ORider	38	st:197
 pc|The Groom of Gallagher Mansion|Buñuelos Asociados	38	st:203
@@ -5466,8 +5558,10 @@ nes|Street Fighter II - The World Warrior|Traducciones Wave	37	lb:16
 nes|Taiyou No Yuusha - Fighbird|Traducciones Wave	37	lb:16
 nes|Taiyou no Yuusha Firebird|Wave	37	lb:16
 nes|Takahashi Meijin no Bugutte Honey|Traducciones Wave	37	lb:16
+pcenginecd|Kaze no Densetsu Xanadu II|johanderohan (Parches en Castellano)	37	lb:16
 pc|<3|cireja	37	st:159
 pc|Beacon|cireja	37	lb:3 st:159
+pc|Celestial Return|shadowman1	37	st:160
 pc|Ceville|Tradupixel	37	lb:5 st:169
 pc|Fairy Tail 2|Donelys Entretenimiento	37	st:168
 pc|Fate/stay night|Comrade-Hee-Ho	37	lb:16
@@ -5482,12 +5576,15 @@ pc|MYTH|Suki_Novels	37	st:168
 pc|Mucorales|Luiczecube	37	st:163
 pc|Retrace the Light|shadowman1	37	st:173
 pc|Shrine's Legacy|shadowman1	37	st:158
+pc|Spirit Hunter: Death Mark II|Lemulte	37	st:167
 pc|The Chronicles of Riddick: Escape from Butcher Bay|darkpadawan (Clan DLAN)	37	lb:16
 pc|The Elder Scrolls: Arena|SkaZZ	37	lb:16
 pc|The Legend of Nayuta: Boundless Trails|locoroco96	37	lb:5 st:167
 pc|Tsukihime|Her-Saki	37	lb:11 +2trad
 pc|Tsukihime|Tohno-kun / MCAnime	37	lb:11 +2trad
 pc|Wander Stars|locoroco96	37	st:155
+psp|Genso Suikoden: Tsumugareshi Hyakunen no Toki|alexen64bits	37	lb:16
+psp|Saint Seiya Omega: Ultimate Cosmo|alexen64bits	37	lb:16
 psx|Card Captor Sakura: Animetic Story Game 1|alexen64bits	37	lb:16
 scummvm|Gold Rush!|mondarina	37	lb:16
 scummvm|Manhunter 2: San Francisco|Maquiante2491	37	lb:16
@@ -5502,6 +5599,7 @@ dos|Time Paradox|pakolmo	36	lb:15
 dos|Troll's Tale|mondarina	36	lb:14
 dreamcast|Neo Golden Logres|BnD Translations / tiu	36	lb:14
 fds|Kidou Keisatsu Patlabor: Dai 2 Shoutai Shutsudou Seyo!|Max1323	36	lb:15
+fds|Kinnikuman: Kinnikusei Oui Soudatsusen|Óskar	36	lb:14
 fds|Patlabor Mobile Police|Max1323	36	lb:15
 gamegear|Fray Shugyou Hen|Traducciones Wave	36	lb:14
 gamegear|Lemmings 2 - The Tribes|Traducciones Wave	36	lb:15
@@ -5584,6 +5682,7 @@ sg1000|Pop Flamer|Traducciones Wave	36	lb:15
 sg1000|Super Tank|Traducciones Wave	36	lb:15
 snes|Hat Trick Hero 2|PaladinKnights / El Pilsen	36	lb:14
 snes|Shounen Ashibe: Gome Chan No Yuuenchi Daibouken|Jackic	36	lb:15
+snes|Yakouchuu|Glutenkill	36	lb:15
 snes|Yu Yu Hakusho|alexen64bits	36	lb:14
 wiiu|Fist of the North Star: Ken's Rage 2|jackic	36	lb:15
 wii|Tales of Graces|Equipo Tales	36	lb:14
@@ -5628,8 +5727,10 @@ pc|Fatal Frame: Mask of the Lunar Eclipse|Onitaku	35	lb:13
 pc|Grisaia: Phantom Trigger Vol. 4|Taikutsu Translations (TaikutsuTL)	35	st:130
 pc|Grisaia: Phantom Trigger Vol. 5|Taikutsu Translations (TaikutsuTL)	35	st:132
 pc|Marathon 2: Durandal (español latino)|exequielpagliari (Marathon Latino)	35	lb:13
+pc|Mary Skelter Finale|hesama	35	lb:2 st:122
 pc|Memento Mori 2: Guardians of Immortality|walas74	35	st:124
 pc|NTR Hunter|traductorjuegos	35	st:131
+pc|P.T. (port de PC)|Enxebre Traducións	35	lb:13
 pc|Polda 3|ORider	35	st:124
 pc|Quest for Infamy y Mage's Initiation|microweb	35	st:124
 pc|Space Impossible|paulvilla	35	st:124
@@ -5649,6 +5750,7 @@ zxspectrum|Teenage Mutant Hero Turtles|Traducciones Wave	35	lb:13
 colecovision|War Room|Traducciones Wave	34	lb:12
 dos|Snoopy: The Cool Computer Game|cireja	34	lb:12
 dreamcast|The Lost Golem|jackic	34	lb:12
+fds|Electrician|Óskar	34	lb:12
 fds|Knight Lore - Majou no Ookami Otoko|Traducciones Wave	34	lb:12
 gamegear|Honoo no Toukyuuji: Dodge Danpei|Rockymitsu	34	lb:12
 gbc|Cardcaptor Sakura: Itsumo Sakura-chan to Issho!|Yuzuy	34	lb:12
@@ -5672,6 +5774,7 @@ nes|Gardman|Traducciones Wave	34	lb:12
 nes|Lightgun Game 2 in 1 - Tough Cop + Super Tough Cop|Traducciones Wave	34	lb:12
 nes|Sunman|Traducciones Wave	34	lb:12
 nes|Thunder Warrior|Traducciones Wave	34	lb:12
+pcenginecd|Kaze no Densetsu Xanadu|johanderohan (Parches en Castellano)	34	lb:12
 pcengine|Atlantean|Traducciones Wave	34	lb:12
 pc|7th Legion|shonidan	34	lb:12
 pc|Art of Murder: Cards of Destiny|walas74	34	lb:7 st:114
@@ -5705,9 +5808,12 @@ zxspectrum|Starquake|Traducciones Wave	34	lb:12
 zxspectrum|Three Weeks In Paradise (128K)|Traducciones Wave	34	lb:12
 zxspectrum|Three Weeks In Paradise - 128k|Traducciones Wave	34	lb:12
 zxspectrum|Who Dares Wins II|Traducciones Wave	34	lb:12
+3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits	33	lb:8 +2trad
+3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|johanderohan (Parches en Castellano)	33	lb:8 +2trad
 dos|Fallen Angel|cireja	33	lb:11
 fds|Meikyuu Jiin Dababa|Traducciones Wave	33	lb:11
 fds|Mysterious Ghost World|Max1323	33	lb:11
+fds|Santa Claus no Takarabako|Óskar	33	lb:11
 gamegear|Tarzan|Traducciones Wave	33	lb:11
 gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits	33	lb:11
 gba|Pokémon Emerald Seaglass|Reina	33	lb:11
@@ -5732,7 +5838,9 @@ nes|Super Fighter III|Traducciones Wave	33	lb:11
 nes|Super Robin Hood|Traducciones Wave	33	lb:11
 ps2|Dai-2-Ji Super Robot Taisen Alpha|alexen64bits	33	lb:11
 ps4|Yakuza Kiwami 2|Farolito (port)	33	lb:11
+psp|Queen's Blade: Spiral Chaos|alexen64bits	33	lb:11
 psp|Zettai Zetsumei Toshi 3: Kowareyuku Machi to Kanojo no Uta|johanderohan (Parches en Castellano)	33	lb:11
+psvita|Danganronpa 2: Goodbye Despair|alexen64bits	33	lb:11
 psx|Bealphareth|JinK	33	lb:11
 psx|Shin Megami Tensei if...|johanderohan (Parches en Castellano)	33	lb:11
 scummvm|Chewy: Esc from F5|Artemis, pakolmo y SkaZZ	33	lb:11
@@ -5766,6 +5874,7 @@ nes|Power Soccer|Traducciones Wave	32	lb:10
 nes|SD Gundam: Gachapon Senshi 2 - Capsule Senki|Max1323	32	lb:10
 nes|Super Contra 7|Ry0G4_, Hammer KeyBoard Studios	32	lb:10
 nes|Super Pang II|Traducciones Wave	32	lb:10
+nes|Titan|Óskar	32	lb:10
 nes|Wolfling|Traducciones Wave	32	lb:10
 pc|5 Days a Stranger|kurt y raulpuro	32	lb:10
 pc|Baldur's Gate y Tales of the Sword Coast|Clan DLAN	32	lb:10
@@ -5781,6 +5890,7 @@ scummvm|Tequila & Boom-Boom|cireja	32	lb:10
 scummvm|The Colonel's Bequest|Leandro Tami	32	lb:10
 snes|SD Gundam: V Sakusen Shidou|alexen64bits	32	lb:10
 snes|Slam Dunk: Yonkyou Gekitotsu!!|alexen64bits	32	lb:10
+snes|Tsukikomori|Glutenkill	32	lb:10
 switch|Fatal Frame: Maiden of Black Water|darkxex, Angel Xex, Jonaand y Vagrant	32	lb:10
 switch|Final Fantasy Tactics: The Ivalice Chronicles|shadowman1	32	lb:10
 xbox360|DeathSpank: The Baconing|carlosyeah (port de la traducción de PC de SunkDeviful, Clan DLAN)	32	lb:10
@@ -5817,6 +5927,7 @@ msx1|Exerion|Traducciones Wave	30	lb:9
 msx1|Sky Jaguar|Traducciones Wave	30	lb:9
 msx1|The Legend of Kage|Traducciones Wave	30	lb:9
 msx2|Aleste Gaiden|randamhajile	30	lb:9
+nds|Front Mission 2089: Border of Madness|Alesssro	30	lb:9
 nds|Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki|johanderohan (Parches en Castellano)	30	lb:9
 nes|Magic Dragon|Traducciones Wave	30	lb:9
 nes|Master Shooter|Traducciones Wave	30	lb:9
@@ -5841,6 +5952,7 @@ psvita|The Legend of Heroes: Trails of Cold Steel|alexen64bits	30	lb:9
 psx|Rurouni Kenshin: Ishin Gekitou-hen|RetroCastellanoES	30	lb:9
 psx|Shin Megami Tensei Devil Children: Kuro no Sho / Aka no Sho|johanderohan (Parches en Castellano)	30	lb:9
 psx|Shin Megami Tensei II|johanderohan (Parches en Castellano)	30	lb:9
+psx|Shinsetsu Samurai Spirits: Bushidou Retsuden|FuchikomaRed	30	lb:9
 scummvm|Fuck Quest|El Club del Alpedismo	30	lb:9
 switch|Hatsune Miku: Project DIVA Mega39's (letras en español)|lorenzoospina	30	lb:9
 xbox360|DeathSpank|carlosyeah (port de la traducción de PC de SunkDeviful, Clan DLAN)	30	lb:9
@@ -5853,7 +5965,6 @@ zxspectrum|Into The Eagle's Nest|Traducciones Wave	30	lb:9
 zxspectrum|Marauder|Traducciones Wave	30	lb:9
 zxspectrum|Valley of Rains|Traducciones Wave	30	lb:9
 zxspectrum|Wriggler|Traducciones Wave	30	lb:9
-3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits	29	lb:8
 dos|AGI Tetris|mondarina	29	lb:8
 dos|Al Pond: On Holiday|mondarina	29	lb:8
 dos|Heaven's Dawn|ANZ	29	lb:8
@@ -5889,6 +6000,7 @@ pc|Mad Dog McCree (subtítulos de los vídeos)|bbypka	29	lb:8
 pc|Mad TV 2|Johan	29	lb:8
 pc|Sonic.EXE: The Disaster 2D Remake|ismaell47	29	lb:8
 ps2|Rockman: Power Battle Fighters|[John]	29	lb:8
+psp|Elminage Gothic: Ulm Zakir to Yami no Gishiki|Glutenkill	29	lb:8
 psp|Hajime no Ippo Portable: Victorious Spirits|miguelajhuacho	29	lb:8
 psp|Tales of the World: Radiant Mythology 2|PeronchoCraft	29	lb:8
 psvita|Deception IV: Blood Ties|alexen64bits	29	lb:8
@@ -5967,6 +6079,7 @@ zxspectrum|Sorcery|Traducciones Wave	27	lb:7
 zxspectrum|Voidrunner|Traducciones Wave	27	lb:7
 zxspectrum|Zub|Traducciones Wave	27	lb:7
 gba|Bobobo-bo Bo-bobo: Ougi 87.5 Bakuretsu Hanage Shinken|johanderohan (Parches en Castellano)	26	lb:6
+gba|Wizardry Summoner|Glutenkill	26	lb:6
 gb|Bomb Disposer|Traducciones Wave	26	lb:6
 gb|Explosive Brick '94|Traducciones Wave	26	lb:6
 gb|Hiden Inyou Kikouhou - Ca Da|Lukas	26	lb:6
@@ -5996,8 +6109,11 @@ pc|Starlancer|Clan DLAN	26	lb:6
 pc|Starsector|vfernandezmeca	26	lb:6
 ps2|The Tairyou Jigoku|Mr.Nobody	26	lb:6
 psp|Puella Magi Madoka Magica Portable|Christiabel (con Sebox, KanedaVN, Sekaide, IrlyCracker)	26	lb:6
+psp|Senritsu no Stratus|alexen64bits	26	lb:6
 psvita|Lost Dimension|alexen64bits	26	lb:6
+psx|From TV Animation One Piece: Ocean's Dream!|alexen64bits	26	lb:6
 psx|London Seirei Tanteidan|Alesssro	26	lb:6
+saturn|Shinsetsu Samurai Spirits: Bushidou Retsuden|FuchikomaRed	26	lb:6
 scummvm|Pajama Sam in No Need to Hide When It's Dark Outside|pakolmo y Artemis	26	lb:6
 switch|Apollo Justice: Ace Attorney Trilogy|Patoneitor486	26	lb:6
 switch|Pokémon Luminescent Platinum|Lineixus	26	lb:6
@@ -6059,8 +6175,8 @@ pc|Torin's Passage (subtítulos de los vídeos)|pakolmo	24	lb:5
 pc|Wall-E|cireja	24	lb:5
 pc|Warlords Battlecry 2|Clan DLAN	24	lb:5
 ps2|7 (Seven): Molmorth no Kiheitai|Alesssro	24	lb:5
+ps2|The Fear|Glutenkill	24	lb:5
 ps3|Ryu ga Gotoku Kenzan!|Onitaku	24	lb:5
-ps4|Yakuza 5 Remastered|Farolito	24	lb:5
 psp|Kidō Senshi Gundam AGE: Universe Accel|PeronchoCraft	24	lb:5
 psp|Toradora! Portable!|SamBKs	24	lb:5
 psvita|Deception IV: The Nightmare Princess|alexen64bits	24	lb:5
@@ -6083,6 +6199,8 @@ zxspectrum|Superkid In Space|Traducciones Wave	24	lb:5
 zxspectrum|Tai-Chi Tortoise|Traducciones Wave	24	lb:5
 zxspectrum|Vector Ball|Traducciones Wave	24	lb:5
 zxspectrum|Zythum|Traducciones Wave	24	lb:5
+3ds|Tales of the World: Reve Unitia|Milo1977	22	lb:3 +2trad
+3ds|Tales of the World: Reve Unitia|PeronchoCraft	22	lb:3 +2trad
 pc|Umineko no Naku Koro ni - Episodio 1 (parche de prueba)|07th Drill	22	lb:3 +2trad
 pc|Umineko no Naku Koro ni - Episodio 1|07th Inquisition	22	lb:3 +2trad
 3ds|Dementium Remastered|bebil	21	lb:4
@@ -6101,6 +6219,7 @@ msx1|Pine Applin|Traducciones Wave	21	lb:4
 msx1|Snake It|Traducciones Wave	21	lb:4
 msx1|Zexas Limited|Traducciones Wave	21	lb:4
 nds|Dramatic Dungeon: Sakura Taisen – Kimi Aru ga Tame|alexen64bits	21	lb:4
+nds|Kuroshitsuji: Phantom & Ghost|alexen64bits	21	lb:4
 pc|1½ Ritter: Auf der Suche nach der hinreißenden Herzelinde|Pijin Pastrana	21	lb:4
 pc|A Stroke of Fate: Operation Valkyrie|Killogy	21	lb:4
 pc|Ankh 2: Heart of Osiris|Clan DLAN	21	lb:4
@@ -6120,13 +6239,18 @@ pc|Zak McKracken: A Mansion, a Meteor and the Alien Mindbenders|Tamara Morales	2
 pc|Zak McKracken: Between Time and Space|Danstructor, Koke_ween, Tamara Morales y Pakolmo	21	lb:4
 pc|Zak McKracken: Hot Coffee|ORider	21	lb:4
 ps2|Blood+: Souyoku no Battle Rondo|alexen64bits	21	lb:4
+psp|Conception: Ore no Kodomo o Unde Kure!!|alexen64bits	21	lb:4
 psp|Doko Demo Issho|johanderohan (Parches en Castellano)	21	lb:4
+psp|Ore no Shikabane o Koete Yuke|Alesssro	21	lb:4
 psvita|Lone Survivor|R41D3R	21	lb:4
 psvita|Sword Art Online: Hollow Fragment|alexen64bits	21	lb:4
+psvita|Toukiden: Kiwami|alexen64bits	21	lb:4
+psx|Eithea|ghideon87	21	lb:4
 psx|Manic Game Girl|Mr.Nobody	21	lb:4
 psx|Psychic Force: Puzzle Taisen|FuchikomaRed	21	lb:4
 psx|Sound Novel Evolution 1: Otogirisou - Sosei-hen|Talion (Secabel)	21	lb:4
 psx|Sound Novel Evolution 2: Kamaitachi no Yoru - Tokubetsu-hen|Talion (Secabel)	21	lb:4
+psx|Vampir: Kyuuketsuki Densetsu|Glutenkill	21	lb:4
 psx|Yarudora Series Vol. 1: Double Cast|FuchikomaRed	21	lb:4
 scummvm|Tony Tough and the Night of Roasted Moths|pakolmo, Maruchan y microweb	21	lb:4
 windows|Dementia|KoKoDie y pakolmo	21	lb:4
@@ -6152,12 +6276,12 @@ zxspectrum|The Curse Of Sherwood|Traducciones Wave	21	lb:4
 zxspectrum|The Evil Dead|Traducciones Wave	21	lb:4
 3ds|Lost Heroes 2: Premium Edition|Gyasuke	18	lb:3
 3ds|Super Robot Wars BX|Gyasuke	18	lb:3
-3ds|Tales of the World: Reve Unitia|PeronchoCraft	18	lb:3
 dos|Jack Orlando: A Cinematic Adventure (Director's Cut)|pakolmo	18	lb:3
 dos|The Elder Scrolls Adventures: Redguard|libertus21	18	lb:3
 dreamcast|D+Vine [Luv]|Gyasuke	18	lb:3
 gamegear|Dracula's Castle|FullMoon	18	lb:3
 gba|Fire Emblem: A Tactician's Scheme|DearÑ	18	lb:3
+gba|Fire Emblem: Sun God's Wrath|alexen64bits	18	lb:3
 gbc|Gonta no Okiraku Daibouken|4l3j4ndr0	18	lb:3
 gbc|Mega Man World 4 DX|Traducciones Wave	18	lb:3
 gbc|Metroid II - Return of Samus|Wave	18	lb:2 +2trad
@@ -6189,7 +6313,6 @@ pc|Face Noir|walas74	18	lb:3
 pc|Gobliiins 5|nralsd	18	lb:3
 pc|Head over Heels|cireja	18	lb:3
 pc|Hexplore|aescuderos	18	lb:3
-pc|Higurashi When They Cry Hou (capítulos 6-8)|Universo When They Cry	18	lb:2 +2trad
 pc|I'll Be Back to the Future with a Terminator: The Fan Game|cireja	18	lb:3
 pc|Lone Echo 2|H4rl0ck	18	lb:2 +2trad
 pc|Lone Echo 2|Hanibalmax	18	lb:2 +2trad
@@ -6213,9 +6336,11 @@ pc|Umineko no Naku Koro ni - Episodio 7|07th Inquisition	18	lb:3
 pc|Umineko no Naku Koro ni - Episodio 8|07th Inquisition	18	lb:3
 pc|World of Warplanes|Chirili	18	lb:3
 pc|planetarian ~the reverie of a little planet~|Key Spanish Fanclub (KeySF)	18	lb:3
+psp|CLANNAD Side Stories|Proyectos Misumi / Darklink09	18	lb:3
 psvita|Corpse Party: Blood Drive|JoseKenshin Traducciones	18	lb:3
 psvita|Danganronpa V3: Killing Harmony|alexen64bits	18	lb:3
 psvita|Ray Gigant|Joseas	18	lb:3
+psvita|Tales of Innocence R|ghideon87	18	lb:3
 windows|7 Days a Skeptic|Jackic	18	lb:3
 windows|Stupid Invaders|Miguel González	18	lb:3
 xbox360|DARK|darkpadawan (Clan DLAN, traducción) y paconaranjo (fuentes)	18	lb:3
@@ -6257,6 +6382,7 @@ msx1|Top Roller|Traducciones Wave	14	lb:2
 msx1|Yazzie|Traducciones Wave	14	lb:2
 nds|Croket! DS: Tenkuu no Yuushatachi|Newtype_Dan	14	lb:2
 nds|Kimi no Yusha|PeronchoCraft	14	lb:2
+nds|Ouran Koukou Host Club DS|ramiro634	14	lb:2
 nes|Splatterworld|Jackic	14	lb:2
 pc|Ancient Aliens: The Roots of Sound|JoanMon Games	14	lb:2
 pc|Baron Wittard: Nemesis of Ragnarok|walas74	14	lb:2
@@ -6284,10 +6410,12 @@ pc|The UnderGarden|Clan DLAN	14	lb:2
 pc|Wasted|cireja	14	lb:2
 pc|Well of Souls|Abandojuegos	14	lb:2
 ps2|Higurashi no Naku Koro ni Matsuri|alexen64bits	14	lb:2
+psp|CLANNAD|Igna / Darklink09	14	lb:2
 psp|Digivice Ver. Portable|Bunkai	14	lb:2
 psp|Doko Demo Issho: Let's Gakkou!|johanderohan (Parches en Castellano)	14	lb:2
 psp|Growlanser|ghideon87	14	lb:2
 psvita|Chaos Rings III|Joseas	14	lb:2
+psvita|Genkai Tokki: Seven Pirates|Alesssro	14	lb:2
 psx|Side by Side Special|BnD Translations	14	lb:2
 psx|Slayers Wonderful|Bytechip	14	lb:2
 psx|Yarudora Series Vol. 2: Kisetsu o Dakishimete|FuchikomaRed	14	lb:2
@@ -6333,8 +6461,10 @@ zxspectrum|The Ice Temple|Traducciones Wave	14	lb:2
 zxspectrum|The Last Vampire|Traducciones Wave	14	lb:2
 zxspectrum|Yazzie (128K)|Traducciones Wave	14	lb:2
 zxspectrum|Zoot|Traducciones Wave	14	lb:2
+pc|Higurashi When They Cry Hou (capítulos 6-8)|Universo When They Cry	13	lb:1 +2trad
 pc|The Freak Circus|PRISIONER0	13	lb:1 +2trad
 pc|The Freak Circus|mabel-lover	13	lb:1 +2trad
+3ds|Island Days|ZANDER	9	lb:1
 3ds|Medarot DUAL (Kuwagata Ver.)|alexen64bits	9	lb:1
 dos|Yellow Kid: Giallo al Circo|cireja	9	lb:1
 gamegear|Fire Track|FullMoon	9	lb:1
@@ -6379,6 +6509,7 @@ pc|Phantom Brave: The Lost Hero|CepitaUva	9	lb:1
 pc|Polda 1|ORider	9	lb:1
 pc|Police Quest: In Pursuit of the Death Angel VGA|BeleG	9	lb:1
 pc|Rama|pakolmo	9	lb:1
+pc|School Days HQ|Juan Ochoa (JNC)	9	lb:1
 pc|Scooby-Doo Mystery|cireja	9	lb:1
 pc|Space Quest 0: Replicated|Maquiante2491	9	lb:1
 pc|Space Quest: Incinerations|Maquiante2491	9	lb:1
@@ -6397,11 +6528,13 @@ ps4|Date A Live: Rio Reincarnation|DAL_FANSUB (christ-gm); parche de PS4 de Migu
 ps4|Yo-kai Watch 4++|REY3DS (Project Make a Dream)	9	lb:1
 psp|Blaze Union: Story to Reach the Future|alexen64bits	9	lb:1
 psp|Danball Senki W|PeronchoCraft	9	lb:1
+psp|Venus & Braves: Majo to Megami to Horobi no Yogen|Alesssro	9	lb:1
 psvita|Attack on Titan 2|Carlanga	9	lb:1
 psvita|Time Travelers|alexen64bits	9	lb:1
 psx|Iwatobi Penguin Rocky x Hopper 2: Tantei Monogatari|FuchikomaRed	9	lb:1
 psx|Nobunaga no Yabō: Reppūden with Power-Up Kit|johanderohan (Parches en Castellano)	9	lb:1
 psx|Yarudora Series Vol. 4: Yukiwari no Hana|FuchikomaRed	9	lb:1
+snes|Final Fantasy VI Reimagined|alexen64bits	9	lb:1
 windows|Galador: The Prince and the Coward|pakolmo, Artemis y Tamara Morales	9	lb:1
 windows|In the Raven Shadow|cireja	9	lb:1
 windows|The Ward|asperet	9	lb:1
