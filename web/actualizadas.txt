@@ -174,3 +174,5 @@ gba|Pokémon Odyssey|SeCaVa|2026-12-25
 gba|Pokémon SoulGold|SeCaVa|2026-12-25
 pc|CHAOS;HEAD NOAH|Onitaku|2026-12-25
 pc|Star Citizen (ES Plus)|LetalDark|2026-12-25
+pc|Fallout 2 Restoration Project (RPU) con traducción al castellano|BGforge (comunidad)|2026-12-26
+pc|Fallout 2 Unofficial Patch (UPU) con traducción al castellano|BGforge (comunidad)|2026-12-26
