@@ -97,7 +97,6 @@ nds|Super Robot Taisen OG Saga: Endless Frontier EXCEED|Alesssro|2026-12-15
 gba|Pokemon Ghost Grey|SeCaVa|2026-12-16
 gba|Naruto RPG: Uketsugareshi Hi no Ishi|alexen64bits|2026-12-16
 ps2|Neon Genesis Evangelion 2|alexen64bits|2026-12-16
-psvita|Lost Dimension|alexen64bits|2026-12-16
 pc|The Caligula Effect 2|Lemulte|2026-12-16
 nds|Ganbare Goemon: Tōkaidōchū Ōedo Tengurigaeshi no Maki|johanderohan (Parches en Castellano)|2026-12-16
 psx|Persona 2: Batsu (Eternal Punishment)|johanderohan (Parches en Castellano)|2026-12-16
@@ -135,7 +134,6 @@ gba|Pokemon Radical Red|SeCaVa|2026-12-24
 switch|Tokyo Mirage Sessions ♯FE Encore|Gaprelrose|2026-12-24
 gba|Riviera: The Promised Land|alexen64bits|2026-12-24
 3ds|The Great Ace Attorney: The Adventures of Ryunosuke Naruhodo|alexen64bits|2026-12-24
-3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-24
 psp|Star Ocean: First Departure|alexen64bits|2026-12-24
 ps2|Shin Megami Tensei: Devil Summoner 2: Raidou Kuzunoha vs. King Abaddon|alexen64bits|2026-12-24
 psp|Persona 2: Eternal Punishment|alexen64bits|2026-12-24
@@ -177,7 +175,6 @@ pc|Star Citizen (ES Plus)|LetalDark|2026-12-27
 3ds|Theatrhythm Final Fantasy: Curtain Call|alexen64bits|2026-12-27
 psp|Conception: Ore no Kodomo o Unde Kure!!|alexen64bits|2026-12-27
 nds|Ace Attorney Investigations 2: Prosecutor's Gambit|alexen64bits|2026-12-27
-psp|Fate/Extra CCC|alexen64bits|2026-12-27
 nds|Infinite Space|alexen64bits|2026-12-27
 3ds|Tales of the Abyss|alexen64bits|2026-12-27
 switch|Grandia HD Collection|alexen64bits|2026-12-27
@@ -186,3 +183,6 @@ gba|Wizardry Summoner|Glutenkill|2026-12-27
 pc|Battle Brothers|MagnusLioncaster, Hjensikk, AMarauder, ElGranFoca y backmind|2026-12-28
 pc|Homicipher|Ahrazal|2026-12-28
 pc|The Elder Scrolls III: Morrowind|danneu|2026-12-28
+psp|Fate/Extra CCC|alexen64bits|2026-12-28
+3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-28
+psvita|Lost Dimension|alexen64bits|2026-12-28
