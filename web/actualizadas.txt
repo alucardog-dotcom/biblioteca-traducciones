@@ -183,3 +183,4 @@ nds|Infinite Space|alexen64bits|2026-12-27
 3ds|Tales of the Abyss|alexen64bits|2026-12-27
 switch|Grandia HD Collection|alexen64bits|2026-12-27
 psx|Dragon Quest VII|alexen64bits|2026-12-27
+gba|Wizardry Summoner|Glutenkill|2026-12-27
