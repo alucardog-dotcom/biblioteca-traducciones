@@ -6,15 +6,17 @@
 # Lost Heroes 2) y entraron Corpse Party: Sweet Sachiko, Record of Lodoss War y Castlevania: Harmony of Dissonance. Mystical Ninja 2
 # entró por The Silver Case, que ya no está en el catálogo.
 # 06-12-2026: el usuario pidió renovar el mosaico: nueve novedades desde el 27-11, de sistemas distintos.
-n64|Mystical Ninja 2 Starring Goemon
-pc|White Day: A Labyrinth Named School
-ps3|Ryu ga Gotoku Kenzan!
-psp|Corpse Party: Sweet Sachiko's Hysteric Birthday Bash
-ngpc|Cotton: Fantastic Night Dreams
-dreamcast|Record of Lodoss War
-gba|Castlevania: Harmony of Dissonance
-xbox|Marvel vs. Capcom 2: New Age of Heroes
-switch|Cave Story+
+# 29-12-2026: el usuario pidió cambiarlo otra vez: nueve novedades desde el 06-12, sin IA y de sistemas distintos
+# (dos de PC). Parasite Eve entra por la traducción de la versión japonesa y Dual Destinies por el doblaje.
+psx|Parasite Eve
+pc|Touhou Mystia's Izakaya
+megadrive|Ghostbusters
+arcade|Black Tiger
+gbc|Batman DX
+gba|Shantae Advance: Risky Revolution
+3ds|Phoenix Wright: Ace Attorney - Dual Destinies
+pc|The House in Fata Morgana
+mastersystem|Wonder Boy in Monster World
 # Desde el 12-11-2026: Super Mario 64 fuera.
 -n64|Super Mario 64
 # 16-11-2026: el usuario pidió rehacer el mosaico con juegos completamente distintos de los que había. Los que estaban
@@ -60,3 +62,13 @@ switch|Cave Story+
 -xbox360|Tales of Vesperia|hasta 2026-12-13
 -psx|Tenkuu no Escaflowne|hasta 2026-12-13
 -psvita|Corpse Party: Blood Drive|hasta 2026-12-13
+# 29-12-2026: los nueve de la tanda del 06-12 (con los cambios del 12-12) no vuelven a salir solos durante una semana.
+-n64|Mystical Ninja 2 Starring Goemon|hasta 2027-01-05
+-pc|White Day: A Labyrinth Named School|hasta 2027-01-05
+-ps3|Ryu ga Gotoku Kenzan!|hasta 2027-01-05
+-psp|Corpse Party: Sweet Sachiko's Hysteric Birthday Bash|hasta 2027-01-05
+-ngpc|Cotton: Fantastic Night Dreams|hasta 2027-01-05
+-dreamcast|Record of Lodoss War|hasta 2027-01-05
+-gba|Castlevania: Harmony of Dissonance|hasta 2027-01-05
+-xbox|Marvel vs. Capcom 2: New Age of Heroes|hasta 2027-01-05
+-switch|Cave Story+|hasta 2027-01-05
