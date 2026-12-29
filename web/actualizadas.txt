@@ -77,7 +77,6 @@ pc|just volleyball|Biblioteca de traducciones|2026-12-10
 3ds|Inazuma Eleven 1·2·3!! Endō Mamoru Densetsu|luishidalgoa|2026-12-11
 psp|Shin Megami Tensei: Persona|Jayssie|2026-12-11
 psp|The Legend of Heroes: Trails in the Sky SC|alexen64bits|2026-12-11
-psx|TearRing Saga: Yutona Eiyuu Senki|alexen64bits|2026-12-11
 psp|Ys Seven|alexen64bits|2026-12-11
 ps2|Tsugunai: Atonement|alexen64bits|2026-12-11
 ps2|Shadow Hearts|Alesssro|2026-12-13
@@ -144,14 +143,9 @@ ps2|Suikoden III|johanderohan (Parches en Castellano)|2026-12-24
 gamecube|killer7|johanderohan (Parches en Castellano)|2026-12-24
 gba|Magical Vacation|johanderohan (Parches en Castellano)|2026-12-24
 snes|Go Go Ackman|Traducciones CRT|2026-12-24
-3ds|Project X Zone|alexen64bits|2026-12-25
 3ds|Shin Megami Tensei: Devil Summoner - Soul Hackers|alexen64bits|2026-12-25
 gbc|Repugnant Bounty|alexen64bits|2026-12-25
-nds|Naruto RPG 3: Reijū vs. Konoha Shōtai|alexen64bits|2026-12-25
-ps2|Shin Megami Tensei III: Nocturne Maniax Chronicle Edition|alexen64bits|2026-12-25
-psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-25
 psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-25
-3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-25
 3ds|Phoenix Wright: Ace Attorney - Dual Destinies|CubeDub|2026-12-25
 gba|Pokemon Emerald Rogue EX|SeCaVa|2026-12-25
 gba|Pokemon Lazarus|SeCaVa|2026-12-25
@@ -177,9 +171,7 @@ pc|Homicipher|Ahrazal|2026-12-28
 psvita|Lost Dimension|alexen64bits|2026-12-28
 gba|Black Matrix Zero|Alesssro|2026-12-29
 psp|Grand Knights History|Alesssro|2026-12-29
-wii|Naruto Shippūden: Gekitō Ninja Taisen! Special|alexen64bits|2026-12-29
 3ds|Theatrhythm Final Fantasy: Curtain Call|alexen64bits|2026-12-29
-psp|Fate/Extra CCC|alexen64bits|2026-12-29
 psvita|Danganronpa V3: Killing Harmony|alexen64bits|2026-12-29
 ps2|Fullmetal Alchemist 2: Curse of the Crimson Elixir|alexen64bits|2026-12-29
 pc|Danganronpa V3: Killing Harmony|Dostorata|2026-12-29
@@ -194,3 +186,16 @@ pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026
 pc|The Elder Scrolls III: Morrowind|danneu|2026-12-30
 ps2|Dragon Shadow Spell|Alesssro|2026-12-30
 psp|CLANNAD|Igna / Darklink09|2026-12-30
+psp|Valkyrie Profile: Lenneth|alexen64bits|2026-12-30
+wii|Naruto Shippūden: Gekitō Ninja Taisen! Special|alexen64bits|2026-12-30
+ps2|Evangelion: Jo|alexen64bits|2026-12-30
+gamegear|Megami Tensei Gaiden: Last Bible Special|alexen64bits|2026-12-30
+3ds|Shingeki no Kyojin: Jinrui Saigo no Tsubasa|alexen64bits|2026-12-30
+3ds|Project X Zone|alexen64bits|2026-12-30
+psp|Fate/Extra CCC|alexen64bits|2026-12-30
+psx|TearRing Saga: Yutona Eiyuu Senki|alexen64bits|2026-12-30
+nds|Naruto RPG 3: Reijū vs. Konoha Shōtai|alexen64bits|2026-12-30
+psx|Megami Ibunroku Persona: Be Your True Mind|alexen64bits|2026-12-30
+ps2|Shin Megami Tensei III: Nocturne Maniax Chronicle Edition|alexen64bits|2026-12-30
+psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-30
+3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-30
