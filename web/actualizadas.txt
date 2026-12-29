@@ -12,7 +12,6 @@ pc|Dressmaker|MasterwinPro|2026-11-15
 pc|Fatal Frame: Maiden of Black Water|darkxex, Angel Xex, Jonaand y Vagrant|2026-11-15
 pc|GNOSIA (parcheador multilingüe con español)|leonardoreali|2026-11-15
 pc|Heroes of Might and Magic III (traducción para VCMI)|vcmi-mods (comunidad VCMI)|2026-11-15
-pc|Little Goody Two Shoes|Iro (IrodoriCiel)|2026-11-15
 pc|Pizza Tower (Traducción Definitiva)|mrpasmado|2026-11-15
 pc|Resident Evil 4 (2023)|3sper|2026-11-15
 pc|The Jackbox Party Pack 2|Jackbox en español|2026-11-15
@@ -123,9 +122,6 @@ pc|Higurashi no Naku Koro ni: Onikakushi|ShimakoNakatsu|2026-12-22
 pc|Higurashi When They Cry Hou - Ch.2 Watanagashi|Universo When They Cry y LambdaDeltaGames; guía de 120k|2026-12-22
 pc|Persona 5: The Phantom X|P5XTES (Darkusze)|2026-12-22
 snes|Super Star Wars|johanderohan (Parches en Castellano)|2026-12-22
-pc|Project Cyrodiil: Abecean Shores (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
-pc|Skyrim: Home of the Nords (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
-pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-23
 3ds|MonHun Nikki: Poka Poka Airou Mura DX|ramiro634|2026-12-23
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|Alesssro|2026-12-24
 gba|Pokemon Radical Red|SeCaVa|2026-12-24
@@ -157,9 +153,7 @@ psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-25
 psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-25
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-25
 3ds|Phoenix Wright: Ace Attorney - Dual Destinies|CubeDub|2026-12-25
-3ds|Super Robot Wars BX|Gyasuke|2026-12-25
 gba|Pokemon Emerald Rogue EX|SeCaVa|2026-12-25
-gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2026-12-25
 gba|Pokemon Lazarus|SeCaVa|2026-12-25
 gba|Pokemon Unbound|SeCaVa|2026-12-25
 gba|Pokémon Odyssey|SeCaVa|2026-12-25
@@ -179,11 +173,9 @@ psx|Dragon Quest VII|alexen64bits|2026-12-27
 gba|Wizardry Summoner|Glutenkill|2026-12-27
 pc|Battle Brothers|MagnusLioncaster, Hjensikk, AMarauder, ElGranFoca y backmind|2026-12-28
 pc|Homicipher|Ahrazal|2026-12-28
-pc|The Elder Scrolls III: Morrowind|danneu|2026-12-28
 3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-28
 psvita|Lost Dimension|alexen64bits|2026-12-28
 gba|Black Matrix Zero|Alesssro|2026-12-29
-gbc|Pokémon Card GB2: GR Dan Sanjou!|Ninoh-FOX|2026-12-29
 psp|Grand Knights History|Alesssro|2026-12-29
 wii|Naruto Shippūden: Gekitō Ninja Taisen! Special|alexen64bits|2026-12-29
 3ds|Theatrhythm Final Fantasy: Curtain Call|alexen64bits|2026-12-29
@@ -191,3 +183,14 @@ psp|Fate/Extra CCC|alexen64bits|2026-12-29
 psvita|Danganronpa V3: Killing Harmony|alexen64bits|2026-12-29
 ps2|Fullmetal Alchemist 2: Curse of the Crimson Elixir|alexen64bits|2026-12-29
 pc|Danganronpa V3: Killing Harmony|Dostorata|2026-12-29
+3ds|Super Robot Wars BX|Gyasuke|2026-12-30
+gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2026-12-30
+gbc|Pokémon Card GB2: GR Dan Sanjou!|Ninoh-FOX|2026-12-30
+nds|Shounen Sunday & Shounen Magazine: White Comic|Gyasuke|2026-12-30
+pc|Little Goody Two Shoes|Iro (IrodoriCiel)|2026-12-30
+pc|Project Cyrodiil: Abecean Shores (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-30
+pc|Skyrim: Home of the Nords (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-30
+pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-30
+pc|The Elder Scrolls III: Morrowind|danneu|2026-12-30
+ps2|Dragon Shadow Spell|Alesssro|2026-12-30
+psp|CLANNAD|Igna / Darklink09|2026-12-30
