@@ -165,7 +165,6 @@ nds|Infinite Space|alexen64bits|2026-12-27
 switch|Grandia HD Collection|alexen64bits|2026-12-27
 psx|Dragon Quest VII|alexen64bits|2026-12-27
 gba|Wizardry Summoner|Glutenkill|2026-12-27
-pc|Battle Brothers|MagnusLioncaster, Hjensikk, AMarauder, ElGranFoca y backmind|2026-12-28
 pc|Homicipher|Ahrazal|2026-12-28
 3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-28
 psvita|Lost Dimension|alexen64bits|2026-12-28
@@ -184,7 +183,6 @@ pc|Project Cyrodiil: Abecean Shores (mod de The Elder Scrolls III: Morrowind)|Ju
 pc|Skyrim: Home of the Nords (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-30
 pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-30
 pc|The Elder Scrolls III: Morrowind|danneu|2026-12-30
-ps2|Dragon Shadow Spell|Alesssro|2026-12-30
 psp|CLANNAD|Igna / Darklink09|2026-12-30
 psp|Valkyrie Profile: Lenneth|alexen64bits|2026-12-30
 wii|Naruto Shippūden: Gekitō Ninja Taisen! Special|alexen64bits|2026-12-30
@@ -200,3 +198,6 @@ ps2|Shin Megami Tensei III: Nocturne Maniax Chronicle Edition|alexen64bits|2026-
 psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-30
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-30
 pc|Sonic Robo Blast 2|trulydza|2026-12-30
+pc|Battle Brothers|MagnusLioncaster, Hjensikk, AMarauder, ElGranFoca y backmind|2026-12-31
+ps2|Dragon Shadow Spell|Alesssro|2026-12-31
+ps3|Hatsune Miku: Project DIVA F 2nd|OldKid|2026-12-31
