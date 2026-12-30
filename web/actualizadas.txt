@@ -199,3 +199,4 @@ psx|Megami Ibunroku Persona: Be Your True Mind|alexen64bits|2026-12-30
 ps2|Shin Megami Tensei III: Nocturne Maniax Chronicle Edition|alexen64bits|2026-12-30
 psp|The Legend of Heroes: Trails in the Sky|alexen64bits|2026-12-30
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|alexen64bits|2026-12-30
+pc|Sonic Robo Blast 2|trulydza|2026-12-30
