@@ -206,3 +206,4 @@ gbc|Pokémon Crystal Clear|alexen64bits|2026-12-31
 psp|Fate/Extra CCC|alexen64bits|2026-12-31
 psx|Megami Ibunroku Persona: Be Your True Mind|alexen64bits|2026-12-31
 3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-31
+gba|Shantae Advance: Risky Revolution|newoldgames|2026-12-31
