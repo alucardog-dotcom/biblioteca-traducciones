@@ -209,3 +209,4 @@ psx|Megami Ibunroku Persona: Be Your True Mind|alexen64bits|2026-12-31
 gba|Shantae Advance: Risky Revolution|newoldgames|2026-12-31
 pc|just volleyball|Biblioteca de traducciones|2026-12-31
 pc|Akiba's Trip: Hellbound & Debriefed|Lemulte|2026-12-31
+pc|Final Fantasy XIV Online|Jade Arkadian|2026-12-31
