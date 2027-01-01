@@ -77,7 +77,6 @@ pc|just volleyball|Biblioteca de traducciones|2026-12-10
 3ds|Inazuma Eleven 1·2·3!! Endō Mamoru Densetsu|luishidalgoa|2026-12-11
 psp|Shin Megami Tensei: Persona|Jayssie|2026-12-11
 psp|The Legend of Heroes: Trails in the Sky SC|alexen64bits|2026-12-11
-psp|Ys Seven|alexen64bits|2026-12-11
 ps2|Tsugunai: Atonement|alexen64bits|2026-12-11
 ps2|Shadow Hearts|Alesssro|2026-12-13
 pc|Darkest Dungeon (mejora de traducción)|InF3RNo (Crinlorite)|2026-12-13
@@ -110,7 +109,6 @@ pc|Star Citizen|zalaca|2026-12-19
 pc|Stationeers|LetalDark|2026-12-19
 psp|Princess Crown|alexen64bits|2026-12-19
 ps2|Higurashi no Naku Koro ni Matsuri|alexen64bits|2026-12-20
-ps2|Rurouni Kenshin: Enjou! Kyoto Rinne|alexen64bits|2026-12-20
 pc|Star Citizen|SC en Español|2026-12-20
 ps2|Shinki Gensou: Spectral Souls|Alesssro|2026-12-20
 dreamcast|Eldorado Gate|Alesssro|2026-12-21
@@ -166,7 +164,6 @@ switch|Grandia HD Collection|alexen64bits|2026-12-27
 psx|Dragon Quest VII|alexen64bits|2026-12-27
 gba|Wizardry Summoner|Glutenkill|2026-12-27
 pc|Homicipher|Ahrazal|2026-12-28
-psvita|Lost Dimension|alexen64bits|2026-12-28
 gba|Black Matrix Zero|Alesssro|2026-12-29
 psp|Grand Knights History|Alesssro|2026-12-29
 3ds|Theatrhythm Final Fantasy: Curtain Call|alexen64bits|2026-12-29
@@ -198,15 +195,20 @@ pc|Battle Brothers|MagnusLioncaster, Hjensikk, AMarauder, ElGranFoca y backmind|
 ps2|Dragon Shadow Spell|Alesssro|2026-12-31
 ps3|Hatsune Miku: Project DIVA F 2nd|OldKid|2026-12-31
 psvita|Ys VIII: Lacrimosa of Dana|alexen64bits|2026-12-31
-psp|Valkyrie Profile: Lenneth|alexen64bits|2026-12-31
 nds|Jump Ultimate Stars|alexen64bits|2026-12-31
 psp|Saint Seiya Omega: Ultimate Cosmo|alexen64bits|2026-12-31
 psp|Senritsu no Stratus|alexen64bits|2026-12-31
 gbc|Pokémon Crystal Clear|alexen64bits|2026-12-31
-psp|Fate/Extra CCC|alexen64bits|2026-12-31
-psx|Megami Ibunroku Persona: Be Your True Mind|alexen64bits|2026-12-31
-3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2026-12-31
 gba|Shantae Advance: Risky Revolution|newoldgames|2026-12-31
 pc|just volleyball|Biblioteca de traducciones|2026-12-31
 pc|Akiba's Trip: Hellbound & Debriefed|Lemulte|2026-12-31
 pc|Final Fantasy XIV Online|Jade Arkadian|2026-12-31
+psvita|Lord of Apocalypse|alexen64bits|2027-01-01
+psp|Valkyrie Profile: Lenneth|alexen64bits|2027-01-01
+psp|Queen's Blade: Spiral Chaos|alexen64bits|2027-01-01
+psp|Fate/Extra CCC|alexen64bits|2027-01-01
+psp|Ys Seven|alexen64bits|2027-01-01
+psx|Megami Ibunroku Persona: Be Your True Mind|alexen64bits|2027-01-01
+3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2027-01-01
+ps2|Rurouni Kenshin: Enjou! Kyoto Rinne|alexen64bits|2027-01-01
+psvita|Lost Dimension|alexen64bits|2027-01-01
