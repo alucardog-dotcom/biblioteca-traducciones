@@ -212,3 +212,5 @@ pc|Limbus Company|Dreams Office (Limbus Company Spanish Translation Team)|2027-0
 pc|Little Goody Two Shoes|Iro (IrodoriCiel)|2027-01-01
 pc|Star Citizen (ES Plus)|LetalDark|2027-01-01
 psp|Shin Megami Tensei: Persona|Jayssie|2027-01-01
+pc|White Album 2|dexae|2027-01-01
+switch|Ooe|dexae|2027-01-01
