@@ -339,6 +339,14 @@ html:not(.adultos):not(.mayor18) body.a18 .aviso18 { display: grid; }
 .novedades-p .letra h2 .n { font-size: 0.8rem; vertical-align: middle; margin-left: 8px; color: var(--suave); }
 /* Novedades: «Todo», «Traducciones» o «Doblajes» (las tarjetas de doblajes llevan data-dob) */
 .novedades-p .ver-nov { margin-top: 4px; }
+/* Selector de sistema de /novedades/ (01-01-2027): las tarjetas de otro sistema llevan .fs y los días sin ninguna a la vista,
+   .vacia (lo pone el script); con un sistema elegido (.con-s), la cifra del día es la de .n-vis */
+.novedades-p .ver-nov select { font: inherit; font-size: 0.85rem; color: var(--texto); background: var(--panel); border: 1px solid var(--linea);
+  border-radius: 999px; padding: 5px 12px; max-width: 100%; }
+.novedades-p .ver-nov select:focus { border-color: var(--amarillo); outline: none; }
+.novedades-p .tarjeta.fs, .novedades-p .letra.vacia { display: none; }
+.novedades-p .nov-vacio { margin: 18px 0; }
+.novedades-p:not(.con-s) .letra h2 .n-vis, .novedades-p.con-s .letra h2 .n-sin, .novedades-p.con-s .letra h2 .n-ia, .novedades-p.con-s .letra h2 .n-act { display: none; }
 .novedades-p.solo-trad .tarjeta[data-dob], .novedades-p.solo-dob .tarjeta:not([data-dob]) { display: none; }
 .novedades-p.solo-trad .letra:not(:has(.tarjeta:not([data-dob]))), .novedades-p.solo-dob .letra:not(:has(.tarjeta[data-dob])) { display: none; }
 /* «Traducciones» y «Doblajes» enseñan solo lo nuevo; «Actualizaciones», solo lo puesto al día (data-act, 04-12-2026) */

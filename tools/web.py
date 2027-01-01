@@ -1161,7 +1161,9 @@ def tarjetas_novedades(dias, raiz, sysn, k=None, con_fecha=True):
             # data-dob y data-act: el selector de /novedades/ separa los doblajes de las traducciones, y las puestas al
             # día de las que han entrado nuevas (04-12-2026).
             # data-ia: las hechas con IA van aparte, en su propia vista (12-12-2026).
-            marcas = (' data-dob="1"' if doblaje(f) else '') + (' data-act="1"' if f.get('act') else '') + (' data-ia="1"' if es_ia(f) else '')
+            # data-s: el sistema, para el selector de sistema de /novedades/ (01-01-2027).
+            marcas = (' data-dob="1"' if doblaje(f) else '') + (' data-act="1"' if f.get('act') else '') + (' data-ia="1"' if es_ia(f) else '') \
+                + f' data-s="{e(f["sistema"])}"'
             items.append(tarjeta.replace('<li class="tarjeta"', '<li class="tarjeta"' + marcas, 1) if marcas else tarjeta)
             if k and len(items) == k:
                 return items
@@ -2028,7 +2030,8 @@ def pagina_novedades(dias, filas, sysn, base):
             act = [f for f in fs if f.get('act')]  # la de «Actualizaciones», que enseña también las de IA (14-12-2026)
             return ((f'<span class="n n-sin">{cifras(resto)}</span>' if resto else '')
                     + (f'<span class="n n-ia">{cifras(ia)} con IA</span>' if ia else '')
-                    + (f'<span class="n n-act">{cuantas(len(act), "actualización", "actualizaciones")}</span>' if act else ''))
+                    + (f'<span class="n n-act">{cuantas(len(act), "actualización", "actualizaciones")}</span>' if act else '')
+                    + '<span class="n n-vis"></span>')  # la de un solo sistema: la escribe el script del selector
         bloques = ''.join(
             f'<section class="letra" id="d{fecha}"><h2>{fecha_larga(fecha)} {cuenta(fs)}</h2>'
             f'<ul class="tarjetas">{"".join(tarjetas_novedades([(fecha, fs)], raiz, sysn, con_fecha=False))}</ul></section>\n'
@@ -2038,14 +2041,26 @@ def pagina_novedades(dias, filas, sysn, base):
                  + (f' Las {cuantas(n_ia, "hecha", "hechas")} con IA van aparte, en «Hechas con IA», y sus puestas al día salen también en «Actualizaciones».' if n_ia else ''))
         # Todo, solo traducciones o solo doblajes: lo elige el botón o ?solo=traducciones|doblajes (los enlaces de la
         # portada); los días que se quedan sin tarjetas se ocultan con :has() en estilo.css.
-        selector = '''<div class="filtros ver-nov" role="group" aria-label="Qué novedades ver">
+        # El sistema (lo pidió el usuario el 01-01-2027): se combina con cualquiera de las vistas y va en ?s=; con uno
+        # elegido, la cifra de cada día es la de las tarjetas que se ven.
+        sistemas = sorted({f['sistema'] for _, fs in dias for f in fs}, key=lambda x: sin_acentos(sysn.get(x, x)).lower())
+        opciones = ''.join(f'<option value="{e(x)}">{e(sysn.get(x, x))}</option>' for x in sistemas)
+        selector = f'''<div class="filtros ver-nov" role="group" aria-label="Qué novedades ver">
     <button type="button" class="chip" data-solo="" aria-pressed="true">Todo</button>
     <button type="button" class="chip" data-solo="traducciones" aria-pressed="false">Traducciones</button>
     <button type="button" class="chip" data-solo="doblajes" aria-pressed="false">Doblajes</button>
     <button type="button" class="chip" data-solo="actualizaciones" aria-pressed="false">Actualizaciones</button>
     <button type="button" class="chip" data-solo="ia" aria-pressed="false">Hechas con IA</button>
+    <label class="sr" for="nov-s">Sistema</label>
+    <select id="nov-s"><option value="">Todos los sistemas</option>{opciones}</select>
   </div>
-  <script>(function(){var m=document.querySelector('main.novedades-p'),bs=m.querySelectorAll('.ver-nov button');function ver(s,h){if(s!=='traducciones'&&s!=='doblajes'&&s!=='actualizaciones'&&s!=='ia')s='';m.classList.toggle('solo-ia',s==='ia');m.classList.toggle('solo-trad',s==='traducciones');m.classList.toggle('solo-dob',s==='doblajes');m.classList.toggle('solo-act',s==='actualizaciones');bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.solo===s?'true':'false')});if(h){var u=new URL(location.href);if(s)u.searchParams.set('solo',s);else u.searchParams.delete('solo');history.replaceState(null,'',u)}}bs.forEach(function(b){b.addEventListener('click',function(){ver(b.dataset.solo,true)})});ver(new URLSearchParams(location.search).get('solo')||'',false)})();</script>'''
+  <p class="suave nov-vacio" hidden>No hay novedades de ese sistema en esta vista.</p>
+  <script>(function(){{var m=document.querySelector('main.novedades-p'),bs=m.querySelectorAll('.ver-nov button'),sel=document.getElementById('nov-s'),vacio=m.querySelector('.nov-vacio'),q=new URLSearchParams(location.search);
+function dir(k,v){{var u=new URL(location.href);if(v)u.searchParams.set(k,v);else u.searchParams.delete(k);history.replaceState(null,'',u)}}
+function contar(){{var s=sel.value,act=m.classList.contains('solo-act'),alguno=false;m.classList.toggle('con-s',!!s);m.querySelectorAll('.tarjeta').forEach(function(t){{t.classList.toggle('fs',!!s&&t.dataset.s!==s)}});m.querySelectorAll('.letra').forEach(function(l){{var n=0;l.classList.remove('vacia');l.querySelectorAll('.tarjeta').forEach(function(t){{if(getComputedStyle(t).display!=='none')n++}});l.classList.toggle('vacia',!n);if(n)alguno=true;var v=l.querySelector('.n-vis');if(v)v.textContent=n+(act?(n===1?' actualización':' actualizaciones'):(n===1?' novedad':' novedades'))}});vacio.hidden=alguno}}
+function ver(s,h){{if(s!=='traducciones'&&s!=='doblajes'&&s!=='actualizaciones'&&s!=='ia')s='';m.classList.toggle('solo-ia',s==='ia');m.classList.toggle('solo-trad',s==='traducciones');m.classList.toggle('solo-dob',s==='doblajes');m.classList.toggle('solo-act',s==='actualizaciones');bs.forEach(function(b){{b.setAttribute('aria-pressed',b.dataset.solo===s?'true':'false')}});if(h)dir('solo',s);contar()}}
+bs.forEach(function(b){{b.addEventListener('click',function(){{ver(b.dataset.solo,true)}})}});sel.addEventListener('change',function(){{dir('s',sel.value);contar()}});
+var s0=q.get('s')||'';if(s0&&sel.querySelector('option[value="'+s0.replace(/"/g,'')+'"]'))sel.value=s0;ver(q.get('solo')||'',false);if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',contar)}})();</script>'''
     else:
         bloques = f'<section class="bloque"><h2>Últimas traducciones</h2>{recientes(filas, raiz, sysn, 60, True)}</section>'
         intro = 'Las últimas traducciones publicadas, por su fecha.'
