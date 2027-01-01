@@ -33,7 +33,6 @@ pc|Kingdoms of the Dump|shadowman1|2026-12-01
 dos|Callahan's Crosstime Saloon|muermo|2026-12-01
 pc|Baldi's Basics Plus|MangosoGB|2026-12-01
 pc|Kingdom of Marionettes 2.0|Jose76Tron|2026-12-01
-pc|Limbus Company|Dreams Office (Limbus Company Spanish Translation Team)|2026-12-01
 pc|Marathon 2: Durandal (español latino)|exequielpagliari (Marathon Latino)|2026-12-01
 pc|The Elder Scrolls IV: Oblivion Remastered|ondaplana|2026-12-01
 pc|Yakuza 6: The Song of Life|NMUI00|2026-12-01
@@ -75,7 +74,6 @@ psx|Vandal Hearts|Alesssro|2026-12-08
 snes|Yu Yu Hakusho|alexen64bits|2026-12-10
 pc|just volleyball|Biblioteca de traducciones|2026-12-10
 3ds|Inazuma Eleven 1·2·3!! Endō Mamoru Densetsu|luishidalgoa|2026-12-11
-psp|Shin Megami Tensei: Persona|Jayssie|2026-12-11
 psp|The Legend of Heroes: Trails in the Sky SC|alexen64bits|2026-12-11
 ps2|Tsugunai: Atonement|alexen64bits|2026-12-11
 ps2|Shadow Hearts|Alesssro|2026-12-13
@@ -121,7 +119,6 @@ pc|Persona 5: The Phantom X|P5XTES (Darkusze)|2026-12-22
 snes|Super Star Wars|johanderohan (Parches en Castellano)|2026-12-22
 3ds|MonHun Nikki: Poka Poka Airou Mura DX|ramiro634|2026-12-23
 3ds|Shin Megami Tensei: Devil Survivor Overclocked|Alesssro|2026-12-24
-gba|Pokemon Radical Red|SeCaVa|2026-12-24
 switch|Tokyo Mirage Sessions ♯FE Encore|Gaprelrose|2026-12-24
 gba|Riviera: The Promised Land|alexen64bits|2026-12-24
 3ds|The Great Ace Attorney: The Adventures of Ryunosuke Naruhodo|alexen64bits|2026-12-24
@@ -147,15 +144,12 @@ psvita|Sword Art Online: Hollow Fragment|alexen64bits|2026-12-25
 3ds|Phoenix Wright: Ace Attorney - Dual Destinies|CubeDub|2026-12-25
 gba|Pokemon Emerald Rogue EX|SeCaVa|2026-12-25
 gba|Pokemon Lazarus|SeCaVa|2026-12-25
-gba|Pokemon Unbound|SeCaVa|2026-12-25
-gba|Pokémon Odyssey|SeCaVa|2026-12-25
 gba|Pokémon SoulGold|SeCaVa|2026-12-25
 pc|Fallout 2 Restoration Project (RPU) con traducción al castellano|BGforge (comunidad)|2026-12-26
 pc|Fallout 2 Unofficial Patch (UPU) con traducción al castellano|BGforge (comunidad)|2026-12-26
 ps2|The Fear|Glutenkill|2026-12-26
 psp|Elminage Gothic: Ulm Zakir to Yami no Gishiki|Glutenkill|2026-12-26
 pc|CHAOS;HEAD NOAH|Onitaku|2026-12-27
-pc|Star Citizen (ES Plus)|LetalDark|2026-12-27
 psp|Conception: Ore no Kodomo o Unde Kure!!|alexen64bits|2026-12-27
 nds|Ace Attorney Investigations 2: Prosecutor's Gambit|alexen64bits|2026-12-27
 nds|Infinite Space|alexen64bits|2026-12-27
@@ -171,10 +165,8 @@ psvita|Danganronpa V3: Killing Harmony|alexen64bits|2026-12-29
 ps2|Fullmetal Alchemist 2: Curse of the Crimson Elixir|alexen64bits|2026-12-29
 pc|Danganronpa V3: Killing Harmony|Dostorata|2026-12-29
 3ds|Super Robot Wars BX|Gyasuke|2026-12-30
-gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2026-12-30
 gbc|Pokémon Card GB2: GR Dan Sanjou!|Ninoh-FOX|2026-12-30
 nds|Shounen Sunday & Shounen Magazine: White Comic|Gyasuke|2026-12-30
-pc|Little Goody Two Shoes|Iro (IrodoriCiel)|2026-12-30
 pc|Project Cyrodiil: Abecean Shores (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-30
 pc|Skyrim: Home of the Nords (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-30
 pc|Tamriel Rebuilt (mod de The Elder Scrolls III: Morrowind)|Julius Spanier|2026-12-30
@@ -212,3 +204,11 @@ psx|Megami Ibunroku Persona: Be Your True Mind|alexen64bits|2027-01-01
 3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2027-01-01
 ps2|Rurouni Kenshin: Enjou! Kyoto Rinne|alexen64bits|2027-01-01
 psvita|Lost Dimension|alexen64bits|2027-01-01
+gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2027-01-01
+gba|Pokemon Radical Red|SeCaVa|2027-01-01
+gba|Pokemon Unbound|SeCaVa|2027-01-01
+gba|Pokémon Odyssey|SeCaVa|2027-01-01
+pc|Limbus Company|Dreams Office (Limbus Company Spanish Translation Team)|2027-01-01
+pc|Little Goody Two Shoes|Iro (IrodoriCiel)|2027-01-01
+pc|Star Citizen (ES Plus)|LetalDark|2027-01-01
+psp|Shin Megami Tensei: Persona|Jayssie|2027-01-01
