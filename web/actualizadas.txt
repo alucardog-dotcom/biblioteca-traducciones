@@ -214,3 +214,5 @@ pc|Star Citizen (ES Plus)|LetalDark|2027-01-01
 psp|Shin Megami Tensei: Persona|Jayssie|2027-01-01
 pc|White Album 2|dexae|2027-01-01
 switch|Ooe|dexae|2027-01-01
+snes|Bounty Sword|Glutenkill|2027-01-01
+switch|Resident Evil 4|IG Studios (doblaje); port a Switch de TheMayimbe29|2027-01-01
