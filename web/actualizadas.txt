@@ -204,15 +204,15 @@ psx|Megami Ibunroku Persona: Be Your True Mind|alexen64bits|2027-01-01
 3ds|Dragon Quest XI: Sugisarishi Toki o Motomete|alexen64bits|2027-01-01
 ps2|Rurouni Kenshin: Enjou! Kyoto Rinne|alexen64bits|2027-01-01
 psvita|Lost Dimension|alexen64bits|2027-01-01
-gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2027-01-01
 gba|Pokemon Radical Red|SeCaVa|2027-01-01
 gba|Pokemon Unbound|SeCaVa|2027-01-01
 gba|Pokémon Odyssey|SeCaVa|2027-01-01
 pc|Limbus Company|Dreams Office (Limbus Company Spanish Translation Team)|2027-01-01
 pc|Little Goody Two Shoes|Iro (IrodoriCiel)|2027-01-01
-pc|Star Citizen (ES Plus)|LetalDark|2027-01-01
 psp|Shin Megami Tensei: Persona|Jayssie|2027-01-01
 pc|White Album 2|dexae|2027-01-01
 switch|Ooe|dexae|2027-01-01
 snes|Bounty Sword|Glutenkill|2027-01-01
 switch|Resident Evil 4|IG Studios (doblaje); port a Switch de TheMayimbe29|2027-01-01
+gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2027-01-02
+pc|Star Citizen (ES Plus)|LetalDark|2027-01-02
