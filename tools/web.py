@@ -1303,7 +1303,7 @@ def pagina(raiz, titulo, descripcion, ruta, cuerpo, base, imagen='img/vista-prev
 
 # Fichas sin la marca [IA] cuyas notas recogen dudas (vndb o jugadores dicen que hay traducción automática, o una
 # parte se traduce al vuelo): no llevan la marca «Traducción manual». No cuentan las que lo niegan.
-RE_DUDA_IA = re.compile(r'(?<!sin IA ni )(?<!no es )traducci[oó]n autom[aá]tica|traductor autom[aá]tico|est[aá] hecha con IA', re.I)
+RE_DUDA_IA = re.compile(r'(?<!sin IA ni )(?<!sin IA generativa ni )(?<!no es )traducci[oó]n autom[aá]tica|traductor autom[aá]tico|est[aá] hecha con IA', re.I)
 
 
 IA_SIN_ACLARAR = ia_sin_aclarar()
