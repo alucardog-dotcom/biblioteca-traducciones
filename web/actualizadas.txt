@@ -218,3 +218,4 @@ gba|Pokemon Hyper Emerald: Lost Artifacts|SeCaVa|2027-01-02
 pc|Star Citizen (ES Plus)|LetalDark|2027-01-02
 ps2|Persona 4|alexen64bits|2027-01-02
 ps2|Yakuza 2|alexen64bits|2027-01-02
+pc|SaGa Frontier Remastered|Larry_Wilco|2027-01-02
