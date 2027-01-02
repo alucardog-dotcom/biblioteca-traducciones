@@ -1,0 +1,7 @@
+# Traducciones cuya página lleva una etiqueta de IA que no dice si se usó en los textos («AI Assisted», «AI Media»). No
+# llevan la marca «Traducción manual» ni la de IA. Una por línea: sistema|juego|grupo, tal como están en el catálogo.
+pc|Moonlight Peaks|CostMillion
+pc|Masters of Albion|pcdrivers
+pc|Touhou Mystia's Izakaya|AKUMIP
+pc|WorldNeverland - Daily Life in the Elnea Kingdom|Wyazmata
+switch|Apollo Justice: Ace Attorney Trilogy|Patoneitor486

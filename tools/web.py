@@ -299,6 +299,21 @@ def actualizadas():
     return out
 
 
+def ia_sin_aclarar():
+    """Traducciones cuya página lleva una etiqueta de IA que no dice si se usó en los textos (web/ia_sin_aclarar.txt):
+    cada línea es sistema|juego|grupo, tal como están en el catálogo. No llevan la marca «Traducción manual» ni la de IA
+    (02-01-2027). Devuelve el conjunto de claves."""
+    ruta = os.path.join(WEB, 'ia_sin_aclarar.txt')
+    if not os.path.isfile(ruta):
+        return set()
+    out = set()
+    for l in open(ruta, encoding='utf-8'):
+        partes = [p.strip() for p in l.strip().split('|')]
+        if len(partes) == 3 and not partes[0].startswith('#'):
+            out.add(clave_fila({'sistema': partes[0], 'juego': partes[1], 'grupo': partes[2]}))
+    return out
+
+
 def misma_ficha():
     """Fichas a las que se les han corregido los créditos (cambia el grupo, y con él la clave) sin que sus autores hayan
     sacado una versión nueva (web/misma_ficha.txt): cada línea es sistema|juego|grupo nuevo, con juego y grupo tal como
@@ -1291,6 +1306,9 @@ def pagina(raiz, titulo, descripcion, ruta, cuerpo, base, imagen='img/vista-prev
 RE_DUDA_IA = re.compile(r'(?<!sin IA ni )(?<!no es )traducci[oó]n autom[aá]tica|traductor autom[aá]tico|est[aá] hecha con IA', re.I)
 
 
+IA_SIN_ACLARAR = ia_sin_aclarar()
+
+
 def chips_trad(f):
     out = []
     est = f['estado'].strip()
@@ -1301,7 +1319,7 @@ def chips_trad(f):
         out.append('<span class="chip clic" title="El programa la descarga y la aplica él solo">Un clic</span>')
     if es_ia(f):
         out.append('<span class="chip ia" title="Hecha con IA o con traducción automática">IA</span>')
-    elif doblaje(f) != 'doblaje' and not RE_DUDA_IA.search(f['notas']):
+    elif doblaje(f) != 'doblaje' and not RE_DUDA_IA.search(f['notas']) and clave_fila(f) not in IA_SIN_ACLARAR:
         # Marca en positivo para las que no son de IA (paso 2 del 12-12-2026): antes solo llevaban marca las de IA.
         out.append('<span class="chip mano" title="No está hecha con IA ni con traducción automática">Traducción manual</span>')
     if variante(f):
